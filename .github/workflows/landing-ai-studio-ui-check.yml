@@ -31,8 +31,11 @@ jobs:
                 const page=await context.newPage(),errors=[];
                 page.on('pageerror',e=>errors.push(e.message));
                 await page.goto('file://'+process.cwd()+'/index.html',{waitUntil:'domcontentloaded'});
-                assert.equal(await page.locator('#vorteile .benefit').count(),7);
-                const tile=page.locator('#vorteile .benefit-link');
+                assert.equal(await page.locator('#mehrwert .group').count(),3);
+                assert.equal(await page.locator('#mehrwert .perks li').count(),8);
+                assert.equal(await page.locator('#termin a[href="https://laneswitch.online/?zielgruppe=school#kontakt"]').count(),1);
+                assert.equal(await page.locator('#reel iframe').count(),0);
+                const tile=page.locator('#mehrwert .perks .studio-demo');
                 assert.equal(await tile.count(),1);
                 assert.equal(await tile.getAttribute('href'),'https://laneswitch.online/ai-studio/demo/');
                 assert.match(await tile.textContent(),/LANESWITCH AI Studio/);
@@ -40,7 +43,7 @@ jobs:
                 for(const theme of ['light','dark']){
                   if(await page.locator('html').getAttribute('data-theme')!==theme)await page.locator('#theme').click();
                   assert.equal(await page.locator('html').getAttribute('data-theme'),theme);
-                  const paint=await tile.evaluate(x=>({color:getComputedStyle(x).color,bg:getComputedStyle(x).backgroundColor}));
+                  const paint=await tile.evaluate(x=>({color:getComputedStyle(x).color,bg:getComputedStyle(x.closest('.group')).backgroundColor}));
                   assert.ok(paint.color!=='rgba(0, 0, 0, 0)');
                   assert.ok(paint.bg!=='rgba(0, 0, 0, 0)');
                   const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);

@@ -15,7 +15,7 @@
 <meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="LANE SWITCH">
 <meta property="og:title" content="Was passiert mit Ihrer Fahrschule, wenn Sie morgen ausfallen?">
-<meta property="og:description" content="Inhaberausfall, fehlende Fahrlehrer:innen, falsche Vorwürfe: So sichern Sie Ihre Fahrschule ab. Plus Mehrwerte, die Ihnen kein Versicherer gibt.">
+<meta property="og:description" content="Inhaberausfall, fehlende Fahrlehrer:innen, falsche Vorwürfe: So sichern Sie Ihre Fahrschule ab. Mit Werkzeugen für den Unterricht und die Organisation.">
 <meta property="og:url" content="https://laneswitch.de/">
 <meta property="og:image" content="https://laneswitch.de/assets/og-fahrschulen.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -24,7 +24,7 @@
 /* Aufbau (Coach-Briefing 23.11.2026): Schmerzpunkt und Termin-CTA oben, Partnerfahrschulen früh, drei Szenarien,
    dann die Lösungen. Termin-CTA wiederholt sich und ist auf dem Handy unten fest erreichbar. Volle Bildschirmbreite. */
 :root{
-  --bg:#f3f5f7;--card:#fff;--ink:#102b3e;--muted:#4f6576;--line:#dbe3e9;--navy:#062d47;--teal:#007c89;--accent:#65e5df;--tint:#e2f5f3;
+  --bg:#f3f5f7;--card:#fff;--ink:#102b3e;--muted:#4f6576;--line:#dbe3e9;--navy:#062d47;--teal:#006f7b;--accent:#65e5df;--tint:#e2f5f3;
   --on-navy:#fff;--on-navy-muted:#c4d6e0;--warn:#9a3b12;--warn-tint:#fbeee6;
   --font:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
   --r:16px;--gut:clamp(16px,4vw,96px);
@@ -279,9 +279,10 @@ footer .legal{font-size:13px;line-height:1.6;max-width:1100px}
   .swipe{display:flex!important;align-items:stretch;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1 * var(--gut));padding:4px var(--gut) 10px;scroll-padding-inline:var(--gut);scrollbar-width:none;-webkit-overflow-scrolling:touch}
   .swipe::-webkit-scrollbar{display:none}
   .swipe>*{flex:0 0 86%;scroll-snap-align:start}
-  .dots{display:flex;justify-content:center;gap:8px;margin-top:14px}
-  .dots button{width:8px;height:8px;padding:0;border:0;border-radius:4px;background:var(--line);transition:width .3s,background-color .3s;cursor:pointer}
-  .dots button.on{width:26px;background:var(--teal)}
+  .dots{display:flex;justify-content:center;gap:0;margin-top:4px}
+  .dots button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:transparent;cursor:pointer}
+  .dots button::before{content:"";width:8px;height:8px;border-radius:4px;background:var(--muted);transition:width .3s}
+  .dots button.on::before{width:26px;background:var(--teal)}
   .swipe-hint{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);margin:-14px 0 14px}
   .swipe-hint svg{width:18px;height:18px;color:var(--teal)}
   .steps{gap:14px;padding-left:28px}
@@ -334,6 +335,7 @@ footer .legal{font-size:13px;line-height:1.6;max-width:1100px}
 .perks .ico{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--tint);color:var(--teal);transition:background-color .25s,color .25s,transform .25s}
 .perks .ico svg{width:22px;height:22px}
 .perks li:hover .ico{background:var(--teal);color:var(--card);transform:rotate(-6deg)}
+.perks .studio-demo{color:inherit;text-decoration:underline;text-underline-offset:.2em}
 .perks b{display:block;font-size:16px}
 .perks span span{display:block;font-size:14px;color:var(--muted);line-height:1.5}
 .group-earn{background:var(--navy);border-color:var(--navy);color:var(--on-navy)}
@@ -486,8 +488,11 @@ footer .legal{font-size:13px;line-height:1.6;max-width:1100px}
 .reel-load{position:relative;align-self:flex-start;min-height:46px;padding:10px 20px;font-size:15px}
 .reel-load svg{fill:currentColor;stroke:none;width:15px;height:15px}
 .reel-note{position:relative;font-size:12px;line-height:1.5;color:var(--on-navy-muted)}
-.reel-note a{color:var(--on-navy);font-weight:650}
-.reel iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
+.reel-note a{color:var(--on-navy);font-weight:650;text-decoration:underline}
+.reel-poster[hidden]{display:none}
+.reel .reel-remove{position:absolute;bottom:0;left:0;width:100%;height:48px;border-radius:0}
+.reel iframe{position:absolute;inset:0;width:100%;height:calc(100% - 48px);border:0;background:#fff}
+@media(max-width:370px){.reel-play{top:26%;width:68px;height:68px}.reel{min-height:512px}}
 /* Über mich */
 .about{background:var(--navy);color:var(--on-navy)}
 .about-grid{display:grid;grid-template-columns:minmax(260px,440px) minmax(0,1fr);gap:clamp(28px,5vw,88px);align-items:center}
@@ -516,7 +521,7 @@ footer .legal{font-size:13px;line-height:1.6;max-width:1100px}
     <nav aria-label="Seitenbereiche"><a href="#szenarien">Risiken &amp; Absicherung</a><a href="#partner">Partner</a><a href="#mehrwert">Der Unterschied</a><a href="#ueber-mich">Über mich</a><a href="#faq">Fragen</a></nav>
     <a class="icon-btn ig-head" href="https://www.instagram.com/laneswitch.de/" target="_blank" rel="noopener noreferrer" aria-label="LANE SWITCH auf Instagram"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
     <button class="icon-btn" type="button" id="theme" aria-label="Dunkles Design einschalten"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></button>
-    <a class="btn btn-cta" href="#termin" data-cta>Termin<span class="t-long">buchen</span> <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn btn-cta" href="#termin" data-cta>Kontakt<span class="t-long"> aufnehmen</span> <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </header>
 
@@ -527,19 +532,19 @@ footer .legal{font-size:13px;line-height:1.6;max-width:1100px}
       <div>
         <p class="eyebrow">Für Fahrschulinhaber:innen</p>
         <h1>Was passiert mit Ihrer Fahrschule, wenn <em>Sie morgen ausfallen?</em></h1>
-        <p class="lead">Krankheit, ein Unfall, ein Fahrlehrer, der wochenlang fehlt, oder ein falscher Vorwurf nach einer Fahrstunde: Ein einziges Ereignis reicht, und Ihr Betrieb steht still. Die Kosten laufen weiter.</p>
+        <p class="lead">Krankheit, ein Unfall, ein Fahrlehrer, der wochenlang fehlt, oder ein falscher Vorwurf nach einer Fahrstunde: Wer übernimmt Ihre Termine und wie lange können Sie die laufenden Kosten tragen?</p>
         <div class="hook">
-          <p class="hook-line"><b>Absichern kann jeder Versicherer.</b> <span>LANE SWITCH bringt Ihre Fahrschule zusätzlich weiter.</span></p>
+          <p class="hook-line"><b>Was hilft Ihnen im Alltag?</b> <span>LANE SWITCH verbindet persönliche Beratung mit digitalen Werkzeugen für Ihre Fahrschule.</span></p>
           <ul class="hook-chips" aria-label="Mehrwerte, die es nur bei LANE SWITCH gibt">
             <li><a href="#mehrwert">Gastbeitrag im Unterricht</a></li>
             <li><a href="#mehrwert">Fahrschul-Navigator</a></li>
             <li><a href="#mehrwert">AI Studio</a></li>
             <li><a href="#mehrwert">Lernwelt für Ihre Fahrschüler:innen</a></li>
-            <li><a href="#mehrwert">Einnahmen als Tippgeber</a></li>
+            <li><a href="#mehrwert">Tippgebervereinbarung</a></li>
           </ul>
         </div>
         <div class="actions">
-          <a class="btn btn-cta" href="#termin" data-cta>Kostenloses Erstgespräch buchen <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-cta" href="#termin" data-cta>Kostenloses Erstgespräch anfragen <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a class="btn btn-line" href="#szenarien">Risiken ansehen</a>
           <a class="btn btn-line btn-ig" href="https://www.instagram.com/laneswitch.de/" target="_blank" rel="noopener noreferrer" aria-label="LANE SWITCH auf Instagram" title="@laneswitch.de auf Instagram"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
         </div>
@@ -559,13 +564,13 @@ footer .legal{font-size:13px;line-height:1.6;max-width:1100px}
   <section class="alt" id="kennen"><div class="wrap ken-wrap">
     <div class="head"><p class="eyebrow">Kennen Sie das?</p><h2>Sie halten alles am Laufen. Aber wer hält Sie?</h2><p>Tippen Sie an, was auf Sie zutrifft.</p></div>
     <div class="ken-side">
-      <ul class="ken-list"><li><button type="button" class="ken" aria-pressed="false"><span class="ken-box" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg></span><span class="ken-t"><b>Chef, Fahrlehrer und Büro in einer Person</b><span>Morgens Fahrstunden, nachmittags Theorie, abends Abrechnung. Für die eigene Absicherung bleibt keine Zeit.</span></span><span class="ken-tag" aria-hidden="true">Kenne ich</span></button></li><li><button type="button" class="ken" aria-pressed="false"><span class="ken-box" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg></span><span class="ken-t"><b>Der Betrieb läuft, solange Sie laufen</b><span>Ihr Wissen, Ihre Kontakte, Ihre Unterschrift: Vieles hängt an Ihnen persönlich. Ein Plan B existiert oft nur im Kopf.</span></span><span class="ken-tag" aria-hidden="true">Kenne ich</span></button></li><li><button type="button" class="ken" aria-pressed="false"><span class="ken-box" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg></span><span class="ken-t"><b>Versicherung? Irgendwann mal abgeschlossen.</b><span>Ob die Verträge zu Ihrem heutigen Betrieb passen, hat lange niemand geprüft. Der Versicherer meldet sich erst mit der Rechnung.</span></span><span class="ken-tag" aria-hidden="true">Kenne ich</span></button></li></ul>
-      <p class="ken-result" aria-live="polite"><span data-ken-text>Wenn Sie sich in einem Punkt wiedererkennen, lohnt sich ein ehrlicher Blick auf die drei größten Risiken.</span> <a href="#szenarien">Zu den Risiken <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+      <ul class="ken-list"><li><button type="button" class="ken" aria-pressed="false"><span class="ken-box" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg></span><span class="ken-t"><b>Chef, Fahrlehrer und Büro in einer Person</b><span>Morgens Fahrstunden, nachmittags Theorie, abends Abrechnung. Für die eigene Absicherung bleibt keine Zeit.</span></span><span class="ken-tag" aria-hidden="true">Kenne ich</span></button></li><li><button type="button" class="ken" aria-pressed="false"><span class="ken-box" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg></span><span class="ken-t"><b>Der Betrieb läuft, solange Sie laufen</b><span>Ihr Wissen, Ihre Kontakte, Ihre Unterschrift: Vieles hängt an Ihnen persönlich. Ein Plan B existiert oft nur im Kopf.</span></span><span class="ken-tag" aria-hidden="true">Kenne ich</span></button></li><li><button type="button" class="ken" aria-pressed="false"><span class="ken-box" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg></span><span class="ken-t"><b>Versicherung? Irgendwann mal abgeschlossen.</b><span>Ob die Verträge zu Ihrem heutigen Betrieb passen, hat lange niemand geprüft. Seitdem sind vielleicht neue Fahrzeuge oder Mitarbeitende dazugekommen.</span></span><span class="ken-tag" aria-hidden="true">Kenne ich</span></button></li></ul>
+      <p class="ken-result" aria-live="polite"><span data-ken-text>Wenn Sie sich in einem Punkt wiedererkennen, lohnt sich ein ehrlicher Blick auf diese drei Risiken.</span> <a href="#szenarien">Zu den Risiken <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
     </div>
   </div></section>
 
   <section id="szenarien"><div class="wrap">
-    <div class="head"><p class="eyebrow">Klartext</p><h2>Drei Situationen, über die kaum jemand spricht, bis sie eintreten.</h2><p>Keine Panikmache, sondern Alltag in Fahrschulen. Jede dieser Situationen kann einen gesunden Betrieb in kurzer Zeit in Schieflage bringen. Und für jede gibt es eine Absicherung.</p></div>
+    <div class="head"><p class="eyebrow">Klartext</p><h2>Wie gut ist Ihre Fahrschule auf diese drei Situationen vorbereitet?</h2><p>Die Beispiele zeigen, welche Kosten entstehen können und worauf es bei der Absicherung ankommt.</p></div>
     <div class="rs">
       <nav class="rs-nav" aria-label="Die drei Risiken"><p class="rs-head">Die drei Risiken</p><a href="#inhaber" data-rs="inhaber"><span class="rs-n">1</span><span><b>Sie fallen aus</b><small>Wer führt Ihren Betrieb?</small></span></a><a href="#fahrlehrer" data-rs="fahrlehrer"><span class="rs-n">2</span><span><b>Ein Fahrlehrer fällt aus</b><small>Stunden und Prüfungen platzen</small></span></a><a href="#vorwurf" data-rs="vorwurf"><span class="rs-n">3</span><span><b>Ein falscher Vorwurf</b><small>Ermittlungen gegen Ihr Team</small></span></a><span class="rs-bar" aria-hidden="true"><i></i></span></nav>
       <div class="rs-panels">
@@ -574,52 +579,52 @@ footer .legal{font-size:13px;line-height:1.6;max-width:1100px}
         <h3>Sie fallen aus. Für Wochen.</h3>
         <div class="panel-grid">
           <div class="panel-story"><p class="story">Montagmorgen, Bandscheibenvorfall. Oder ein Unfall auf dem Weg zur Fahrschule. Die Ärztin sagt: mindestens acht Wochen, vielleicht länger. Sie sind Inhaber:in, oft auch verantwortliche Leitung, Fahrlehrer:in und Büro in einer Person. Ab heute fehlt genau diese Person.</p><p class="q">Wie lange trägt Ihr Betrieb die Fixkosten ohne Sie?</p></div>
-          <div class="panel-then"><h4>Was dann passiert</h4><ul>
+          <div class="panel-then"><h4>Was passieren kann</h4><ul>
           <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Ihre eigenen Fahrstunden und Ihr Unterricht fallen weg, und damit Ihr wichtigster Umsatz.</li>
           <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Miete, Fahrzeugleasing, Versicherungen und Gehälter laufen jeden Monat weiter.</li>
           <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Anmeldungen, Abrechnungen und Prüfungsplanung bleiben liegen.</li>
           <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Fahrschüler:innen werden unruhig und wechseln im schlimmsten Fall die Fahrschule.</li>
         </ul></div>
         </div>
-        <div class="panel-sol" id="sol-inhaber"><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><circle cx="12" cy="10" r="2.5"/><path d="M8.5 16c.6-1.7 1.9-2.6 3.5-2.6s2.9.9 3.5 2.6"/></svg></span><div><p class="for">Die Absicherung · Wenn Sie ausfallen</p><h4>Inhaberausfallversicherung</h4><p>Fallen Sie krankheits- oder unfallbedingt aus, hilft sie, die laufenden Kosten Ihres Betriebs weiter zu tragen, bis Sie wieder da sind.</p><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Fixkosten wie Miete, Leasing und Gehälter im Blick</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Zeit gewinnen, statt Entscheidungen unter Druck zu treffen</li></ul></div></div>
+        <div class="panel-sol" id="sol-inhaber"><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><circle cx="12" cy="10" r="2.5"/><path d="M8.5 16c.6-1.7 1.9-2.6 3.5-2.6s2.9.9 3.5 2.6"/></svg></span><div><p class="for">Die Absicherung · Wenn Sie ausfallen</p><h4>Inhaberausfallversicherung</h4><p>Bei einem längeren Ausfall nach einem Unfall kann ein vereinbarter Tagessatz helfen, laufende Kosten zu tragen. Krankheit lässt sich zusätzlich absichern. Bei SIGNAL IDUNA gilt der Schutz ab 60 % Arbeitsunfähigkeit nach der vereinbarten Karenzzeit für höchstens 365 Leistungstage.</p><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Fixkosten wie Miete, Leasing und Gehälter im Blick</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Zeit gewinnen, statt Entscheidungen unter Druck zu treffen</li></ul></div></div>
       </article><article class="panel" id="fahrlehrer">
         <p class="panel-tag"><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9.5 14l5 5M14.5 14l-5 5"/></svg></i>Risiko 2 · Fahrlehrerausfall</p>
         <h3>Ihr Fahrlehrer fällt aus. Der Kalender ist voll.</h3>
         <div class="panel-grid">
           <div class="panel-story"><p class="story">Ihr erfahrenster Fahrlehrer meldet sich krank, zuerst für zwei Wochen, dann für drei Monate. Seine Fahrschüler:innen stehen kurz vor der Prüfung, die Termine sind gebucht. Ersatz zu finden dauert, denn Fahrlehrer:innen sind knapp.</p><p class="q">Was kostet es Sie, wenn eine Schlüsselperson ein Quartal fehlt?</p></div>
-          <div class="panel-then"><h4>Was dann passiert</h4><ul>
+          <div class="panel-then"><h4>Was passieren kann</h4><ul>
           <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Seine Fahrstunden fallen Woche für Woche weg. Der Umsatz dieser Stunden kommt nicht zurück.</li>
           <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Prüfungstermine müssen verschoben werden, neue Termine bedeuten oft lange Wartezeiten.</li>
           <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Das Fahrzeug steht, die Kosten dafür nicht.</li>
           <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Enttäuschte Fahrschüler:innen, schlechte Bewertungen, Mehrarbeit für das übrige Team.</li>
         </ul></div>
         </div>
-        <div class="panel-sol" id="sol-keyman"><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8.7-8.7M16 7l2.5 2.5M14 9l2 2"/></svg></span><div><p class="for">Die Absicherung · Wenn eine Schlüsselperson fehlt</p><h4>Keyman-Versicherung</h4><p>Fällt eine Person aus, an der Ihr Betrieb hängt, zum Beispiel Ihr wichtigster Fahrlehrer, verschafft sie Ihrem Betrieb finanziellen Spielraum. Je nach Vertrag gilt das bei schwerer Krankheit, Berufsunfähigkeit oder Tod.</p><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Umsatzausfall und Ersatzsuche überbrücken</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Auf die Personen zugeschnitten, die für Ihren Betrieb wichtig sind</li></ul></div></div>
+        <div class="panel-sol" id="sol-keyman"><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8.7-8.7M16 7l2.5 2.5M14 9l2 2"/></svg></span><div><p class="for">Die Absicherung · Wenn eine Schlüsselperson fehlt</p><h4>Keyman-Versicherung</h4><p>Eine Krankschreibung allein löst keine automatische Zahlung aus. Entscheidend ist, welche Schlüsselperson und welches Ereignis im Vertrag versichert sind. Prüfen Sie beispielsweise, ob eine genau definierte schwere Erkrankung oder der Todesfall abgesichert ist.</p><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Finanzbedarf für die Ersatzsuche ermitteln</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Auf die Personen zugeschnitten, die für Ihren Betrieb wichtig sind</li></ul></div></div>
       </article><article class="panel" id="vorwurf">
         <p class="panel-tag"><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 10v4M12 17h.01"/></svg></i>Risiko 3 · Falscher Vorwurf</p>
         <h3>Ein Vorwurf nach der Fahrstunde.</h3>
         <div class="panel-grid">
           <div class="panel-story"><p class="story">Eine Fahrschülerin wirft Ihrem Fahrlehrer nach der Stunde Belästigung vor. Oder ein Fahrschüler behauptet, er sei genötigt oder verletzt worden. Ob es stimmt, spielt zunächst keine Rolle: Es wird Anzeige erstattet, die Polizei ermittelt. Im Auto gab es keine Zeugen.</p><p class="q">Wer bezahlt Ihre Verteidigung, wenn der Vorwurf falsch ist?</p></div>
-          <div class="panel-then"><h4>Was dann passiert</h4><ul>
-          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Ein Strafverteidiger ist vom ersten Tag an nötig. Die Kosten tragen Sie selbst.</li>
-          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Viele normale Rechtsschutzverträge zahlen nicht, wenn eine vorsätzliche Straftat vorgeworfen wird.</li>
+          <div class="panel-then"><h4>Was passieren kann</h4><ul>
+          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Früher anwaltlicher Rat kann sinnvoll sein. Dabei können Kosten entstehen.</li>
+          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Ob Ihr Rechtsschutz greift, hängt auch vom konkreten Vorwurf ab.</li>
           <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>Das Verfahren kann sich über Monate ziehen, auch wenn es am Ende eingestellt wird.</li>
           <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>In der Region spricht es sich herum. Ihr Ruf steht auf dem Spiel.</li>
         </ul></div>
         </div>
-        <div class="panel-sol" id="sol-recht"><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0L7 7ZM17 7l-3 7a3 3 0 0 0 6 0l-3-7ZM8 21h8"/></svg></span><div><p class="for">Die Absicherung · Wenn ein Vorwurf im Raum steht</p><h4>Erweiterter Strafrechtsschutz</h4><p>Er übernimmt Anwalts- und Verfahrenskosten, wenn gegen Sie oder Ihre Fahrlehrer:innen ermittelt wird, auch wenn eine vorsätzliche Tat vorgeworfen wird. Wichtig: Wird jemand rechtskräftig wegen einer Vorsatztat verurteilt, entfällt der Schutz in der Regel nachträglich.</p><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Verteidigung ab dem ersten Tag der Ermittlungen</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Ergänzt Ihren bestehenden Rechtsschutz</li></ul></div></div>
+        <div class="panel-sol" id="sol-recht"><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0L7 7ZM17 7l-3 7a3 3 0 0 0 6 0l-3-7ZM8 21h8"/></svg></span><div><p class="for">Die Absicherung · Wenn ein Vorwurf im Raum steht</p><h4>Erweiterter Strafrechtsschutz</h4><p>Bei bestimmten vorgeworfenen Vergehen kann der erweiterte Strafrechtsschutz die Verteidigungskosten auch bei einem Vorsatzvorwurf übernehmen. Maßgeblich sind der Vorwurf, der versicherte Personenkreis und die Bedingungen. Eine Verurteilung wegen Vorsatzes kann den Schutz entfallen lassen.</p><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Geltungsbereich für Ihr Team prüfen</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Vorhandenen Rechtsschutz abgleichen</li></ul></div></div>
       </article>
       </div>
     </div>
     <div class="tailor">
       <span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 9.8 9.8 3 12l6.8 2.2L12 21l2.2-6.8L21 12l-6.8-2.2L12 3Z"/></svg></span>
       <div><h3>Maßgeschneidert für Partnerfahrschulen</h3><p>Für Partnerfahrschulen gibt es besondere, auf den Fahrschulbetrieb zugeschnittene Versicherungslösungen. Was davon zu Ihnen passt, besprechen wir persönlich.</p></div>
-      <a class="btn btn-cta" href="#termin" data-cta>Termin buchen <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-cta" href="#termin" data-cta>Termin anfragen <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
     <p class="fine">Umfang und Leistungen richten sich nach den jeweiligen Versicherungsbedingungen. Versicherungsinformationen, Beratung, Produktauswahl, Dokumentation und eine mögliche Vermittlung erfolgen durch Steven Dragojevic als angestellten Mitarbeiter im Versicherungsvertrieb der SIGNAL IDUNA Allgemeine Versicherung Aktiengesellschaft. Es findet kein unabhängiger Marktvergleich statt. Kontakt und Abschluss sind freiwillig. <a href="https://signal-iduna-agentur.de/steven.dragojevic/vermittlerinformationen/?advnr=3276452" target="_blank" rel="noopener noreferrer">Erstinformation (Vermittlerinformation)</a></p>
     <div class="band">
-      <div><h2>Wäre Ihre Fahrschule auf diese drei Fälle vorbereitet?</h2><p>Das finden wir in 20 Minuten gemeinsam heraus. Sie sehen danach klar, wo Ihr Betrieb gut steht und wo nicht.</p></div>
-      <div class="acts"><a class="btn btn-cta" href="#termin" data-cta>Erstgespräch buchen <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div><h2>Wäre Ihre Fahrschule auf diese drei Fälle vorbereitet?</h2><p>In 20 Minuten verschaffen wir uns einen ersten Überblick und halten offene Fragen fest.</p></div>
+      <div class="acts"><a class="btn btn-cta" href="#termin" data-cta>Erstgespräch anfragen <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
   </div>
   </div></section>
@@ -630,11 +635,11 @@ footer .legal{font-size:13px;line-height:1.6;max-width:1100px}
       <div class="reel" id="reel">
         <div class="reel-poster">
           <span class="reel-badge"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Reel</span>
-          <button class="reel-play" type="button" data-reel="https://www.instagram.com/reel/Df97D1FxzvY/embed/" aria-label="Instagram-Video laden und abspielen"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+          <button class="reel-play" type="button" aria-describedby="reel-info" data-reel="https://www.instagram.com/reel/Df97D1FxzvY/embed/" aria-label="Instagram-Video laden und abspielen"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
           <p class="reel-title">Zu Gast in der A1 Fahrschule</p>
           <p class="reel-text">Steven mit LANE SWITCH bei der A1 Fahrschule in Herne-Wanne-Eickel.</p>
-          <button class="btn btn-cta reel-load" type="button" data-reel="https://www.instagram.com/reel/Df97D1FxzvY/embed/">Video laden <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
-          <p class="reel-note">Mit dem Laden wird Instagram eingebunden und es werden Daten an Meta übertragen. Mehr dazu im <a href="/datenschutz/#instagram">Datenschutz</a>. Oder <a href="https://www.instagram.com/reel/Df97D1FxzvY/" target="_blank" rel="noopener noreferrer">direkt auf Instagram ansehen</a>.</p>
+          <button class="btn btn-cta reel-load" type="button" aria-describedby="reel-info" data-reel="https://www.instagram.com/reel/Df97D1FxzvY/embed/">Video laden <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+          <p id="reel-info" class="reel-note">Mit Klick stimmen Sie der Übertragung an Meta (Instagram) zu. Cookies und Datenübertragung in die USA sind möglich. Details im <a href="/datenschutz/#instagram">Datenschutz</a>. Oder <a href="https://www.instagram.com/reel/Df97D1FxzvY/" target="_blank" rel="noopener noreferrer">direkt auf Instagram ansehen</a>.</p>
         </div>
       </div>
       <div class="partners partners-stack">
@@ -653,7 +658,7 @@ footer .legal{font-size:13px;line-height:1.6;max-width:1100px}
       <div class="partner partner-next">
         <div class="top"><span class="mono" aria-hidden="true" style="background:var(--accent);color:var(--navy)">+</span><div><h3>Ihre Fahrschule?</h3></div></div>
         <p>Wir lernen uns in einem kurzen Gespräch kennen. Danach entscheiden Sie in Ruhe, ob und wie wir zusammenarbeiten.</p>
-        <a class="btn btn-cta" href="#termin" data-cta>Termin buchen <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-cta" href="#termin" data-cta>Termin anfragen <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
   </div></section>
@@ -670,23 +675,23 @@ footer .legal{font-size:13px;line-height:1.6;max-width:1100px}
         <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Sie erreichen mich direkt per Telefon und WhatsApp.</li>
         <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Versicherungsberatung als angestellter Vermittler der SIGNAL IDUNA in Herne.</li>
       </ul>
-      <div class="about-acts"><a class="btn btn-cta" href="#termin" data-cta>Termin mit mir buchen <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-line" href="https://www.instagram.com/laneswitch.de/" target="_blank" rel="noopener noreferrer"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Mir auf Instagram folgen</a></div>
+      <div class="about-acts"><a class="btn btn-cta" href="#termin" data-cta>Gespräch anfragen <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-line" href="https://www.instagram.com/laneswitch.de/" target="_blank" rel="noopener noreferrer"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Mir auf Instagram folgen</a></div>
     </div>
   </div></section>
 
   <section id="mehrwert"><div class="wrap">
-    <div class="head"><p class="eyebrow">Der Unterschied</p><h2>Die Versicherung bekommen Sie überall. Alles andere bekommen Sie nur hier.</h2><p>Ein üblicher Versicherer schließt den Vertrag ab und meldet sich dann erst wieder, wenn die nächste Beitragsrechnung kommt. LANE SWITCH bleibt an Ihrer Seite: mit Werkzeugen für Ihren Betrieb, Mehrwerten für Ihre Fahrschüler:innen und der Möglichkeit, nebenbei etwas dazuzuverdienen.</p></div>
+    <div class="head"><p class="eyebrow">Der Unterschied</p><h2>Was bleibt nach dem ersten Gespräch?</h2><p>Ich begleite Sie persönlich. Gemeinsam wählen wir aus, was Ihrer Fahrschule hilft, vom Gastbeitrag im Unterricht bis zum digitalen Fahrschul-Navigator.</p></div>
     <div class="compare">
-      <div class="cmp cmp-usual"><p class="cmp-tag">Üblich</p><h3>Vertrag, Rechnung, weg.</h3><ul>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Vertrag abschließen, Beitrag zahlen</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Kontakt meist erst im Schadenfall</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Nichts für Ihre Fahrschüler:innen</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Kein Nutzen für Ihren Alltag</li></ul></div>
-      <div class="cmp cmp-ls"><p class="cmp-tag">Mit LANE SWITCH</p><h3>Absicherung plus alles, was dazugehört.</h3><ul>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Absicherung für die drei großen Risiken Ihres Betriebs</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Persönlicher Ansprechpartner aus Herne, der bleibt</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Kostenfreie Mehrwerte für Betrieb und Fahrschüler:innen</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Auf Wunsch zusätzliche Einnahmen als Tippgeber</li></ul></div>
+      <div class="cmp cmp-usual"><p class="cmp-tag">Ihre Fragen</p><h3>Wo braucht Ihr Betrieb Unterstützung?</h3><ul>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Wie lange reichen die Rücklagen?</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Wer springt bei einem Ausfall ein?</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Was hilft Ihren Fahrschüler:innen?</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Welche Abläufe kosten Sie Zeit?</li></ul></div>
+      <div class="cmp cmp-ls"><p class="cmp-tag">Mit LANE SWITCH</p><h3>Was wir gemeinsam angehen</h3><ul>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Risiken und bestehenden Schutz prüfen</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Persönlicher Ansprechpartner aus Herne, der bleibt</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Kostenfreie Mehrwerte für Betrieb und Fahrschüler:innen</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Auf Wunsch eine Tippgebervereinbarung prüfen</li></ul></div>
     </div>
     <p class="swipe-hint"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Zum Weiterblättern wischen</p>
     <div class="groups swipe" data-swipe>
       <article class="group"><p class="for">Für Ihren Betrieb</p><h3>Werkzeuge, die Arbeit abnehmen</h3><ul class="perks">
         <li><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5zM9 11h6M9 15h6"/></svg></span><span><b>Fahrschul-Navigator</b><span>Die häufigen Fragen vor der Anmeldung gebündelt beantwortet, als Online-Ausgabe und PDF.</span></span></li>
-        <li><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 9.8 9.8 3 12l6.8 2.2L12 21l2.2-6.8L21 12l-6.8-2.2L12 3Z"/></svg></span><span><b>LANESWITCH AI Studio</b><span>Schritt für Schritt zu eigenen Social-Media-Beiträgen, die nach Ihrer Fahrschule aussehen.</span></span></li>
+        <li><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 9.8 9.8 3 12l6.8 2.2L12 21l2.2-6.8L21 12l-6.8-2.2L12 3Z"/></svg></span><span><b><a class="studio-demo" href="https://laneswitch.online/ai-studio/demo/">LANESWITCH AI Studio · Demo</a></b><span>Schritt für Schritt zu eigenen Social-Media-Beiträgen, die nach Ihrer Fahrschule aussehen.</span></span></li>
         <li><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11ZM12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/></svg></span><span><b>Sichtbar als Partnerfahrschule</b><span>Eigenes Profil auf laneswitch.online und Vorstellung auf Instagram.</span></span></li>
         <li><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20L12 3ZM12 10v4M12 17h.01"/></svg></span><span><b>Notfallcenter und Vorlagen</b><span>Klare Abläufe und druckbare Hilfen für den Ernstfall im Betrieb.</span></span></li>
       </ul></article>
@@ -696,15 +701,15 @@ footer .legal{font-size:13px;line-height:1.6;max-width:1100px}
         <li><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM6 15V9a4 4 0 0 1 4-4h6M18 9v6a4 4 0 0 1-4 4H8"/></svg></span><span><b>Persönlicher Fahrplan</b><span>Begleitet Schritt für Schritt bis nach der Prüfung und zum ersten eigenen Auto.</span></span></li>
         <li><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16h14l-1.5-5.5A2 2 0 0 0 15.6 9H8.4a2 2 0 0 0-1.9 1.5L5 16ZM4 16v3h3v-3M17 16v3h3v-3"/></svg></span><span><b>Unfallhelfer und Kostenrechner</b><span>Hilfe im Ernstfall und ein ehrlicher Blick auf die Kosten fürs erste Auto.</span></span></li>
       </ul></article>
-      <article class="group group-earn"><p class="for">Für Sie</p><h3>Nebenbei etwas dazuverdienen</h3>
+      <article class="group group-earn"><p class="for">Für Sie</p><h3>Freiwillig den Kontakt ermöglichen</h3>
         <p>Ihre Fahrschüler:innen bekommen über Ihren eigenen QR-Code einen festen Ansprechpartner für Versicherungsfragen. Ihr Team gibt nur den Hinweis, es berät nicht und verkauft nichts.</p>
-        <p>Auf Wunsch schließen wir eine Tippgebervereinbarung. Die Vergütung wird vorab individuell und transparent vereinbart.</p>
+        <p>Interessierte nehmen selbst Kontakt auf. Sie geben keine Schülerdaten weiter. Ob und unter welchen Bedingungen eine Vergütung möglich ist, klären wir vorab in einer gesonderten Vereinbarung.</p>
         <a class="btn btn-cta" href="#termin" data-cta>Im Gespräch klären <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
     </div>
     <div class="band band-close">
-      <div><h2>Unterm Strich: Die Absicherung brauchen Sie sowieso. Die Mehrwerte gibt es nur hier.</h2><p>Warum also woanders abschließen? Lernen wir uns in 20 Minuten kennen.</p></div>
-      <div class="acts"><a class="btn btn-cta" href="#termin" data-cta>Erstgespräch buchen <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div><h2>Welche Unterstützung passt zu Ihrer Fahrschule?</h2><p>In 20 Minuten klären wir, wo Sie ansetzen möchten.</p></div>
+      <div class="acts"><a class="btn btn-cta" href="#termin" data-cta>Erstgespräch anfragen <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
   </div></section>
 
@@ -728,7 +733,7 @@ footer .legal{font-size:13px;line-height:1.6;max-width:1100px}
   <section id="ablauf"><div class="wrap">
     <div class="head"><p class="eyebrow">So geht es weiter</p><h2>In drei Schritten zur Klarheit.</h2></div>
     <ol class="steps">
-      <li class="step"><span class="n">1</span><b>Termin buchen</b><p>Sie wählen einen Termin für ein Erstgespräch, online oder bei Ihnen vor Ort.</p></li>
+      <li class="step"><span class="n">1</span><b>Termin anfragen</b><p>Wir stimmen einen Termin ab, online oder bei Ihnen vor Ort.</p></li>
       <li class="step"><span class="n">2</span><b>Gemeinsam prüfen</b><p>In rund 20 Minuten schauen wir auf Ihren Betrieb und die drei Risiken. Was haben Sie schon, wo sind Lücken?</p></li>
       <li class="step"><span class="n">3</span><b>In Ruhe entscheiden</b><p>Sie bekommen eine klare Empfehlung und entscheiden selbst, was Sie umsetzen. Ohne Druck.</p></li>
     </ol>
@@ -736,20 +741,20 @@ footer .legal{font-size:13px;line-height:1.6;max-width:1100px}
 
   <section class="alt" id="faq"><div class="wrap faq-wrap">
     <div class="head"><p class="eyebrow">Häufige Fragen</p><h2>Was Fahrschulinhaber:innen vorher wissen wollen.</h2><p>Ihre Frage ist nicht dabei? Schreiben Sie mir einfach kurz per WhatsApp.</p><div class="acts-inline"><a class="btn btn-ghost" href="https://wa.me/491727937262?text=Hallo%20Steven%2C%20ich%20interessiere%20mich%20f%C3%BCr%20LANE%20SWITCH%20f%C3%BCr%20meine%20Fahrschule." target="_blank" rel="noopener noreferrer"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.7L4 20ZM9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.2-1.7-1-1 .6a4 4 0 0 1-2-2l.6-1-1-1.7L9.5 9"/></svg>Frage per WhatsApp</a></div></div>
-    <div class="faq"><details><summary>Was kostet mich LANE SWITCH?<span aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Das Erstgespräch ist kostenlos und unverbindlich. Die Mehrwerte wie Navigator, AI Studio, Gastbeitrag im Unterricht und die Werkzeuge für Ihre Fahrschüler:innen sind für Partnerfahrschulen kostenfrei. Für eine Versicherung zahlen Sie nur dann einen Beitrag, wenn Sie sich dafür entscheiden. Wie hoch er ist, hängt vom gewählten Schutz ab.</p></details><details><summary>Muss ich eine Versicherung abschließen, um Partnerfahrschule zu werden?<span aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Nein. Die Partnerschaft und alle Mehrwerte sind nicht an einen Vertragsabschluss gebunden. Zum Kennenlernen gehört aber immer ein gemeinsamer Blick auf die Absicherung Ihres Betriebs, denn genau dafür ist LANE SWITCH entstanden. Was Sie daraus machen, entscheiden Sie.</p></details><details><summary>Muss ich meine bestehenden Verträge kündigen?<span aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Nein. Wir schauen uns zuerst an, was Sie bereits haben. Ergänzt wird nur dort, wo Ihr Betrieb tatsächlich ungeschützt ist. Ob Sie etwas ändern, entscheiden allein Sie.</p></details><details><summary>Muss mein Team etwas verkaufen?<span aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Nein. Ihr Team gibt höchstens den Hinweis auf den QR-Code weiter. Es berät nicht und verkauft nichts. Ihre Fahrschüler:innen entscheiden selbst, ob sie sich melden.</p></details><details><summary>Wie viel Zeit kostet mich das?<span aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Das Erstgespräch dauert rund 20 Minuten, online oder bei Ihnen vor Ort. Den Gastbeitrag im Theorieunterricht übernehme ich selbst, und die Werkzeuge für Ihre Fahrschüler:innen nutzen Sie ohne zusätzlichen Aufwand.</p></details><details><summary>Wie funktioniert die Tippgebervereinbarung?<span aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Sie ist freiwillig. Ihre Fahrschüler:innen erhalten über Ihren eigenen QR-Code einen festen Ansprechpartner für Versicherungsfragen. Wenn Sie möchten, schließen wir eine Tippgebervereinbarung, die Vergütung wird vorab individuell und transparent vereinbart.</p></details><details><summary>Ist LANE SWITCH ein Versicherer oder Makler?<span aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Nein. LANE SWITCH ist ein Partnerkonzept für Fahrschulen. Beratung und Vermittlung von Versicherungen erfolgen durch mich als angestellten Vermittler der SIGNAL IDUNA. Alle Pflichtangaben finden Sie in der <a href="https://signal-iduna-agentur.de/steven.dragojevic/vermittlerinformationen/?advnr=3276452" target="_blank" rel="noopener noreferrer">Erstinformation</a>.</p></details><details><summary>Meine Fahrschule liegt nicht in Herne. Geht das trotzdem?<span aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Ja. Das Erstgespräch und der Gastbeitrag im Unterricht funktionieren auch online, zum Beispiel über den Bildschirm in Ihrem Unterrichtsraum. Vor Ort komme ich nach Absprache.</p></details></div>
+    <div class="faq"><details><summary>Was kostet mich LANE SWITCH?<span aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Das Erstgespräch ist kostenlos und unverbindlich. Die Mehrwerte wie Navigator, AI Studio, Gastbeitrag im Unterricht und die Werkzeuge für Ihre Fahrschüler:innen sind für Partnerfahrschulen kostenfrei. Für eine Versicherung zahlen Sie nur dann einen Beitrag, wenn Sie sich dafür entscheiden. Wie hoch er ist, hängt vom gewählten Schutz ab.</p></details><details><summary>Muss ich eine Versicherung abschließen, um Partnerfahrschule zu werden?<span aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Nein. Die Partnerschaft und alle Mehrwerte sind nicht an einen Vertragsabschluss gebunden. Zum Kennenlernen gehört aber immer ein gemeinsamer Blick auf die Absicherung Ihres Betriebs, denn genau dafür ist LANE SWITCH entstanden. Was Sie daraus machen, entscheiden Sie.</p></details><details><summary>Muss ich meine bestehenden Verträge kündigen?<span aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Nein. Wir schauen uns zuerst an, was Sie bereits haben. Ergänzt wird nur dort, wo Ihr Betrieb tatsächlich ungeschützt ist. Ob Sie etwas ändern, entscheiden allein Sie.</p></details><details><summary>Muss mein Team etwas verkaufen?<span aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Nein. Ihr Team gibt höchstens den Hinweis auf den QR-Code weiter. Es berät nicht und verkauft nichts. Ihre Fahrschüler:innen entscheiden selbst, ob sie sich melden.</p></details><details><summary>Wie viel Zeit kostet mich das?<span aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Das Erstgespräch dauert rund 20 Minuten, online oder bei Ihnen vor Ort. Den Gastbeitrag im Theorieunterricht übernehme ich selbst, und die Werkzeuge für Ihre Fahrschüler:innen nutzen Sie ohne zusätzlichen Aufwand.</p></details><details><summary>Wie funktioniert die Tippgebervereinbarung?<span aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Sie ist freiwillig. Ihre Fahrschüler:innen erhalten über Ihren eigenen QR-Code einen festen Ansprechpartner für Versicherungsfragen. Die Kontaktaufnahme bleibt freiwillig. Ihr Team gibt keine Schülerdaten weiter. Bedingungen und eine mögliche Vergütung vereinbaren wir gesondert.</p></details><details><summary>Ist LANE SWITCH ein Versicherer oder Makler?<span aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Nein. LANE SWITCH ist ein Partnerkonzept für Fahrschulen. Beratung und Vermittlung von Versicherungen erfolgen durch mich als angestellten Vermittler der SIGNAL IDUNA. Alle Pflichtangaben finden Sie in der <a href="https://signal-iduna-agentur.de/steven.dragojevic/vermittlerinformationen/?advnr=3276452" target="_blank" rel="noopener noreferrer">Erstinformation</a>.</p></details><details><summary>Meine Fahrschule liegt nicht in Herne. Geht das trotzdem?<span aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Ja. Das Erstgespräch und der Gastbeitrag im Unterricht funktionieren auch online, zum Beispiel über den Bildschirm in Ihrem Unterrichtsraum. Vor Ort komme ich nach Absprache.</p></details></div>
   </div></section>
 
   <section id="termin"><div class="wrap">
     <div class="contact">
       <div style="display:grid;gap:16px">
         <p class="eyebrow" style="color:var(--accent)">Erstgespräch</p>
-        <h2>Vorher absichern oder hinterher bereuen?</h2>
+        <h2>Wann passt es Ihnen?</h2>
         <p>Ein Ausfall kündigt sich nicht an. Ein Gespräch dauert 20 Minuten. Rufen Sie an, schreiben Sie per WhatsApp oder nutzen Sie das Kontaktformular. Ich melde mich schnell und wir finden einen Termin, der in Ihren Fahrschulalltag passt.</p>
         <div class="actions">
           <a class="btn btn-cta" href="#termin" data-cta data-booking hidden>Termin online buchen <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a class="btn btn-cta" href="tel:+491727937262" data-booking-alt>Jetzt anrufen <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
           <a class="btn btn-line" href="https://wa.me/491727937262?text=Hallo%20Steven%2C%20ich%20interessiere%20mich%20f%C3%BCr%20LANE%20SWITCH%20f%C3%BCr%20meine%20Fahrschule." target="_blank" rel="noopener noreferrer"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.7L4 20ZM9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.2-1.7-1-1 .6a4 4 0 0 1-2-2l.6-1-1-1.7L9.5 9"/></svg>WhatsApp</a>
-          <a class="btn btn-line" href="https://laneswitch.online/konzept/kontakt/">Kontaktformular</a>
+          <a class="btn btn-line" href="https://laneswitch.online/?zielgruppe=school#kontakt">Kontaktformular</a>
         </div>
       </div>
       <div class="person">
@@ -767,7 +772,7 @@ footer .legal{font-size:13px;line-height:1.6;max-width:1100px}
 </div></footer>
 
 <div class="sticky" id="sticky" aria-hidden="true">
-  <a class="btn btn-cta" href="#termin" data-cta tabindex="-1">Termin buchen <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <a class="btn btn-cta" href="#termin" data-cta tabindex="-1">Termin anfragen <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   <a class="btn btn-primary call" href="https://wa.me/491727937262?text=Hallo%20Steven%2C%20ich%20interessiere%20mich%20f%C3%BCr%20LANE%20SWITCH%20f%C3%BCr%20meine%20Fahrschule." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp schreiben" tabindex="-1"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.7L4 20ZM9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.2-1.7-1-1 .6a4 4 0 0 1-2-2l.6-1-1-1.7L9.5 9"/></svg></a>
   <a class="btn btn-primary call" href="tel:+491727937262" aria-label="Anrufen" tabindex="-1"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
 </div>
@@ -818,7 +823,7 @@ const tl=()=>{if(!steps)return;const r=steps.getBoundingClientRect();const mid=i
 if(mobile.matches){const p=Math.max(0,Math.min(1,(mid-r.top)/r.height));steps.style.setProperty('--p',p.toFixed(3));items.forEach(it=>it.classList.toggle('done',it.getBoundingClientRect().top+20<mid))}
 else{const p=Math.max(0,Math.min(1,(innerHeight*.9-r.top)/(innerHeight*.45)));steps.style.setProperty('--p',p.toFixed(3))}};addEventListener('scroll',()=>requestAnimationFrame(tl),{passive:true});tl();})();
 (()=>{const btns=[...document.querySelectorAll('.ken')];const out=document.querySelector('[data-ken-text]');if(!btns.length)return;
-const txt=['Wenn Sie sich in einem Punkt wiedererkennen, lohnt sich ein ehrlicher Blick auf die drei größten Risiken.','Ein Punkt trifft zu. Dann sollten Sie die drei größten Risiken kennen.','Zwei von drei Punkten treffen zu. Dann lohnt sich ein ehrlicher Blick auf die Risiken.','Alle drei Punkte treffen zu. Dann sollten wir reden, und zwar bald.'];
+const txt=['Wenn Sie sich in einem Punkt wiedererkennen, lohnt sich ein ehrlicher Blick auf diese drei Risiken.','Ein Punkt trifft zu. Dann sollten Sie diese drei Risiken kennen.','Zwei von drei Punkten treffen zu. Dann lohnt sich ein ehrlicher Blick auf die Risiken.','Alle drei Punkte treffen zu. Dann sollten wir reden, und zwar bald.'];
 btns.forEach(b=>b.addEventListener('click',()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');out.textContent=txt[btns.filter(x=>x.getAttribute('aria-pressed')==='true').length]}));})();
 (()=>{const links=[...document.querySelectorAll('.rs-nav a')];const panels=[...document.querySelectorAll('.panel')];const wrap=document.querySelector('.rs-panels');const bar=document.querySelector('.rs-nav');if(!panels.length)return;
 document.querySelectorAll('.panel-then li').forEach(li=>li.style.setProperty('--i',[...li.parentElement.children].indexOf(li)));
@@ -828,7 +833,10 @@ const r=wrap.getBoundingClientRect();bar.style.setProperty('--p',Math.max(0,Math
 addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});addEventListener('resize',upd);upd();})();
 (()=>{document.querySelectorAll('[data-reel]').forEach(b=>b.addEventListener('click',()=>{const box=document.getElementById('reel');if(!box||box.querySelector('iframe'))return;
 const f=document.createElement('iframe');f.src=b.dataset.reel;f.title='Instagram-Reel: Steven zu Gast in der A1 Fahrschule';f.loading='lazy';f.allow='autoplay; encrypted-media; picture-in-picture; clipboard-write';f.setAttribute('allowfullscreen','');f.setAttribute('scrolling','no');
-box.innerHTML='';box.append(f);f.focus?.()}))})();
+const poster=box.querySelector('.reel-poster'),remove=document.createElement('button');
+remove.type='button';remove.className='btn btn-cta reel-remove';remove.textContent='Video entfernen';
+remove.onclick=()=>{f.remove();remove.remove();poster.hidden=false;b.focus()};
+poster.hidden=true;box.append(f,remove);remove.focus({preventScroll:true})}))})();
 </script>
 </body>
 </html>
