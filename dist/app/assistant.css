@@ -48,3 +48,6 @@ html[data-theme=dark] .ls-chat-send{background:var(--accent);color:var(--navy)}
 }
 @media(prefers-reduced-motion:reduce){.ls-typing i{animation:none}.ls-chat-log{scroll-behavior:auto}}
 @media print{.ls-chat{height:auto;max-height:none}.ls-chat-form,.ls-chat-tools,.ls-chat-note{display:none}}
+
+.ls-chat-log label.ls-chat-chip{display:flex;align-items:center;gap:8px;margin:12px 0;min-height:44px}
+.ls-chat-log label.ls-chat-chip input{flex:0 0 18px;width:18px;height:18px;margin:0;accent-color:var(--teal)}

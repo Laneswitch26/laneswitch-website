@@ -1,13 +1,12 @@
-import {FAQ,REVIEWED,AI_AVAILABLE,classifyLocal,canUseAI} from './assistant-knowledge.mjs?v=9';
-// Chat-style assistant (2026-10-29). Curated answers first; free questions go to grounded AI after a
-// one-time confirmation that lasts until the page is reloaded (kept only in memory) and can be switched off.
-let aiConsent; // undefined = not asked yet, true = agreed, false = declined/switched off
+import {FAQ,REVIEWED,AI_AVAILABLE,classifyLocal,canUseAI} from './assistant-knowledge.mjs?v=10';
+// Consent is scoped to the currently open chat, never persisted.
 const states={school:{messages:[],draft:''},learner:{messages:[],draft:''}};
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 const icon=d=>{const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('aria-hidden','true');s.setAttribute('class','icon');s.innerHTML=d;return s;};
 const SEND='<path d="M5 12h14m-6-6 6 6-6 6"/>';
 
 export function mountAssistant(root,audience){
+  let aiConsent;
   const school=audience==='school',state=states[school?'school':'learner'],you=school?'Sie':'du';
   const contact=school?'#kontakt':'/?zielgruppe=learner#kontakt';
   root.replaceChildren();root.className='ls-assistant';
@@ -44,11 +43,15 @@ export function mountAssistant(root,audience){
     if(r.kind==='answer'){const f=FAQ[r.id];body.push(el('p',f.title,'ls-msg-title'),el('p',f.text),link(r.id),el('p','Geprüfte Information · Stand '+REVIEWED,'ls-msg-meta'));}
     else if(r.kind==='ai'){body.push(el('p',r.text));const links=el('div',undefined,'ls-chat-links');r.sources.filter(id=>FAQ[id]).forEach(id=>links.append(link(id)));body.push(links,el('p','KI-Antwort aus geprüften LANE-SWITCH-Informationen','ls-msg-meta'));}
     else if(r.kind==='consent'){
-      body.push(el('p','Für freie Fragen nutze ich KI. Dazu wird '+(school?'Ihre':'deine')+' Frage an Cloudflare Workers AI übermittelt, auch außerhalb der EU möglich, ohne Chatverlauf. Antworten stützen sich nur auf geprüfte LANE-SWITCH-Informationen.'));
+      body.push(el('p','Unser Server erhält die Frage, Zielgruppe, Zustimmung und Version. Cloudflare Workers AI verarbeitet die Frage ohne Verlauf, auch außerhalb der EU möglich. Die KI lässt sich jederzeit ausschalten. Beim Verlassen oder mit „Neuer Chat“ endet die Zustimmung.'));
       const row=el('div',undefined,'ls-chat-topics');
-      const yes=el('button','Zustimmen & fragen','ls-chat-chip ls-chat-primary');yes.type='button';const no=el('button','Ohne KI fragen','ls-chat-chip');no.type='button';
+      const yes=el('button',m.question?'Zustimmen & fragen':'Zustimmen & KI einschalten','ls-chat-chip ls-chat-primary');yes.type='button';const no=el('button','Ohne KI fragen','ls-chat-chip');no.type='button';
       const a=el('a','Datenschutz','ls-chat-contact');a.href='/konzept/datenschutz/#assistent';
-      if(m.done){row.append(el('span',m.done,'ls-msg-meta'));}else{yes.onclick=()=>decide(m,true);no.onclick=()=>decide(m,false);row.append(yes,no,a);}
+      if(m.done){row.append(el('span',m.done,'ls-msg-meta'));}else{
+        const age=el('input');age.type='checkbox';age.required=true;
+        const confirmAge=el('label',undefined,'ls-chat-chip');confirmAge.append(age,document.createTextNode(' Ich bin mindestens 16 Jahre alt.'));
+        body.push(confirmAge);
+        yes.onclick=()=>{if(age.reportValidity())decide(m,true)};no.onclick=()=>decide(m,false);row.append(yes,no,a);}
       body.push(row);
     }
     else if(r.kind==='info')body.push(el('p',r.text));
@@ -89,7 +92,7 @@ export function mountAssistant(root,audience){
     if(local.kind==='suggest')return {kind:'suggest',ids:local.ids,offerAI:canUseAI(question),question};
     return {kind:'contact',offerAI:canUseAI(question),question};
   }
-  function decide(m,agree){aiConsent=agree;m.done=agree?'KI-Antworten eingeschaltet.':'Ohne KI weiter.';drawNote();const q=m.question;
+  function decide(m,agree){if(m.done)return;aiConsent=agree;m.done=agree?'Für diese Auswahl wurde zugestimmt.':'Ohne KI weiter.';drawNote();const q=m.question;
     if(!q){draw();return;}const local=classifyLocal(q);if(agree)askAI(q);else push({role:'bot',result:localOnly(q,local)});}
   function askWithConsent(question){
     if(aiConsent===true)return askAI(question);
@@ -114,7 +117,7 @@ export function mountAssistant(root,audience){
   };
   input.addEventListener('input',()=>state.draft=input.value);
   form.addEventListener('submit',e=>{e.preventDefault();submit(input.value);input.focus({preventScroll:true});});
-  reset.onclick=()=>{state.messages=[];state.draft='';input.value='';draw();input.focus();};
+  reset.onclick=()=>{aiConsent=undefined;drawNote();state.messages=[];state.draft='';input.value='';draw();input.focus();};
   drawNote();draw();
   // Fit the chat to the visible area so the page itself does not scroll; the log scrolls inside.
   if(window.scrollY>0)window.scrollTo({top:0});

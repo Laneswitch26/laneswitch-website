@@ -1,153 +1,41 @@
 {
   "version": 1,
   "audience": "school",
-  "checkedAt": "2026-11-21T06:58:51Z",
+  "checkedAt": "2026-12-18T10:33:59Z",
   "items": [
     {
-      "id": "adac-kraftstoffpreise-2026-11-18",
+      "id": "ikfz-fuehrerschein-20261216",
+      "category": "Führerschein & Alltag",
+      "status": "report",
+      "title": "Digitaler Führerschein im Unterricht erklären",
+      "summary": "Seit dem 16. Dezember ist der Führerschein in der i-Kfz-App verfügbar. Wer den digitalen Nachweis in Deutschland nutzt, muss in der Startphase ohne Lichtbild zusätzlich den Personalausweis oder Pass mitführen.",
+      "impact": "Für die letzte Theoriestunde bietet sich ein kurzer Hinweis zur Kontrolle nach bestandener Prüfung an.",
+      "action": "Zeigen Sie in der Abschlussbesprechung, welche Dokumente für die digitale Variante nötig sind. Nutzen Sie dafür ein Beispiel ohne persönliche Daten.",
+      "publishedAt": "2026-12-16T00:00:00+01:00",
+      "checkedAt": "2026-12-18T10:33:59Z",
+      "expiresAt": "2026-12-30T00:00:00+01:00",
+      "sources": [
+        {
+          "name": "Bundesministerium für Verkehr · 16.12.2026",
+          "url": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/119-i-kfz-app-bundesregierung-startet-digitalen-fuehrerschein.html"
+        }
+      ]
+    },
+    {
+      "id": "adac-kraftstoffpreise-2026-12-16",
       "category": "Tanken & Kosten",
       "status": "report",
-      "title": "ADAC: E10 und Diesel im Wochenvergleich günstiger",
-      "summary": "Die ADAC-Auswertung vom 18. November nennt bundesweit im Mittel 1,938 Euro je Liter Super E10 und 2,181 Euro für Diesel. Gegenüber der Vorwoche sind das 4,0 beziehungsweise 3,6 Cent weniger. Es handelt sich um Durchschnittswerte, nicht um örtliche Tankstellenangebote.",
-      "impact": "Bei 100 Litern entspricht der Wochenrückgang rechnerisch 4,00 Euro für E10 oder 3,60 Euro für Diesel. Für Ihre Fuhrparkkalkulation zählen die tatsächlich bezahlten Preise.",
-      "action": "Vergleichen Sie Tankstellen entlang Ihrer Routen und dokumentieren Sie die Kosten je Fahrzeug. Kalkulieren Sie keine dauerhaft sinkenden Preise ein.",
-      "publishedAt": "2026-11-18T00:00:00+01:00",
-      "checkedAt": "2026-11-19T07:04:28Z",
-      "expiresAt": "2026-11-26T00:00:00+01:00",
+      "title": "Fuhrparkplanung mit aktuellen Kraftstoffpreisen",
+      "summary": "Der ADAC ermittelte am 16. Dezember im Bundesmittel 1,842 Euro je Liter Super E10 und 2,056 Euro je Liter Diesel. Gegenüber der Vorwoche blieb E10 gleich. Diesel sank um 0,6 Cent pro Liter.",
+      "impact": "Für 100 Liter Diesel ergeben sich zu diesem Durchschnittspreis 205,60 Euro. Lokale Preise können abweichen.",
+      "action": "Vergleichen Sie die tatsächlichen Literpreise aus den Tankbelegen mit Ihrer Kalkulation.",
+      "publishedAt": "2026-12-16T00:00:00+01:00",
+      "checkedAt": "2026-12-18T10:33:59Z",
+      "expiresAt": "2026-12-23T00:00:00+01:00",
       "sources": [
         {
-          "name": "ADAC · eigene Kraftstoffpreisauswertung vom 18. November 2026",
-          "url": "https://presse.adac.de/meldungen/adac-ev/verkehr/spritpreise-benzin-und-diesel-weiter-gefallen.html"
-        }
-      ]
-    },
-    {
-      "id": "dguv-arbeitsunfallgeschehen-2025-2026-11-17",
-      "category": "Betrieb & Sicherheit",
-      "status": "report",
-      "title": "DGUV: Sturzunfälle können den Betrieb länger treffen",
-      "summary": "Die DGUV veröffentlicht am 17. November Daten für 2025: Nach meldepflichtigen Stolper-, Rutsch- und Sturzunfällen im Betrieb beträgt die Arbeitsunfähigkeit im Median zwölf Tage. Die Auswertung betrifft verschiedene Branchen und schließt Dienstwege und Straßenverkehr aus; sie liefert keine eigene Fahrschulquote.",
-      "impact": "Auch Räume und Zugänge Ihrer Fahrschule gehören zur Prävention. Der Median beschreibt die Mitte der erfassten Ausfallzeiten, keine Prognose für einzelne Beschäftigte oder Ihren Betrieb.",
-      "action": "Prüfen Sie Laufwege auf Kabel, lose Matten und Nässe. Klären Sie, wer Gefahren beseitigt und bei einem Personalausfall Termine übernimmt. Das sind unsere praktischen Empfehlungen aus dem Befund.",
-      "publishedAt": "2026-11-17T00:00:00+01:00",
-      "checkedAt": "2026-11-18T07:06:06Z",
-      "expiresAt": "2026-12-02T00:00:00+01:00",
-      "sources": [
-        {
-          "name": "DGUV · Arbeitsunfallgeschehen 2025, Mitteilung vom 17. November 2026",
-          "url": "https://www.dguv.de/de/mediencenter/pm/arbeitsunfallgeschehen-2025.jsp"
-        }
-      ]
-    },
-    {
-      "id": "dihk-phishing-datenabgleich-2026-11-09",
-      "category": "Cyber & Datenschutz",
-      "status": "report",
-      "title": "Falsche IHK-Mail: Frist am 20. November ist ein Köder",
-      "summary": "Weiterhin relevante Warnung vom 9. November: Laut DIHK verlangen betrügerische E-Mails einen Unternehmensdaten-Abgleich bis 20. November 2026. Ein verlinktes angebliches IHK-Portal fragt unter anderem IBAN und Kontoinhaber ab. Die genannte Frist stammt von den Betrügern.",
-      "impact": "Erhält Ihr Büro diese Nachricht, besteht dadurch keine echte Pflicht zum Datenabgleich. Auch eine angegebene echte DIHK-Telefonnummer macht die Mail nicht vertrauenswürdig.",
-      "action": "Klicken Sie den Button nicht an und geben Sie keine Daten ein. Löschen Sie die Nachricht; klären Sie Zweifel über selbst aufgerufene offizielle IHK-Kontaktwege. Informieren Sie Ihr Büroteam über die Masche.",
-      "publishedAt": "2026-11-09T00:00:00+01:00",
-      "checkedAt": "2026-11-19T07:04:28Z",
-      "expiresAt": "2026-11-24T00:00:00+01:00",
-      "sources": [
-        {
-          "name": "DIHK · Phishing-Warnung vom 9. November 2026",
-          "url": "https://www.dihk.de/de/warnung-datenklau-per-mail-sms-und-telefon-158562"
-        }
-      ]
-    },
-    {
-      "id": "recklinghausen-magdalenenstrasse-2026-11-16",
-      "category": "Region & Verkehr",
-      "status": "report",
-      "title": "Recklinghausen: Magdalenenstraße bleibt unterbrochen",
-      "summary": "Die Stadt meldet am 16. November eine Vollsperrung auf Höhe der Hausnummer 3 bis voraussichtlich 31. Januar 2028. Wegen Abriss- und Neubauarbeiten wird die Magdalenenstraße aus beiden Richtungen zur Sackgasse. Umleitungen sind ausgeschildert.",
-      "impact": "Die Unterbrechung betrifft längerfristig mögliche Ausbildungsrouten und Anfahrten zu Treffpunkten. Der genannte Endtermin ist eine Prognose der Stadt.",
-      "action": "Prüfen Sie betroffene Routen und die Erreichbarkeit Ihrer Treffpunkte. Informieren Sie betroffene Lernende; prüfen Sie bei späteren Fahrten erneut den Baustellenstand.",
-      "publishedAt": "2026-11-16T00:00:00+01:00",
-      "checkedAt": "2026-11-17T07:00:26Z",
-      "expiresAt": "2026-12-01T00:00:00+01:00",
-      "sources": [
-        {
-          "name": "Stadt Recklinghausen · Mitteilung vom 16. November 2026",
-          "url": "https://www.recklinghausen.de/inhalte/startseite/rathaus_politik/Pressestelle/Pressemitteilungen/index.asp?db=513&form=detail&id=32589"
-        }
-      ]
-    },
-    {
-      "id": "tuev-adas-metastudie-2026-11-11",
-      "category": "Fahrzeug & Sicherheit",
-      "status": "report",
-      "title": "Assistenzsysteme: Fehlende Warnung beweist keine volle Funktion",
-      "summary": "Eine am 11. November vorgestellte Metastudie von Prüforganisationen, FSD und TÜV-Verband beschreibt unerkannte Funktionseinbußen von Fahrassistenten, etwa durch fehlerhafte Sensorkalibrierung. Sie wertet vorhandene Untersuchungen aus; eine allgemeine Ausfallquote lässt sich daraus nicht ableiten. Erweiterte Funktionsprüfungen bei der HU werden gefordert, sind durch die Studie aber nicht vorgeschrieben.",
-      "impact": "Für Ihren Fuhrpark ist eine unauffällige Anzeige allein kein Nachweis intakter Assistenzsysteme. Reparaturen und Kalibrierung verdienen deshalb Aufmerksamkeit; die Studie begründet keinen pauschalen Austauschbedarf.",
-      "action": "Klären Sie nach Reparaturen mit der Werkstatt, ob Sensorik betroffen war und welche Kalibrierung erforderlich ist. Halten Sie dies in den Fahrzeugunterlagen fest und erklären Sie im Unterricht die Grenzen der Assistenz.",
-      "publishedAt": "2026-11-11T00:00:00+01:00",
-      "checkedAt": "2026-11-16T07:08:10Z",
-      "expiresAt": "2026-11-26T00:00:00+01:00",
-      "sources": [
-        {
-          "name": "TÜV-Verband · Mitteilung vom 11. November 2026",
-          "url": "https://www.tuev-verband.de/pressemitteilungen/metastudie-zeigt-bedarf-fuer-erweiterte-pruefungen-von-fahrerassistenzsystemen"
-        },
-        {
-          "name": "Prüforganisationen / FSD / TÜV-Verband · gemeinsame ADAS-Metastudie",
-          "url": "https://www.tuev-verband.de/fileadmin/user_upload/Content_local/Studien_local/2026-10-28_Metastudie_Pruefbedarf_ADAS.pdf"
-        }
-      ]
-    },
-    {
-      "id": "recklinghausen-goethestrasse-2026-11-17",
-      "category": "Region & Verkehr",
-      "status": "report",
-      "title": "Recklinghausen: Goethestraße ab 17. November unterbrochen",
-      "summary": "Die Stadt kündigt eine Vollsperrung der Goethestraße an Hausnummer 11 vom 17. November bis voraussichtlich 10. Dezember an. Wegen Rückbauarbeiten wird die Straße von beiden Seiten zur Sackgasse; Umleitungen werden ausgeschildert.",
-      "impact": "Durchfahrten auf dieser Strecke stehen für Ihre Fahrstunden nicht zur Verfügung. Auch Anfahrten zu Treffpunkten können betroffen sein.",
-      "action": "Prüfen Sie betroffene Fahrstundenrouten und legen Sie bei Bedarf einen anders erreichbaren Treffpunkt fest. Beachten Sie die Beschilderung vor Ort.",
-      "publishedAt": "2026-11-10T00:00:00+01:00",
-      "checkedAt": "2026-11-16T07:08:10Z",
-      "expiresAt": "2026-12-11T00:00:00+01:00",
-      "sources": [
-        {
-          "name": "Stadt Recklinghausen · Goethestraße, 10. November 2026",
-          "url": "https://www.recklinghausen.de/Inhalte/Startseite/Rathaus_Politik/Pressestelle/Pressemitteilungen/index.asp?db=513&form=detail&id=32570"
-        }
-      ]
-    },
-    {
-      "id": "bochum-castroper-strasse-2026-11-09",
-      "category": "Region & Verkehr",
-      "status": "report",
-      "title": "Update: Karl-Lange-Straße ab 19. November ohne Ausfahrt",
-      "summary": "Aktualisierung zum Bauphasenwechsel am 19. November: Die Ausfahrt Karl-Lange-Straße zur Castroper Straße ist bis voraussichtlich 27. November im Laufe des Mittags gesperrt. In den Quellenweg ist die Einfahrt nun von stadtauswärts kommend möglich. Der Verkehr auf der Castroper Straße bleibt im Baustellenbereich einspurig; auf Teilen der Linien 308 und 318 fahren Ersatzbusse.",
-      "impact": "Ausbildungsrouten und Abholungen am Ruhrstadion müssen die geänderten Abbiegerichtungen berücksichtigen. Auch Lernende mit Straßenbahnanreise sind betroffen.",
-      "action": "Passen Sie betroffene Ausbildungsrouten und Treffpunkte an die neue Bauphase an. Informieren Sie Lernende mit Straßenbahnanreise über den Ersatzverkehr.",
-      "publishedAt": "2026-11-03T00:00:00+01:00",
-      "checkedAt": "2026-11-19T07:04:28Z",
-      "expiresAt": "2026-11-28T00:00:00+01:00",
-      "sources": [
-        {
-          "name": "BOGESTRA · Verkehrsänderungen vom 3. November 2026",
-          "url": "https://www.bogestra.de/unternehmen/alle-news/news-details/castroper-strasse-bochum-verkehrsbehinderungen-busse-statt-bahnen"
-        }
-      ]
-    },
-    {
-      "id": "fahrschulreform-abstimmung-2026-11-05",
-      "category": "Ausbildung & Prüfung",
-      "status": "decided",
-      "title": "Update: Bundesrat stimmt dem Fahrschulgesetz zu",
-      "summary": "Am 20. November hat der Bundesrat dem bereits vom Bundestag beschlossenen Änderungsgesetz zugestimmt. Das bestätigt die Bundesregierung. Die Ausbildungs-Verordnung ist ein eigener Baustein; aus der Zustimmung allein folgt noch keine sofortige Änderung der Pflichtfahrten oder Prüfungsanforderungen.",
-      "impact": "Für Ihre Kursplanung ist ein weiterer Gesetzgebungsschritt abgeschlossen. Der Beschluss ist keine Grundlage, sämtliche angekündigten Ausbildungsänderungen sofort umzusetzen.",
-      "action": "Prüfen Sie vor Kursumstellungen die endgültigen Vorschriften, Übergangsregeln und das Inkrafttreten. Kommunizieren Sie angekündigte Einsparungen nicht als garantierten Preisnachlass.",
-      "publishedAt": "2026-11-05T00:00:00+01:00",
-      "checkedAt": "2026-11-21T06:58:51Z",
-      "expiresAt": "2026-12-05T00:00:00+01:00",
-      "sources": [
-        {
-          "name": "Bundesregierung · aktualisierte Mitteilung vom 20. November 2026",
-          "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/kabinett-startet-reform-fahrschulausbildung-2431088"
+          "name": "ADAC · Kraftstoffpreise vom 16.12.2026",
+          "url": "https://presse.adac.de/meldungen/adac-ev/verkehr/diesel-weiterhin-zu-teuer.html"
         }
       ]
     },
@@ -156,7 +44,7 @@
       "category": "Tanken & Kosten",
       "status": "in_force",
       "publishedAt": "2026-10-01T00:00:00+02:00",
-      "checkedAt": "2026-11-16T07:08:10Z",
+      "checkedAt": "2026-12-18T10:33:59Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "title": "Tankrabatt: Entlastung für den Fuhrpark einordnen.",
       "summary": "Vom 1. Oktober bis 31. Dezember 2026 ist die Energiesteuer auf Benzin und Diesel reduziert. Mit Umsatzsteuer entspricht das rund 17 Cent je Liter. Wie stark der Tankpreis sinkt, hängt von der Weitergabe durch die Anbieter ab.",
@@ -170,10 +58,6 @@
         {
           "name": "Gesetze im Internet · § 68 Energiesteuergesetz",
           "url": "https://www.gesetze-im-internet.de/energiestg/__68.html"
-        },
-        {
-          "name": "Bundesregierung · Neuregelungen Oktober, 29.09.2026",
-          "url": "https://www.bundesregierung.de/breg-de/suche/gesetzliche-neuregelungen-oktober-2026-2454624"
         }
       ]
     }

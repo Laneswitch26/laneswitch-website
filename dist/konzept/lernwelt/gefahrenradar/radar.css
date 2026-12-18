@@ -280,3 +280,5 @@ html[data-theme=dark] .gr-hero{border:1px solid #ffffff1f}
 }
 @media(prefers-reduced-motion:reduce){.gr-page *{transition:none!important;scroll-behavior:auto!important}}
 @media print{.radar-toolbar{display:none}}
+
+.gr-start nav.gr-small a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.2em;color:inherit}
