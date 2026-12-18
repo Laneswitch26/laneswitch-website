@@ -435,3 +435,7 @@ html[data-theme=dark] .page-head{border:1px solid #ffffff1f}
 .home-person-intro h2{font-size:22px}
 .home-person-intro .small-link{justify-self:start;margin-top:6px}
 @media(max-width:760px){.home-person-intro{grid-template-columns:minmax(0,1fr);gap:14px;padding:20px}.home-person-intro .portrait-intro{grid-row:auto;width:min(260px,100%);justify-self:center}.home-person-intro .primary{grid-column:1;width:100%}}
+
+.inquiry-form [hidden]{display:none!important}
+#direct-options{display:grid;gap:12px}
+#coop-status{overflow-wrap:anywhere;line-height:1.55}

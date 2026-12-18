@@ -13,7 +13,7 @@ const icons={
 
 // only: Zielgruppe des Inhalts. Fehlt sie, gilt der aktuell gewählte Bereich.
 const CONTENT={
- gefahrenradar:{only:'learner',path:'/konzept/lernwelt/gefahrenradar/',name:'Gefahrenradar',learner:'25 Verkehrssituationen aus Fahrerperspektive: Gefahren erkennen und richtig reagieren. Kostenlos und ohne Anmeldung.'},
+ gefahrenradar:{only:'learner',path:'/konzept/lernwelt/gefahrenradar/',name:'Gefahrenradar',learner:'25 Szenen, 5 pro Runde. Gefahren erkennen und richtig reagieren. Kostenlos und ohne Anmeldung.'},
  lernwelt:{only:'learner',path:'/konzept/lernwelt/',name:'Lernwelt Klasse B',learner:'Wechselnde Übungsfragen rund um den Straßenverkehr, ideal zum Wissen-Festigen neben der Fahrschule.'},
  fahrzeugkosten:{only:'learner',path:'/konzept/fahrzeugkosten/',name:'Fahrzeugkosten-Rechner',learner:'Was kostet ein eigenes Auto im Monat wirklich? In wenigen Schritten die laufenden Kosten zusammenrechnen.'},
  unfallhelfer:{only:'learner',path:'/konzept/unfallhelfer/',name:'Unfallhelfer',learner:'Nach einem Unfall Schritt für Schritt wissen, was zu tun ist, mit Notrufnummern und Checkliste.'},

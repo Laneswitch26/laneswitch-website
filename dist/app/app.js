@@ -1,7 +1,7 @@
-import {mountAssistant} from '/app/assistant.mjs?v=9';
+import {mountAssistant} from '/app/assistant.mjs?v=10';
 import {mountNews} from '/app/news.mjs?v=3-share';
 import {icon,navigation,nav} from '/app/shell.js?v=7-fragen';
-import {shareButton,shareIcon} from '/app/share.mjs?v=5';
+import {shareButton,shareIcon} from '/app/share.mjs?v=6';
 import '/app/motion.js?v=1';
 import {planHome,heroAction,renderPlan,wayHome,renderWay,bindApp,markDone} from '/app/guide.mjs?v=3';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -9,7 +9,6 @@ const storage={get(k){try{return localStorage.getItem(k)}catch{return null}},set
 const prior=storage.get('ls-audience-v2');
 const requestedAudience=new URLSearchParams(location.search).get('zielgruppe');
 let audience=requestedAudience==='school'?'school':requestedAudience==='learner'?'learner':location.pathname.includes('/fahrschulen/')?'school':location.pathname.includes('/fahrschueler/')?'learner':prior==='school'?'school':'learner';
-if(location.pathname.includes('/fahrschulen/')||location.pathname.includes('/fahrschueler/'))storage.set('ls-audience-v2',audience);
 let filter='all',query='',view='entdecken',toastTimer;let saved=[];try{saved=JSON.parse(storage.get('ls-saved-v2')||'[]');if(!Array.isArray(saved))saved=[];}catch{}
 const tools=[
 {id:'vorsorge-learner',title:'Förderrechner Altersvorsorge',desc:'Was kommt zu deinem Sparbeitrag dazu? Staatliche Zulagen für 2027 verstehen.',href:'altersvorsorge/?zielgruppe=fahrschueler',icon:'tools',group:'learner',label:'Förderung berechnen'},
@@ -17,7 +16,7 @@ const tools=[
 {id:'konzept',title:'Kooperation mit LANE SWITCH',desc:'Bausteine im Detail und der Ablauf in fünf Schritten: von der Anfrage bis zum Partnerzugang.',href:'fahrschulen-informationen/',icon:'network',group:'school',label:'Bausteine und Ablauf ansehen'},
 {id:'startklar',title:'Startklar-Check',desc:'Sechs Fragen nach der Prüfung, danach deine persönliche Checkliste fürs erste Fahren.',href:'#startklar',icon:'check',group:'learner',label:'Check starten'},
 {id:'start',title:'Nach dem Führerschein',desc:'Orientierung zu Absicherung und dem Start in die eigene Mobilität.',href:'fahrschueler-informationen/',icon:'car',group:'learner',label:'Angebote ansehen'},
-{id:'radar',title:'Gefahrenradar',desc:'Gefahren erkennen, schnell entscheiden und aus Situationen lernen.',href:'lernwelt/gefahrenradar/',icon:'radar',group:'learner',label:'Runde starten'},
+{id:'radar',title:'Gefahrenradar',desc:'25 Szenen, 5 pro Runde. Gefahren erkennen und Entscheidungen üben.',href:'lernwelt/gefahrenradar/',icon:'radar',group:'learner',label:'Runde starten'},
 {id:'fs-kosten',title:'Führerschein-Kosten',desc:'Was kostet dein Führerschein? Mit den Preisen deiner Fahrschule durchrechnen.',href:'fuehrerschein-kosten/',icon:'check',group:'learner',label:'Kosten berechnen'},
 {id:'kosten',title:'Fahrzeugkosten',desc:'Was kostet dein Auto im Monat? Rechne die laufenden Kosten zusammen.',href:'fahrzeugkosten/',icon:'car',group:'learner',label:'Kosten berechnen'},
 {id:'lernen',title:'Lernwelt Klasse B',desc:'Wissen festigen und wechselnde Fragen für den Straßenverkehr üben.',href:'lernwelt/',icon:'book',group:'learner',label:'Lernen starten'},
@@ -42,11 +41,11 @@ const action=(href,label,type='primary')=>`<a class="${type}" href="${href}"><sp
 const posts=[
 {id:'vorsorge-learner',category:'tools',groups:['learner'],meta:'Altersvorsorge · Rechtslage ab 01.01.2027',tag:'Förderrechner',art:null,title:'Heute klein starten. Förderung verstehen.',body:'Dein Beitrag und staatliche Zulagen transparent getrennt. Berechne die Förderung für 2027. Persönliche Beratung erfolgt über Steven bei SIGNAL IDUNA.',href:'altersvorsorge/?zielgruppe=fahrschueler',cta:'Förderung berechnen'},
 {id:'vorsorge-school',category:'tools',groups:['school'],meta:'Private Vorsorge · Rechtslage ab 01.01.2027',tag:'Förderrechner',art:null,title:'Ihre Vorsorge im Blick.',body:'Die Förderung wird erweitert. Prüfen Sie Ihren Beitrag und die Voraussetzungen als Fahrschulinhaber:in. Persönliche Beratung erfolgt über Steven Dragojevic bei SIGNAL IDUNA.',href:'altersvorsorge/?zielgruppe=fahrschulen',cta:'Förderung prüfen'},
-{id:'radar',category:'tools',groups:['learner'],meta:'Lernwelt · 60–90 Sekunden',tag:'Ausprobieren',art:()=>`<div class="feature-art"><p class="eyebrow">Dein Blick macht den Unterschied</p><h2>Gefahr erkannt.<br>Rechtzeitig reagiert?</h2><p class="art-note">Eine kurze Runde. Situationen, die zählen.</p><div class="radar-art" aria-label="Verkehrsszene aus dem Gefahrenradar"></div></div>`,title:'Trainiere deinen Blick für die Straße.',body:'Was könnte als Nächstes passieren? Entdecke mögliche Gefahren und entscheide, bevor es kritisch wird.',href:'lernwelt/gefahrenradar/',cta:'Gefahrenradar starten'},
+{id:'radar',category:'tools',groups:['learner'],meta:'Lernwelt · 60–90 Sekunden',tag:'Ausprobieren',art:()=>`<div class="feature-art"><p class="eyebrow">Dein Blick macht den Unterschied</p><h2>Gefahr erkannt.<br>Rechtzeitig reagiert?</h2><p class="art-note">25 Szenen · 5 pro Runde</p><div class="radar-art" aria-hidden="true"></div></div>`,title:'Trainiere deinen Blick für die Straße.',body:'Was könnte als Nächstes passieren? Entdecke mögliche Gefahren und entscheide, bevor es kritisch wird.',href:'lernwelt/gefahrenradar/',cta:'Gefahrenradar starten'},
 {id:'a1',category:'network',groups:['learner','school'],meta:'Kooperation · Herne',tag:'Im Netzwerk',art:null,title:'A1 Fahrschule ist dabei.',body:'Unser Netzwerk wächst. Lerne die A1 Fahrschule in Wanne-Eickel kennen: Führerscheinklassen, Ansprechpartner und Kontakt auf einen Blick.',href:'kooperationen/fahrschulen/fahrschule-a1/',cta:'A1 kennenlernen'},
 {id:'emre',category:'network',groups:['learner','school'],meta:'Kooperation · Herne & Recklinghausen',tag:'Im Netzwerk',art:()=>`<div class="cooperation-art"><div class="copy"><p class="eyebrow">LANE SWITCH × Emre</p><h2>Zusammen<br>eine Spur<br>weiter.</h2><p>Fahrschule Emre ist mit dabei.</p></div><img src="${url('assets/kooperationen/emre-poster.jpg')}" alt="Originalmotiv zur Kooperation mit Fahrschule Emre" width="540" height="960" loading="lazy"></div>`,title:'Die erste Kooperation steht.',body:'Lerne Fahrschule Emre kennen: Standorte, Führerscheinklassen und Ansprechpartner an einem Ort.',href:'kooperationen/fahrschulen/fahrschule-emre/',cta:'Emre kennenlernen'},
 {id:'check',category:'tools',groups:['school'],meta:'Für Ihren Betrieb · 5 Minuten',tag:'Betriebscheck',art:()=>`<div class="school-art"><p class="eyebrow">Mehr Überblick im Fahrschulalltag</p><h2>Sie bringen andere weiter.<br>Wer schaut auf Ihren Betrieb?</h2><ul><li>${icon('check')}Betrieb und Fuhrpark</li><li>${icon('check')}Team und Inhaberabsicherung</li><li>${icon('check')}Risiken und nächste Schritte</li></ul></div>`,title:'Zwölf Fragen. Ein erster Überblick.',body:'Der Fahrschul-Check hilft, offene Themen sichtbar zu machen. Das Ergebnis kann die Grundlage für ein persönliches Gespräch sein.',href:'fahrschul-check/',cta:'5-Minuten-Check starten'},
-{id:'easi',category:'tools',groups:['learner'],meta:'Orientierung · Erstes Auto',tag:'EaSI Drive',art:()=>`<div class="price-art"><div><p class="eyebrow">EaSI-Drive-Vertrag</p><h2>349,90 €</h2><p>jährlicher Vertragsbeitrag</p></div>${icon('car')}</div>`,title:'Das Auto der Eltern. Deine Mobilität.',body:'Wie funktioniert EaSI Drive? Erfahre mehr über die Vertragslösung und die Musterberechnung. Der Fahrzeugvertrag kommt zusätzlich hinzu.',href:'easi-drive/',cta:'EaSI Drive verstehen'},
+{id:'easi',category:'tools',groups:['learner'],meta:'Orientierung · Erstes Auto',tag:'EaSI Drive',art:()=>`<div class="price-art"><div><p class="eyebrow">EaSI-Drive-Vertrag</p><h2>2 Wege</h2><p>zum Kostenvergleich</p></div>${icon('car')}</div>`,title:'Das Auto der Eltern. Deine Mobilität.',body:'Wie funktioniert EaSI Drive? Vergleiche den eigenen Fahrzeugvertrag mit der Kombination aus Elternvertrag und EaSI Drive.',href:'easi-drive/',cta:'EaSI Drive verstehen'},
 {id:'instagram',category:'social',groups:['learner','school'],meta:'Instagram · Ausgewählter Beitrag',tag:'Social',art:null,title:'Die erste Spur ist gewechselt.',body:'Unsere Ankündigung der Kooperation mit Fahrschule Emre. Den Originalbeitrag findest du auf Instagram.',external:'https://www.instagram.com/p/DdBhSA0uYvy/',cta:'Beitrag auf Instagram öffnen'}
 ];
 function postCard(original){const p={...original};if(p.id==='a1'&&audience==='school'){p.body='Die A1 Fahrschule ergänzt unser Netzwerk in Herne. Lernen Sie unseren Kooperationspartner und sein Ausbildungsangebot kennen.';p.cta='Kooperation ansehen';}if(audience==='school'&&p.id==='emre'){p.title='So sieht Zusammenarbeit vor Ort aus.';p.body='Fahrschule Emre ist unser erster Kooperationspartner. Erfahren Sie mehr über die Zusammenarbeit und lernen Sie die Fahrschule kennen.';p.cta='Kooperation ansehen';}else if(audience==='learner'&&p.id==='emre'){p.title='Lerne Fahrschule Emre kennen.';p.body='Standorte, Führerscheinklassen und Ansprechpartner: Hier findest du die Infos zur Fahrschule Emre.';}if(p.id==='instagram')p.body=audience==='school'?'Unsere erste Fahrschulkooperation: die Ankündigung mit Fahrschule Emre auf Instagram.':'Fahrschule Emre kennenlernen: unsere gemeinsame Ankündigung auf Instagram.';return `<article class="post" data-post="${p.id}"><div class="post-top"><p class="post-meta">${p.meta}</p><span class="post-tag">${p.tag}</span></div>${p.art?p.art():''}<div class="post-copy"><h3>${p.title}</h3><p>${p.body}</p><div class="post-actions"><a class="primary" href="${p.external||url(p.href)}" ${p.external?'target="_blank" rel="noopener noreferrer"':''}><span class="action-label">${p.cta}</span>${icon(p.external?'external':'arrow')}</a><button class="save" data-save="${p.id}" aria-pressed="${saved.includes(p.id)}" aria-label="${saved.includes(p.id)?'Nicht mehr merken':'Beitrag merken'}: ${esc(original.title)}">${icon('bookmark')}</button></div></div></article>`}
@@ -54,7 +53,7 @@ function pageHead(title,lead,back='',share=''){return `${back}<section class="pa
 function intro(k,h,p){return `<div class="intro"><p class="eyebrow">${k}</p><h1>${h}</h1><p>${p}</p></div>`}
 function updates(){const school=audience==='school';const items=[
  ['check',school?'Lückentext und Lösungsblatt für Thema 2':'Lückentext und Lösungen zum ersten Auto','Fahrplan nach dem Führerschein','fahrplan/'],
- ...(!school?[['check','Mit Fahrschulpreisen als Spanne rechnen','Führerschein-Kostenrechner','fuehrerschein-kosten/'],['radar','25 Situationen aus Fahrerperspektive','Gefahrenradar jetzt in 3D','lernwelt/gefahrenradar/']]:[]),
+ ...(!school?[['check','Mit Fahrschulpreisen als Spanne rechnen','Führerschein-Kostenrechner','fuehrerschein-kosten/'],['radar','25 Szenen · 5 pro Runde','Gefahrenradar jetzt in 3D','lernwelt/gefahrenradar/']]:[]),
  ['message','Antworten zu Angeboten & Kontakt','Frag LANE SWITCH','#assistent'],
  ...(school?[['compass','Informationen online & als PDF','Navigator-Demo','/navigator/demo'],['compass','Neu für Partnerfahrschulen','Partnerbereich: Anmelden','/navigator/zugang']]:[['check','Deine Checkliste nach der Prüfung','Startklar-Check','#startklar']]),
  ['tools','Förderung selbst berechnen','Förderrechner Altersvorsorge',school?'altersvorsorge/?zielgruppe=fahrschulen':'altersvorsorge/?zielgruppe=fahrschueler']
@@ -79,7 +78,7 @@ function renderFeed(){const school=audience==='school',c=homeContent[audience];c
 ]:[
  ['check','Fahrplan zum ersten Auto: Wissen mit Lückentext und Lösungen prüfen','fahrplan/'],
  ['check','Führerschein-Kosten: mit deinen Fahrschulpreisen als Spanne rechnen','fuehrerschein-kosten/'],
- ['radar','Gefahrenradar: 25 Situationen jetzt als 3D-Fahrt üben','lernwelt/gefahrenradar/'],
+ ['radar','Gefahrenradar: 25 Szenen · 5 pro Runde','lernwelt/gefahrenradar/'],
  ['message','Frag LANE SWITCH: Antworten zu Angeboten & Kontakt','#assistent'],
  ['check','Startklar-Check: deine Checkliste nach der Prüfung','#startklar'],
  ['tools','Förderrechner Altersvorsorge','altersvorsorge/?zielgruppe=fahrschueler']
@@ -135,9 +134,45 @@ document.addEventListener('change',e=>{if(e.target.closest('#sk-form')&&e.target
 document.addEventListener('submit',e=>{if(e.target.id==='sk-form'){e.preventDefault();const miss=SK_QUESTIONS.find(q=>!sk.answers[q.id]);if(miss){const el=e.target.querySelector(`input[name=${miss.id}]`);el.focus();document.getElementById('sk-hint').textContent='Bitte beantworte noch: '+miss.q;return;}sk.done=true;markDone('startklar');renderStartklar();window.scrollTo({top:0,behavior:'instant'});}});
 document.addEventListener('click',e=>{if(e.target.closest('#sk-restart')){sk.answers={};sk.done=false;renderStartklar();window.scrollTo({top:0,behavior:'instant'});}if(e.target.closest('#sk-contact')){contactDrafts.learner={...contactDrafts.learner,topic:'Unfallabsicherung und erstes Auto',message:'Ich möchte mein Ergebnis aus dem Startklar-Check besprechen.\n\n'+skReport()};location.hash='#kontakt';}});
 
-if(new URLSearchParams(location.search).get('anliegen')==='fahrschul-check'){audience='school';storage.set('ls-audience-v2',audience);let report='';try{const item=JSON.parse(sessionStorage.getItem('ls-check-handoff-v1')||'null');sessionStorage.removeItem('ls-check-handoff-v1');if(item&&typeof item.report==='string'&&item.report.length<=16000&&Number.isFinite(item.created)&&Date.now()-item.created>=0&&Date.now()-item.created<1800000)report=item.report;}catch{}contactDrafts.school={topic:'Ergebnis des Fahrschul-Checks besprechen',message:'Ich möchte mein Ergebnis aus dem Fahrschul-Check gemeinsam einordnen.'+(report?'\n\n'+report:'')};}
+if(new URLSearchParams(location.search).get('anliegen')==='fahrschul-check'){audience='school';let report='';try{const item=JSON.parse(sessionStorage.getItem('ls-check-handoff-v1')||'null');sessionStorage.removeItem('ls-check-handoff-v1');if(item&&typeof item.report==='string'&&item.report.length<=16000&&Number.isFinite(item.created)&&Date.now()-item.created>=0&&Date.now()-item.created<1800000)report=item.report;}catch{}contactDrafts.school={topic:'Ergebnis des Fahrschul-Checks besprechen',message:'Ich möchte mein Ergebnis aus dem Fahrschul-Check gemeinsam einordnen.'+(report?'\n\n'+report:'')};}
 const contactTopics={learner:['Allgemeine Frage','Unfallabsicherung und erstes Auto','EaSI Drive','Fahrzeugkosten','Lernwelt und Gefahrenradar'],school:['20-Minuten-Kennenlernen','Versicherungscheck für die Fahrschule','Ergebnis des Fahrschul-Checks besprechen','Theoriebeitrag und Quiz','Tippgeberkooperation','Netzwerk und ergänzende Lösungen']};
-function renderContact(){const school=audience==='school',draft=contactDrafts[audience];const field=(name)=>esc(draft[name]||'');document.getElementById('view').innerHTML=pageHead('Kontakt',school?'Ihre Anfrage zu Betrieb, Unterricht oder Zusammenarbeit. Persönlich und unverbindlich.':'Deine Frage zum ersten Auto, zur Absicherung oder zu unseren Lernangeboten.')+`<section class="contact-person" aria-label="Ansprechpartner"><img class="portrait" src="${url('assets/steven-portrait.jpg?v=2')}" width="160" height="160" alt="Steven Dragojevic" loading="lazy" decoding="async"><div class="contact-person-copy"><h2>Steven Dragojevic</h2><p>${school?'Ihr Ansprechpartner':'Dein Ansprechpartner'} bei LANE SWITCH</p><div class="contact-links"><a href="tel:+491727937262">${icon('phone')}0172 7937262</a><a href="mailto:kontakt@laneswitch.de">${icon('mail')}kontakt@laneswitch.de</a></div></div></section><h2 class="form-title">${school?'Anfrage vorbereiten':'Anfrage vorbereiten'}</h2><form class="inquiry-form" id="inquiry-form"><div class="form-grid"><label><span>Name *</span><input name="name" autocomplete="name" required value="${field('name')}"></label><label><span>E-Mail-Adresse</span><input name="email" type="email" autocomplete="email" value="${field('email')}"></label></div>${school?`<label><span>Fahrschule oder Unternehmen</span><input name="school" autocomplete="organization" value="${field('school')}"></label>`:''}<label><span>Telefonnummer <small>(optional)</small></span><input name="phone" type="tel" autocomplete="tel" value="${field('phone')}"></label><label><span>${school?'Ihr Anliegen':'Dein Anliegen'}</span><select name="topic">${contactTopics[audience].map(t=>`<option ${draft.topic===t?'selected':''}>${t}</option>`).join('')}</select></label><label><span>Nachricht</span><textarea name="message" rows="4" placeholder="${school?'Wobei können wir Sie unterstützen?':'Wobei können wir dir helfen?'}">${field('message')}</textarea></label>${school?`<label class="form-consent form-coop"><input name="coop" type="checkbox" ${draft.coop?'checked':''}><span><strong>Zusätzlich Kooperation anfragen</strong> (Login / Registrierung für den Fahrschul-Navigator). Name, Fahrschule, E-Mail und Telefon werden dafür direkt an LANE SWITCH übermittelt. Bei Interesse erhalten Sie einen persönlichen Einladungslink.</span></label>`:''}<label class="form-consent"><input name="consent" type="checkbox" required ${draft.consent?'checked':''}><span>Ich habe die <a href="${url('datenschutz/')}" target="_blank" rel="noopener">Datenschutzhinweise</a> gelesen. Bitte keine Gesundheits-, Vertrags- oder Bankdaten eintragen.</span></label><button class="primary" type="submit"><span class="action-label">E-Mail-Programm öffnen</span>${icon('arrow')}</button><p class="form-caption">${school?'Öffnet Ihr E-Mail-Programm mit der ausgefüllten Anfrage. Dort prüfen Sie die Nachricht und senden sie selbst ab.':'Öffnet dein E-Mail-Programm mit der ausgefüllten Anfrage. Dort prüfst du die Nachricht und sendest sie selbst ab.'}</p><p class="form-caption">Kein automatischer Versand. ${school?'Ihre':'Deine'} Formulareingaben bleiben bis zum Öffnen des E-Mail-Programms in dieser Browserseite und werden nicht dauerhaft gespeichert.</p></form><p class="legal-note">Steven Dragojevic ist angestellter Mitarbeiter im Versicherungsvertrieb der SIGNAL IDUNA Allgemeine Versicherung Aktiengesellschaft. Versicherungsberatung und Vermittlung erfolgen im Rahmen dieser Tätigkeit. Es findet kein unabhängiger Marktvergleich statt. Kontakt und Abschluss sind freiwillig. <a href="https://signal-iduna-agentur.de/steven.dragojevic/vermittlerinformationen/?advnr=3276452" target="_blank" rel="noopener noreferrer">Erstinformation und Vermittlerangaben ↗</a></p>`;}
+function renderContact(){const school=audience==='school',draft=contactDrafts[audience];const field=(name)=>esc(draft[name]||'');document.getElementById('view').innerHTML=pageHead('Kontakt',school?'Ihre Anfrage zu Betrieb, Unterricht oder Zusammenarbeit. Persönlich und unverbindlich.':'Deine Frage zum ersten Auto, zur Absicherung oder zu unseren Lernangeboten.')+`<section class="contact-person" aria-label="Ansprechpartner"><img class="portrait" src="${url('assets/steven-portrait.jpg?v=2')}" width="160" height="160" alt="Steven Dragojevic" loading="lazy" decoding="async"><div class="contact-person-copy"><h2>Steven Dragojevic</h2><p>${school?'Ihr Ansprechpartner':'Dein Ansprechpartner'} bei LANE SWITCH</p><div class="contact-links"><a href="tel:+491727937262">${icon('phone')}0172 7937262</a><a href="mailto:kontakt@laneswitch.de">${icon('mail')}kontakt@laneswitch.de</a></div></div></section><h2 class="form-title">${school?'Anfrage vorbereiten':'Anfrage vorbereiten'}</h2><form class="inquiry-form" id="inquiry-form"><div class="form-grid"><label><span>Name *</span><input name="name" autocomplete="name" required value="${field('name')}"></label><label><span>E-Mail-Adresse<span data-required hidden> *</span></span><input name="email" type="email" autocomplete="email" value="${field('email')}"></label></div>${school?`<label><span>Fahrschule oder Unternehmen<span data-required hidden> *</span></span><input name="school" autocomplete="organization" value="${field('school')}"></label>`:''}<label><span>Telefonnummer <small>(optional)</small></span><input name="phone" type="tel" autocomplete="tel" value="${field('phone')}"></label>${school?`
+<label class="form-consent form-coop"><input name="coop" type="checkbox" aria-controls="direct-options" ${draft.coop?'checked':''}><span><strong>Kooperation direkt anfragen</strong><br>Für den Fahrschul-Navigator. Ohne Auswahl bereiten Sie eine E-Mail vor.</span></label>
+<div id="direct-options" hidden>
+<p class="form-caption">Direkt an LANE SWITCH gehen Name, Fahrschule und E-Mail sowie freiwillig Telefon und die folgende Nachricht. Ihr E-Mail-Entwurf und die Check-Auswertung bleiben separat. Es entsteht kein Konto.</p>
+<label><span>Nachricht zur Kooperation (optional, maximal 1.500 Zeichen)</span><textarea name="coopNote" rows="4" disabled aria-describedby="coop-count">${field('coopNote')}</textarea></label>
+<p class="form-caption" id="coop-count"></p></div>`:''}
+<label data-mail><span>${school?'Ihr Anliegen':'Dein Anliegen'}</span><select name="topic">${contactTopics[audience].map(t=>`<option ${draft.topic===t?'selected':''}>${t}</option>`).join('')}</select></label><label data-mail><span>Nachricht</span><textarea name="message" rows="4" placeholder="${school?'Wobei können wir Sie unterstützen?':'Wobei können wir dir helfen?'}">${field('message')}</textarea></label><label class="form-consent"><input name="consent" type="checkbox" required ${draft.consent?'checked':''}><span>Ich habe die <a href="${url('datenschutz/')}" target="_blank" rel="noopener">Datenschutzhinweise</a> gelesen. Bitte keine Gesundheits-, Vertrags- oder Bankdaten eintragen.</span></label><p class="form-caption">* Pflichtfeld</p>
+<button class="primary" type="submit"><span class="action-label">E-Mail vorbereiten</span>${icon('arrow')}</button>
+<p class="form-caption" data-mail>${school?'Sie prüfen und senden die E-Mail selbst.':'Du prüfst und sendest die E-Mail selbst.'} Schon beim Öffnen kann der E-Mail-Anbieter den Entwurf verarbeiten.</p>
+<p id="coop-status" role="status" tabindex="-1" hidden></p></form><p class="legal-note">Steven Dragojevic ist angestellter Mitarbeiter im Versicherungsvertrieb der SIGNAL IDUNA Allgemeine Versicherung Aktiengesellschaft. Versicherungsberatung und Vermittlung erfolgen im Rahmen dieser Tätigkeit. Es findet kein unabhängiger Marktvergleich statt. Kontakt und Abschluss sind freiwillig. <a href="https://signal-iduna-agentur.de/steven.dragojevic/vermittlerinformationen/?advnr=3276452" target="_blank" rel="noopener noreferrer">Erstinformation und Vermittlerangaben ↗</a></p>`;
+ updateInquiry(document.getElementById('inquiry-form'));
+}
+function updateInquiry(form){
+ const direct=!!form.elements.coop?.checked;
+ const note=form.elements.coopNote;
+ form.querySelectorAll('[data-mail]').forEach(label=>{
+  label.hidden=direct;
+  label.querySelectorAll('select,textarea').forEach(field=>field.disabled=direct);
+ });
+ form.querySelectorAll('[data-required]').forEach(star=>star.hidden=!direct);
+ if(note){
+  form.querySelector('#direct-options').hidden=!direct;
+  note.disabled=!direct;
+  form.elements.school.required=direct;
+  form.elements.email.required=direct;
+  form.querySelector('#coop-count').textContent=note.value.length+' von 1.500 Zeichen';
+ }
+ form.querySelector('.action-label').textContent=direct?'Kooperationsanfrage jetzt senden':'E-Mail vorbereiten';
+ for(const key of ['name','school','email','phone','coopNote'])form.elements.namedItem(key)?.setCustomValidity('');
+ if(!direct)return;
+ const check=(key,valid,hint)=>{const el=form.elements.namedItem(key);el.setCustomValidity(valid(el.value.trim())?'':hint)};
+ check('name',v=>v.length>=2&&v.length<=120,'Bitte eine Ansprechperson mit 2 bis 120 Zeichen angeben.');
+ check('school',v=>v.length>=3&&v.length<=120,'Bitte die Fahrschule mit 3 bis 120 Zeichen angeben.');
+ check('email',v=>v.length<=160&&/^[^\s@<>()",;]+@[^\s@<>()",;]+\.[a-z]{2,}$/i.test(v),'Bitte eine gültige E-Mail-Adresse mit maximal 160 Zeichen angeben.');
+ check('phone',v=>!v||/^[+0-9 ()/-]{5,40}$/.test(v),'Bitte eine Telefonnummer mit 5 bis 40 Zeichen angeben oder das Feld leer lassen.');
+ note.setCustomValidity(note.value.length>1500?'Bitte die Nachricht auf höchstens 1.500 Zeichen kürzen.':'');
+}
 function inquiryMessage(data,group){
  const value=k=>String(data.get(k)||'').trim();
  const role=group==='school'?'Fahrschule / Fahrlehrer:in':'Fahrschüler:in';
@@ -150,15 +185,12 @@ function inquiryMessage(data,group){
  return {subject,body,copy:'An: kontakt@laneswitch.de\nBetreff: '+subject+'\n\n'+body,href:'mailto:kontakt@laneswitch.de?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)};
 }
 function showInquiry(form){
+ if(form.dataset.busy)return;
+ updateInquiry(form);
  const name=form.elements.namedItem('name');
- name.setCustomValidity(name.value.trim()?'':'Bitte gib deinen Namen ein.');
- // Kooperationsanfrage braucht Fahrschule und E-Mail (gleiche Prüfung wie auf /navigator/zugang).
- const coop=audience==='school'&&form.elements.namedItem('coop')?.checked;
- const schoolField=form.elements.namedItem('school'),mailField=form.elements.namedItem('email');
- if(schoolField){schoolField.required=!!coop;schoolField.setCustomValidity(coop&&schoolField.value.trim().length<3?'Bitte den Namen der Fahrschule angeben.':'');}
- if(mailField)mailField.required=!!coop;
+ if(!name.value.trim())name.setCustomValidity('Bitte den Namen eingeben.');
  if(!form.reportValidity())return;
- if(coop){sendCooperation(new FormData(form)).finally(()=>openInquiryMail(form));return;}
+ if(form.elements.coop?.checked)return sendCooperation(form);
  openInquiryMail(form);
 }
 function openInquiryMail(form){
@@ -166,25 +198,41 @@ function openInquiryMail(form){
  document.getElementById('inquiry-handoff')?.remove();
  const panel=document.createElement('section');
  panel.id='inquiry-handoff';panel.className='contact-card';panel.style.marginTop='20px';
- panel.innerHTML='<h2>Anfrage im E-Mail-Programm senden</h2><p tabindex="-1" role="status" id="inquiry-status">Die Anfrage ist noch nicht gesendet. Prüfe sie in deinem E-Mail-Programm und sende sie dort ab. Falls sich kein Programm öffnet, kopiere den Text in eine E-Mail an kontakt@laneswitch.de.</p><label for="inquiry-copy-text">Deine vorbereitete E-Mail</label><textarea id="inquiry-copy-text" readonly rows="10" style="width:100%;max-width:100%;box-sizing:border-box;margin:12px 0;padding:12px;border:1px solid var(--line,#b8cbd4);border-radius:12px;background:var(--card,#fff);color:var(--ink,#092d46);font:inherit"></textarea><div class="post-actions"><a class="secondary" id="inquiry-open">E-Mail erneut öffnen</a><button class="secondary" type="button" id="inquiry-copy">Anfrage kopieren</button></div>';
+ panel.innerHTML='<h2>Anfrage im E-Mail-Programm senden</h2><p tabindex="-1" role="status" id="inquiry-status">E-Mail noch nicht versendet. Bitte im E-Mail-Programm prüfen und dort absenden. Falls es sich nicht öffnet, den Text in eine E-Mail an kontakt@laneswitch.de kopieren.</p><label for="inquiry-copy-text">Vorbereitete E-Mail</label><textarea id="inquiry-copy-text" readonly rows="10" style="width:100%;max-width:100%;box-sizing:border-box;margin:12px 0;padding:12px;border:1px solid var(--line,#b8cbd4);border-radius:12px;background:var(--card,#fff);color:var(--ink,#092d46);font:inherit"></textarea><div class="post-actions"><a class="secondary" id="inquiry-open">E-Mail erneut öffnen</a><button class="secondary" type="button" id="inquiry-copy">Anfrage kopieren</button></div>';
  const text=panel.querySelector('textarea');text.value=message.copy;
  panel.querySelector('#inquiry-open').href=message.href;
  panel.querySelector('#inquiry-copy').onclick=async()=>{
-  try{await navigator.clipboard.writeText(message.copy);panel.querySelector('#inquiry-status').textContent='Anfrage kopiert. Füge sie in eine E-Mail an kontakt@laneswitch.de ein und sende sie dort ab.';}
-  catch{text.focus();text.select();panel.querySelector('#inquiry-status').textContent='Bitte den markierten Text kopieren und in deine E-Mail einfügen.';}
+  try{await navigator.clipboard.writeText(message.copy);panel.querySelector('#inquiry-status').textContent='Anfrage kopiert. Bitte in eine E-Mail an kontakt@laneswitch.de einfügen und dort absenden.';}
+  catch{text.focus();text.select();panel.querySelector('#inquiry-status').textContent='Bitte den markierten Text kopieren und in die E-Mail einfügen.';}
  };
  form.after(panel);panel.querySelector('#inquiry-status').focus({preventScroll:true});
- try{window.location.href=message.href;}catch{panel.querySelector('#inquiry-status').textContent='Das E-Mail-Programm konnte nicht geöffnet werden. Kopiere die Anfrage und sende sie an kontakt@laneswitch.de.';}
+ try{window.location.href=message.href;}catch{panel.querySelector('#inquiry-status').textContent='Das E-Mail-Programm konnte nicht geöffnet werden. Bitte die Anfrage kopieren und an kontakt@laneswitch.de senden.';}
 }
-async function sendCooperation(data){
- const status=()=>document.getElementById('coop-status');
- const show=(text,ok)=>{let el=status();if(!el){el=document.createElement('p');el.id='coop-status';el.setAttribute('role','status');const host=document.getElementById('inquiry-handoff')||document.getElementById('inquiry-form');host.after(el);}el.className='coop-status'+(ok?' is-ok':' is-error');el.innerHTML=text;};
- const phone=String(data.get('phone')||'').trim();
- const body={action:'requestCooperation',school:String(data.get('school')||'').trim(),contact:String(data.get('name')||'').trim(),email:String(data.get('email')||'').trim(),phone:/^[+0-9 ()/-]{5,40}$/.test(phone)?phone:'',city:'',message:[String(data.get('topic')||''),String(data.get('message')||'').trim()].filter(Boolean).join(': ').slice(0,1500),consent:true};
- show('Kooperationsanfrage wird übermittelt …',true);
- try{const r=await fetch('/api/navigator',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'');
-  show('<strong>Kooperationsanfrage übermittelt.</strong> Steven meldet sich persönlich. Passt es, erhalten Sie einen Einladungslink für Ihren Zugang.',true);}
- catch(e){show(`Die Kooperationsanfrage konnte nicht übermittelt werden${e.message?' ('+esc(e.message)+')':''}. Sie können sie auch direkt <a href="/navigator/zugang#anfrage">auf der Anmeldeseite</a> stellen.`,false);}
+let cooperationPending=false;
+async function sendCooperation(form){
+ if(cooperationPending)return;
+ const data=new FormData(form),value=k=>String(data.get(k)||'').trim();
+ const body={action:'requestCooperation',school:value('school'),contact:value('name'),email:value('email'),phone:value('phone'),message:value('coopNote'),consent:data.has('consent')};
+ const status=form.querySelector('#coop-status'),button=form.querySelector('button[type=submit]');
+ const show=msg=>{status.hidden=false;status.textContent=msg;status.focus()};
+ const controls=[...form.elements].filter(el=>!el.disabled);
+ cooperationPending=true;form.dataset.busy='1';controls.forEach(el=>el.disabled=true);
+ show('Kooperationsanfrage wird übermittelt …');
+ let success=false;
+ try{
+  const response=await fetch('/api/navigator',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:AbortSignal.timeout(20000)});
+  const result=await response.json();
+  if(!response.ok||result.ok!==true){show(result.error||'Versand nicht bestätigt. Bitte prüfen Sie Ihre Angaben.');return}
+  success=true;
+  show('Kooperationsanfrage übermittelt. Steven meldet sich persönlich. Es wurde keine zusätzliche E-Mail erstellt.');
+  contactDrafts.school.coopNote='';contactDrafts.school.consent=false;
+  form.elements.coopNote.value='';form.elements.consent.checked=false;
+  updateInquiry(form);
+ }catch{show('Der Eingang konnte nicht bestätigt werden. Bitte vor einem erneuten Versand bei kontakt@laneswitch.de nachfragen.')}
+ finally{
+  cooperationPending=false;delete form.dataset.busy;controls.forEach(el=>el.disabled=false);
+  if(success)button.disabled=true;
+ }
 }
 function recommendationData(target){
  const title='LANE SWITCH';
@@ -230,20 +278,34 @@ function openRecommend(){
 function renderRail(){const list=tools.filter(t=>t.group===audience&&!['konzept','start','navigator','navigator-demo'].includes(t.id)).slice(0,3);document.getElementById('rail').innerHTML=`<section class="rail-card"><p class="eyebrow">Deine Abkürzung</p><h2>Direkt zum Ziel</h2>${list.map(t=>`<a class="tool-short" href="${href(t.href)}">${icon(t.icon)}<span><strong>${t.title}</strong><small>${t.label}</small></span></a>`).join('')}<a class="small-link" href="#werkzeuge">Alle Werkzeuge ${icon('arrow')}</a></section><section class="rail-card rail-help"><h2>${audience==='school'?'Was bewegt Ihren Betrieb?':'Noch eine Frage offen?'}</h2><p>${audience==='school'?'Gemeinsam schauen, welche Unterstützung zu Ihrer Fahrschule passt.':'Von der Fahrschule zum ersten Auto. Steven hilft dir beim nächsten Schritt.'}</p>${action('#kontakt','Kontakt aufnehmen','primary accent')}</section><section class="rail-card"><h2>Einfach umschalten.</h2><p class="subtle">Fahrschule oder Fahrschüler:in? Oben kannst du jederzeit die Perspektive wechseln.</p></section>`;}
 function renderAssistant(){mountAssistant(document.getElementById('view'),audience);}
 function render(){document.getElementById('view').className='';const shortcut=document.getElementById('audience-shortcut');if(shortcut){shortcut.href=url(audience==='school'?'notfallcenter/':'unfallhelfer/');shortcut.innerHTML=icon('shield')+(audience==='school'?'Notfallcenter':'Unfallhelfer');}document.documentElement.dataset.audience=audience;document.querySelectorAll('button[data-audience]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.audience===audience)));document.querySelectorAll('[data-navigation]').forEach(n=>n.innerHTML=navigation(view==='news'||view==='startklar'?'werkzeuge':view==='fahrplan'||view==='wegweiser'?'entdecken':view));({fahrplan:()=>renderPlan(document.getElementById('view'),{pageHead}),wegweiser:()=>renderWay(document.getElementById('view'),{pageHead}),entdecken:renderFeed,werkzeuge:renderTools,news:renderNewsView,startklar:renderStartklar,netzwerk:renderNetwork,assistent:renderAssistant,kontakt:renderContact}[view]||renderFeed)();renderRail();{const lbl=view==='news'?'Newsticker':view==='startklar'?'Startklar-Check':view==='fahrplan'?'Dein Fahrplan':view==='wegweiser'?'Passende Bausteine':nav.find(n=>n[0]===view)?.[2]||'Entdecken';document.title=lbl==='Entdecken'?'LANE SWITCH | Fahrschulkooperation, Lernwelt und Mobilitätswissen':'LANE SWITCH · '+lbl;}}
-function route(){const id=location.hash.slice(1)||(location.pathname.includes('/kontakt/')?'kontakt':'');view=(id==='news'||id==='startklar'||id==='fahrplan'||id==='wegweiser'||nav.some(n=>n[0]===id))?id:'entdecken';if((view==='startklar'||view==='fahrplan')&&audience!=='learner'){audience='learner';storage.set('ls-audience-v2',audience);}if(view==='wegweiser'&&audience!=='school'){audience='school';storage.set('ls-audience-v2',audience);}render();window.scrollTo({top:0,behavior:'instant'});if(id==='empfehlen')openRecommend();}
+function route(){const id=location.hash.slice(1)||(location.pathname.includes('/kontakt/')?'kontakt':'');view=(id==='news'||id==='startklar'||id==='fahrplan'||id==='wegweiser'||nav.some(n=>n[0]===id))?id:'entdecken';if((view==='startklar'||view==='fahrplan')&&audience!=='learner'){audience='learner';}if(view==='wegweiser'&&audience!=='school'){audience='school';}render();window.scrollTo({top:0,behavior:'instant'});if(id==='empfehlen')openRecommend();}
 function toast(text){clearTimeout(toastTimer);const el=document.getElementById('toast');el.textContent=text;el.hidden=false;toastTimer=setTimeout(()=>el.hidden=true,3500)}
-function choose(value){audience=value;storage.set('ls-audience-v2',audience);filter='all';query='';render();}
+function choose(value){audience=value;storage.set('ls-audience-v2',audience);
+ const loc=new URL(location.href);
+ if(loc.searchParams.has('zielgruppe')||loc.searchParams.has('anliegen')||/\/(fahrschulen|fahrschueler)\//.test(loc.pathname)){
+  loc.searchParams.set('zielgruppe',value);loc.searchParams.delete('anliegen');history.replaceState(null,'',loc);
+ }filter='all';query='';render();}
 function theme(){const dark=document.documentElement.dataset.theme==='dark';const b=document.getElementById('theme');b.innerHTML=icon(dark?'sun':'moon');b.setAttribute('aria-label',dark?'Hellen Modus aktivieren':'Dunklen Modus aktivieren');b.setAttribute('aria-pressed',String(dark));}
 document.documentElement.dataset.theme=storage.get('laneswitch-theme-v1')==='dark'?'dark':'light';theme();
 document.querySelectorAll('[data-icon]').forEach(el=>el.innerHTML=icon(el.dataset.icon));
 document.getElementById('theme').addEventListener('click',()=>{document.documentElement.dataset.theme=document.documentElement.dataset.theme==='dark'?'light':'dark';storage.set('laneswitch-theme-v1',document.documentElement.dataset.theme);theme()});
 document.addEventListener('click',e=>{if(e.target.closest('[data-recommend]')){openRecommend();return}const audienceButton=e.target.closest('button[data-audience]');if(audienceButton){choose(audienceButton.dataset.audience);toast(audience==='school'?'Ansicht für Fahrlehrer:innen und Fahrschulen':'Ansicht für Fahrschüler:innen');return}const f=e.target.closest('[data-filter]');if(f){filter=f.dataset.filter;renderFeed();document.querySelector(`[data-filter="${filter}"]`)?.focus({preventScroll:true});return}const s=e.target.closest('[data-save]');if(s){const id=s.dataset.save;saved=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];const persisted=storage.set('ls-saved-v2',JSON.stringify(saved));s.setAttribute('aria-pressed',String(saved.includes(id)));s.setAttribute('aria-label',(saved.includes(id)?'Nicht mehr merken':'Beitrag merken')+': '+posts.find(p=>p.id===id).title);toast(saved.includes(id)?(persisted?'Auf diesem Gerät gemerkt':'Für diese Sitzung gemerkt'):'Aus deiner Merkliste entfernt');if(filter==='saved')renderFeed();return}});
-document.addEventListener('input',e=>{if(e.target.id==='tool-search'){query=e.target.value;toolCards()}if(e.target.closest('#inquiry-form')&&(e.target.name==='name'||e.target.name==='school'))e.target.setCustomValidity('');if(e.target.closest('#inquiry-form')&&e.target.name==='coop'&&!e.target.checked){const f=e.target.form.elements;f.namedItem('school')?.setCustomValidity('');if(f.namedItem('school'))f.namedItem('school').required=false;if(f.namedItem('email'))f.namedItem('email').required=false;}if(e.target.closest('#inquiry-form')&&e.target.name)contactDrafts[audience][e.target.name]=e.target.type==='checkbox'?e.target.checked:e.target.value;});
+document.addEventListener('input',e=>{if(e.target.id==='tool-search'){query=e.target.value;toolCards()}const form=e.target.closest('#inquiry-form');
+ if(!form||!e.target.name)return;
+ if(e.target.name==='coop')form.elements.consent.checked=false;
+ const draft=contactDrafts[audience];
+ draft[e.target.name]=e.target.type==='checkbox'?e.target.checked:e.target.value;
+ draft.consent=form.elements.consent.checked;
+ form.querySelector('#coop-status').hidden=true;
+ form.querySelector('button[type=submit]').disabled=false;
+ document.getElementById('inquiry-handoff')?.remove();
+ updateInquiry(form);
+});
 document.addEventListener('submit',e=>{if(e.target.id==='inquiry-form'){e.preventDefault();showInquiry(e.target)}});
 bindApp({rerender:render,onContact:d=>{contactDrafts.school={...contactDrafts.school,...d};location.hash='#kontakt';}});
 window.addEventListener('hashchange',route);route();
 // First-visit choice, with a permanent switch in the main interface.
-if(!prior&&!location.pathname.includes('/kontakt/')&&!location.hash&&!location.pathname.includes('/fahrschulen/')&&!location.pathname.includes('/fahrschueler/')){const welcome=document.createElement('dialog');welcome.id='welcome';welcome.setAttribute('aria-labelledby','welcome-title');welcome.innerHTML=`<div class="welcome"><img src="${url('assets/logo-primary.svg')}" class="logo-light" alt="LANE SWITCH" width="180"><img src="${url('assets/logo-primary-dark.svg')}" class="logo-dark" alt="LANE SWITCH" width="180"><p class="eyebrow">Schön, dass du da bist</p><h2 id="welcome-title">Was bringt dich<br>zu uns?</h2><p>Wähle deinen Einstieg. Du kannst die Ansicht jederzeit wechseln.</p><button class="welcome-choice" data-choice="learner"><span class="update-icon">${icon('car')}</span><span><strong>Ich mache den Führerschein</strong><small>Wissen, erstes Auto & sicher unterwegs</small></span>${icon('arrow')}</button><button class="welcome-choice" data-choice="school"><span class="update-icon">${icon('network')}</span><span><strong>Ich bin Fahrlehrer:in oder<br>betreibe eine Fahrschule</strong><small>Betrieb, Unterricht & Zusammenarbeit</small></span>${icon('arrow')}</button><button class="welcome-skip" id="welcome-skip">Erst einmal umsehen</button><p class="welcome-note">Deine Auswahl wird nur auf diesem Gerät gespeichert.</p></div>`;document.body.append(welcome);welcome.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{choose(b.dataset.choice);welcome.close();welcome.remove();document.querySelector(`button[data-audience="${audience}"]`)?.focus({preventScroll:true});});welcome.querySelector('#welcome-skip').onclick=()=>{welcome.close();welcome.remove()};welcome.showModal();}
+if(!prior&&!['school','learner'].includes(requestedAudience)&&!location.pathname.includes('/kontakt/')&&!location.hash&&!location.pathname.includes('/fahrschulen/')&&!location.pathname.includes('/fahrschueler/')){const welcome=document.createElement('dialog');welcome.id='welcome';welcome.setAttribute('aria-labelledby','welcome-title');welcome.innerHTML=`<div class="welcome"><img src="${url('assets/logo-primary.svg')}" class="logo-light" alt="LANE SWITCH" width="180"><img src="${url('assets/logo-primary-dark.svg')}" class="logo-dark" alt="LANE SWITCH" width="180"><p class="eyebrow">Schön, dass du da bist</p><h2 id="welcome-title">Was bringt dich<br>zu uns?</h2><p>Wähle deinen Einstieg. Du kannst die Ansicht jederzeit wechseln.</p><button class="welcome-choice" data-choice="learner"><span class="update-icon">${icon('car')}</span><span><strong>Ich mache den Führerschein</strong><small>Wissen, erstes Auto & sicher unterwegs</small></span>${icon('arrow')}</button><button class="welcome-choice" data-choice="school"><span class="update-icon">${icon('network')}</span><span><strong>Ich bin Fahrlehrer:in oder<br>betreibe eine Fahrschule</strong><small>Betrieb, Unterricht & Zusammenarbeit</small></span>${icon('arrow')}</button><button class="welcome-skip" id="welcome-skip">Erst einmal umsehen</button><p class="welcome-note">Deine Auswahl wird nur auf diesem Gerät gespeichert.</p></div>`;document.body.append(welcome);welcome.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{choose(b.dataset.choice);welcome.close();welcome.remove();document.querySelector(`button[data-audience="${audience}"]`)?.focus({preventScroll:true});});welcome.querySelector('#welcome-skip').onclick=()=>{welcome.close();welcome.remove()};welcome.showModal();}
 
 
 // Fußzeile mit Kontakt, Impressum und Datenschutz auch in der Übersicht (wie auf allen Unterseiten).

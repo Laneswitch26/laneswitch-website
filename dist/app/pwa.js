@@ -26,7 +26,10 @@
     if(location.hostname !== 'laneswitch.online' && location.hostname !== 'localhost') return;
     event.preventDefault(); installPrompt = event; refresh();
   });
-  window.addEventListener('appinstalled', () => { installPrompt = null; refresh();
+  function enableOffline(){
+    if('serviceWorker' in navigator && window.isSecureContext) navigator.serviceWorker.register('/sw.js', {scope:'/',updateViaCache:'none'}).catch(() => {});
+  }
+  window.addEventListener('appinstalled', () => { enableOffline(); installPrompt = null; refresh();
     const status = document.querySelector('[data-install-status]');
     if(status) status.textContent = 'Installiert. Du kannst LANE SWITCH jetzt über das App-Icon öffnen.';
   });
@@ -45,7 +48,7 @@
       const hint = document.querySelector('[data-canonical-install]');
       if(hint) hint.hidden = false;
     }
-    if('serviceWorker' in navigator && window.isSecureContext) navigator.serviceWorker.register('/sw.js', {scope:'/',updateViaCache:'none'}).catch(() => {});
+    if(standalone())enableOffline();
   };
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
   matchMedia('(display-mode: standalone)').addEventListener?.('change', refresh);
