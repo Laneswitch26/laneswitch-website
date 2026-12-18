@@ -1332,3 +1332,6 @@ html:not([data-theme="dark"]) body.page-cockpit .section:not(.dark) .card a{
   .student-new-tools-grid{grid-template-columns:1fr}
   .student-tool-card{min-height:330px}
 }
+
+.legal-card a[href]{text-decoration:underline!important;text-underline-offset:.18em}
+.legal-card a[href]:focus-visible{outline:2px solid currentColor;outline-offset:3px}
