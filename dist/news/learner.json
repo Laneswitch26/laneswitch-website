@@ -1,8 +1,30 @@
 {
   "version": 1,
   "audience": "learner",
-  "checkedAt": "2026-12-19T07:07:13Z",
+  "checkedAt": "2026-12-20T07:06:58Z",
   "items": [
+    {
+      "id": "emog-bewohnerparken-20261218",
+      "category": "Parken & E-Mobilität",
+      "status": "decided",
+      "title": "Mit dem E-Auto kostenlos im Wohnviertel parken?",
+      "summary": "Der Bundesrat hat am 18. Dezember der Änderung des Elektromobilitätsgesetzes zugestimmt. Kommunen sollen künftig die Gebühr für Bewohnerparkausweise für E-Autos erlassen können.",
+      "impact": "Ein E-Kennzeichen allein berechtigt dich nicht zum Bewohnerparken. Ob du die Gebühr sparen kannst, hängt von den Regeln deiner Stadt ab.",
+      "action": "Prüfe vor dem Antrag bei deiner Stadt, welche Voraussetzungen für den Ausweis gelten und wie viel er kostet.",
+      "publishedAt": "2026-12-18T00:00:00+01:00",
+      "checkedAt": "2026-12-20T07:06:58Z",
+      "expiresAt": "2027-01-01T00:00:00+01:00",
+      "sources": [
+        {
+          "name": "Bundesrat · Beschluss 702/26 vom 18.12.2026",
+          "url": "https://dserver.bundestag.de/brd/2026/0702-26B.pdf"
+        },
+        {
+          "name": "Bundesregierung · 18.12.2026",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/elektromobilitaetsgesetz-2448642"
+        }
+      ]
+    },
     {
       "id": "fahrschulreform-bundesrat-20261218",
       "category": "Ausbildung & Prüfung",
@@ -12,7 +34,7 @@
       "impact": "Der Beschluss allein befreit dich noch nicht von der Teilnahme am Theorieunterricht.",
       "action": "Besuche deine vereinbarten Termine weiter und frag deine Fahrschule, ab wann die neuen Regeln für dich gelten.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-19T07:07:13Z",
+      "checkedAt": "2026-12-20T07:06:58Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -34,7 +56,7 @@
       "impact": "Wie viel du pro Liter zahlst, steht damit noch nicht fest. Der bisherige Tankrabatt endet am 31. Dezember.",
       "action": "Vergleiche auch im Januar die Preise vor Ort. Für Autobahntankstellen ist eine höhere Obergrenze vorgesehen.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-19T07:07:13Z",
+      "checkedAt": "2026-12-20T07:06:58Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -56,7 +78,7 @@
       "impact": "Die App ist freiwillig. Zum Hinzufügen brauchst du eine gültige Fahrerlaubnis und einen Personalausweis mit aktivierter Online-Ausweisfunktion.",
       "action": "Prüfe vor der ersten Fahrt, ob du die Karte oder die App mit Ausweis oder Pass dabeihast.",
       "publishedAt": "2026-12-16T00:00:00+01:00",
-      "checkedAt": "2026-12-19T07:07:13Z",
+      "checkedAt": "2026-12-20T07:06:58Z",
       "expiresAt": "2026-12-30T00:00:00+01:00",
       "sources": [
         {
@@ -74,7 +96,7 @@
       "impact": "Bei 40 Litern E10 sind das rechnerisch 73,68 Euro. Der Preis vor Ort kann abweichen.",
       "action": "Trage im Fahrzeugkosten-Check den Preis deiner Tankstelle und deinen eigenen Verbrauch ein.",
       "publishedAt": "2026-12-16T00:00:00+01:00",
-      "checkedAt": "2026-12-19T07:07:13Z",
+      "checkedAt": "2026-12-20T07:06:58Z",
       "expiresAt": "2026-12-23T00:00:00+01:00",
       "sources": [
         {
@@ -92,7 +114,7 @@
       "impact": "Schon ein kurzer Stau kann dich auf dem Weg zur Prüfung Zeit kosten.",
       "action": "Prüfe vor der Abfahrt die Verkehrslage und plane für die Anreise zum Prüfungsort einen Puffer ein.",
       "publishedAt": "2026-12-14T00:00:00+01:00",
-      "checkedAt": "2026-12-19T07:07:13Z",
+      "checkedAt": "2026-12-20T07:06:58Z",
       "expiresAt": "2026-12-24T00:00:00+01:00",
       "sources": [
         {
@@ -106,7 +128,7 @@
       "category": "Tanken & Kosten",
       "status": "in_force",
       "publishedAt": "2026-10-01T00:00:00+02:00",
-      "checkedAt": "2026-12-19T07:07:13Z",
+      "checkedAt": "2026-12-20T07:06:58Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "title": "Tankrabatt bis Jahresende: Was beim Tanken zählt.",
       "summary": "Vom 1. Oktober bis 31. Dezember 2026 ist die Energiesteuer auf Benzin und Diesel reduziert. Mit Umsatzsteuer entspricht das rund 17 Cent je Liter. Wie stark der Tankpreis sinkt, hängt von der Weitergabe durch die Anbieter ab.",
