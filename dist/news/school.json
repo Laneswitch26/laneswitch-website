@@ -1,7 +1,7 @@
 {
   "version": 1,
   "audience": "school",
-  "checkedAt": "2026-12-20T07:06:58Z",
+  "checkedAt": "2026-12-21T07:14:33Z",
   "items": [
     {
       "id": "emog-bewohnerparken-20261218",
@@ -12,7 +12,7 @@
       "impact": "Der Beschluss eignet sich für eine Übung zum Unterschied zwischen der Parkberechtigung und den Kosten für den Ausweis.",
       "action": "Zeigen Sie an einem Bewohnerparkplatz, wer dort laut Beschilderung parken darf. Prüfen Sie mit der Gruppe, welche Gebühren Ihre Stadt für den Ausweis verlangt.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-20T07:06:58Z",
+      "checkedAt": "2026-12-21T07:14:33Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -34,7 +34,7 @@
       "impact": "Fahrschulen sollen künftig selbst entscheiden können, ob und in welcher Form sie Theorieunterricht anbieten.",
       "action": "Prüfen Sie vor einer Umstellung, wann die Verordnung in Kraft tritt und welche Übergangsregeln für laufende Kurse gelten.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-20T07:06:58Z",
+      "checkedAt": "2026-12-21T07:14:33Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -56,7 +56,7 @@
       "impact": "Die Steuersenkung endet am 31. Dezember. Die geplanten Höchstpreise garantieren dem Fuhrpark keine feste Ersparnis pro Liter.",
       "action": "Aktualisieren Sie die Kosten pro Fahrstunde im Januar anhand Ihrer Tankbelege.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-20T07:06:58Z",
+      "checkedAt": "2026-12-21T07:14:33Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -78,7 +78,7 @@
       "impact": "Für die letzte Theoriestunde bietet sich ein kurzer Hinweis zur Kontrolle nach bestandener Prüfung an.",
       "action": "Zeigen Sie in der Abschlussbesprechung, welche Dokumente für die digitale Variante nötig sind. Nutzen Sie dafür ein Beispiel ohne persönliche Daten.",
       "publishedAt": "2026-12-16T00:00:00+01:00",
-      "checkedAt": "2026-12-20T07:06:58Z",
+      "checkedAt": "2026-12-21T07:14:33Z",
       "expiresAt": "2026-12-30T00:00:00+01:00",
       "sources": [
         {
@@ -96,12 +96,34 @@
       "impact": "Für 100 Liter Diesel ergeben sich zu diesem Durchschnittspreis 205,60 Euro. Lokale Preise können abweichen.",
       "action": "Vergleichen Sie die tatsächlichen Literpreise aus den Tankbelegen mit Ihrer Kalkulation.",
       "publishedAt": "2026-12-16T00:00:00+01:00",
-      "checkedAt": "2026-12-20T07:06:58Z",
+      "checkedAt": "2026-12-21T07:14:33Z",
       "expiresAt": "2026-12-23T00:00:00+01:00",
       "sources": [
         {
           "name": "ADAC · Kraftstoffpreise vom 16.12.2026",
           "url": "https://presse.adac.de/meldungen/adac-ev/verkehr/diesel-weiterhin-zu-teuer.html"
+        }
+      ]
+    },
+    {
+      "id": "kreis-re-kraftfahrstrasse-20261216",
+      "category": "Verkehrssicherheit",
+      "status": "report",
+      "title": "Kraftfahrstraße im Unterricht: Reichen genau 60 km/h?",
+      "summary": "Nach einem Vorfall auf der B474n in Datteln erinnert der Kreis Recklinghausen an die Regel für Kraftfahrstraßen. Die bauartbedingte Höchstgeschwindigkeit muss über 60 km/h liegen. Das gilt auch für mitgeführte Anhänger.",
+      "impact": "Die Grenze bezieht sich auf die Bauart. Sie schreibt kein Mindesttempo für die Fahrt vor.",
+      "action": "Zeigen Sie das Zeichen 331.1 und lassen Sie die Gruppe entscheiden, ob ein Roller mit einer bauartbedingten Höchstgeschwindigkeit von genau 60 km/h dort fahren darf.",
+      "publishedAt": "2026-12-16T00:00:00+01:00",
+      "checkedAt": "2026-12-21T07:14:33Z",
+      "expiresAt": "2026-12-30T00:00:00+01:00",
+      "sources": [
+        {
+          "name": "Kreis Recklinghausen · 16.12.2026",
+          "url": "https://www.presse-service.de/data.aspx/static/1234828.html"
+        },
+        {
+          "name": "Gesetze im Internet · § 18 Abs. 1 StVO",
+          "url": "https://www.gesetze-im-internet.de/stvo_2013/__18.html"
         }
       ]
     },
@@ -114,7 +136,7 @@
       "impact": "Bei dicht aufeinanderfolgenden Fahrstunden können sich Abholzeiten verschieben.",
       "action": "Planen Sie zwischen Autobahnfahrten und dem nächsten Abholtermin etwas Reserve ein.",
       "publishedAt": "2026-12-14T00:00:00+01:00",
-      "checkedAt": "2026-12-20T07:06:58Z",
+      "checkedAt": "2026-12-21T07:14:33Z",
       "expiresAt": "2026-12-24T00:00:00+01:00",
       "sources": [
         {
@@ -124,11 +146,33 @@
       ]
     },
     {
+      "id": "herne-kreis-re-jahreswechsel-20261214",
+      "category": "Termine im Ruhrgebiet",
+      "status": "report",
+      "title": "Herne und Kreis Recklinghausen: Behördenpause einplanen",
+      "summary": "Zwischen Weihnachten und Neujahr ist die Stadtverwaltung Herne geschlossen. Das Straßenverkehrsamt des Kreises Recklinghausen hat am 23. Dezember zum letzten Mal in diesem Jahr geöffnet. Ab 4. Januar 2027 gelten dort wieder die üblichen Zeiten.",
+      "impact": "Die Zulassungsstelle in Marl bearbeitet in der Pause dringende Online-Anträge über i-Kfz. Das betrifft die Fahrzeugzulassung, keine Fahrerlaubnisanträge.",
+      "action": "Prüfen Sie vor der Pause, bei welchen Fahrschülerinnen und Fahrschülern noch Unterlagen fehlen. Stimmen Sie die Abgabe mit der zuständigen Stelle ab.",
+      "publishedAt": "2026-12-14T00:00:00+01:00",
+      "checkedAt": "2026-12-21T07:14:33Z",
+      "expiresAt": "2027-01-04T00:00:00+01:00",
+      "sources": [
+        {
+          "name": "Stadt Herne · 14.12.2026",
+          "url": "https://www.herne.de/Meldungen/News-Detailansicht_306368.html"
+        },
+        {
+          "name": "Kreis Recklinghausen · 01.12.2026",
+          "url": "https://www.presse-service.de/data.aspx/static/1233666.html"
+        }
+      ]
+    },
+    {
       "id": "tankrabatt-2026-q4",
       "category": "Tanken & Kosten",
       "status": "in_force",
       "publishedAt": "2026-10-01T00:00:00+02:00",
-      "checkedAt": "2026-12-20T07:06:58Z",
+      "checkedAt": "2026-12-21T07:14:33Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "title": "Tankrabatt: Entlastung für den Fuhrpark einordnen.",
       "summary": "Vom 1. Oktober bis 31. Dezember 2026 ist die Energiesteuer auf Benzin und Diesel reduziert. Mit Umsatzsteuer entspricht das rund 17 Cent je Liter. Wie stark der Tankpreis sinkt, hängt von der Weitergabe durch die Anbieter ab.",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "audience": "learner",
-  "checkedAt": "2026-12-20T07:06:58Z",
+  "checkedAt": "2026-12-21T07:14:33Z",
   "items": [
     {
       "id": "emog-bewohnerparken-20261218",
@@ -12,7 +12,7 @@
       "impact": "Ein E-Kennzeichen allein berechtigt dich nicht zum Bewohnerparken. Ob du die Gebühr sparen kannst, hängt von den Regeln deiner Stadt ab.",
       "action": "Prüfe vor dem Antrag bei deiner Stadt, welche Voraussetzungen für den Ausweis gelten und wie viel er kostet.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-20T07:06:58Z",
+      "checkedAt": "2026-12-21T07:14:33Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -34,7 +34,7 @@
       "impact": "Der Beschluss allein befreit dich noch nicht von der Teilnahme am Theorieunterricht.",
       "action": "Besuche deine vereinbarten Termine weiter und frag deine Fahrschule, ab wann die neuen Regeln für dich gelten.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-20T07:06:58Z",
+      "checkedAt": "2026-12-21T07:14:33Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -56,7 +56,7 @@
       "impact": "Wie viel du pro Liter zahlst, steht damit noch nicht fest. Der bisherige Tankrabatt endet am 31. Dezember.",
       "action": "Vergleiche auch im Januar die Preise vor Ort. Für Autobahntankstellen ist eine höhere Obergrenze vorgesehen.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-20T07:06:58Z",
+      "checkedAt": "2026-12-21T07:14:33Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -78,7 +78,7 @@
       "impact": "Die App ist freiwillig. Zum Hinzufügen brauchst du eine gültige Fahrerlaubnis und einen Personalausweis mit aktivierter Online-Ausweisfunktion.",
       "action": "Prüfe vor der ersten Fahrt, ob du die Karte oder die App mit Ausweis oder Pass dabeihast.",
       "publishedAt": "2026-12-16T00:00:00+01:00",
-      "checkedAt": "2026-12-20T07:06:58Z",
+      "checkedAt": "2026-12-21T07:14:33Z",
       "expiresAt": "2026-12-30T00:00:00+01:00",
       "sources": [
         {
@@ -96,12 +96,34 @@
       "impact": "Bei 40 Litern E10 sind das rechnerisch 73,68 Euro. Der Preis vor Ort kann abweichen.",
       "action": "Trage im Fahrzeugkosten-Check den Preis deiner Tankstelle und deinen eigenen Verbrauch ein.",
       "publishedAt": "2026-12-16T00:00:00+01:00",
-      "checkedAt": "2026-12-20T07:06:58Z",
+      "checkedAt": "2026-12-21T07:14:33Z",
       "expiresAt": "2026-12-23T00:00:00+01:00",
       "sources": [
         {
           "name": "ADAC · Kraftstoffpreise vom 16.12.2026",
           "url": "https://presse.adac.de/meldungen/adac-ev/verkehr/diesel-weiterhin-zu-teuer.html"
+        }
+      ]
+    },
+    {
+      "id": "kreis-re-kraftfahrstrasse-20261216",
+      "category": "Verkehrssicherheit",
+      "status": "report",
+      "title": "Darfst du mit einem 60-km/h-Roller auf die Kraftfahrstraße?",
+      "summary": "Nach einem Vorfall auf der B474n in Datteln erinnert der Kreis Recklinghausen an die Regel für Kraftfahrstraßen. Die bauartbedingte Höchstgeschwindigkeit muss über 60 km/h liegen. Das gilt auch für mitgeführte Anhänger.",
+      "impact": "Ist dein Roller für genau 60 km/h gebaut, darfst du dort nicht fahren. Auch ein höheres Tempo bergab ändert das nicht.",
+      "action": "Prüfe die Höchstgeschwindigkeit in deinen Fahrzeugpapieren. Plane bei Bedarf eine Route ohne Kraftfahrstraßen.",
+      "publishedAt": "2026-12-16T00:00:00+01:00",
+      "checkedAt": "2026-12-21T07:14:33Z",
+      "expiresAt": "2026-12-30T00:00:00+01:00",
+      "sources": [
+        {
+          "name": "Kreis Recklinghausen · 16.12.2026",
+          "url": "https://www.presse-service.de/data.aspx/static/1234828.html"
+        },
+        {
+          "name": "Gesetze im Internet · § 18 Abs. 1 StVO",
+          "url": "https://www.gesetze-im-internet.de/stvo_2013/__18.html"
         }
       ]
     },
@@ -114,7 +136,7 @@
       "impact": "Schon ein kurzer Stau kann dich auf dem Weg zur Prüfung Zeit kosten.",
       "action": "Prüfe vor der Abfahrt die Verkehrslage und plane für die Anreise zum Prüfungsort einen Puffer ein.",
       "publishedAt": "2026-12-14T00:00:00+01:00",
-      "checkedAt": "2026-12-20T07:06:58Z",
+      "checkedAt": "2026-12-21T07:14:33Z",
       "expiresAt": "2026-12-24T00:00:00+01:00",
       "sources": [
         {
@@ -124,11 +146,33 @@
       ]
     },
     {
+      "id": "herne-kreis-re-jahreswechsel-20261214",
+      "category": "Termine im Ruhrgebiet",
+      "status": "report",
+      "title": "Noch Unterlagen für den Führerschein abgeben?",
+      "summary": "Zwischen Weihnachten und Neujahr ist die Stadtverwaltung Herne geschlossen. Das Straßenverkehrsamt des Kreises Recklinghausen hat am 23. Dezember zum letzten Mal in diesem Jahr geöffnet. Ab 4. Januar 2027 gelten dort wieder die üblichen Zeiten.",
+      "impact": "Wenn du Unterlagen persönlich nachreichen musst, bleibt vor der Pause nur wenig Zeit.",
+      "action": "Frag bei deiner zuständigen Stelle nach, ob du vor der Pause noch einen Termin bekommst oder Unterlagen online einreichen kannst.",
+      "publishedAt": "2026-12-14T00:00:00+01:00",
+      "checkedAt": "2026-12-21T07:14:33Z",
+      "expiresAt": "2027-01-04T00:00:00+01:00",
+      "sources": [
+        {
+          "name": "Stadt Herne · 14.12.2026",
+          "url": "https://www.herne.de/Meldungen/News-Detailansicht_306368.html"
+        },
+        {
+          "name": "Kreis Recklinghausen · 01.12.2026",
+          "url": "https://www.presse-service.de/data.aspx/static/1233666.html"
+        }
+      ]
+    },
+    {
       "id": "tankrabatt-2026-q4",
       "category": "Tanken & Kosten",
       "status": "in_force",
       "publishedAt": "2026-10-01T00:00:00+02:00",
-      "checkedAt": "2026-12-20T07:06:58Z",
+      "checkedAt": "2026-12-21T07:14:33Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "title": "Tankrabatt bis Jahresende: Was beim Tanken zählt.",
       "summary": "Vom 1. Oktober bis 31. Dezember 2026 ist die Energiesteuer auf Benzin und Diesel reduziert. Mit Umsatzsteuer entspricht das rund 17 Cent je Liter. Wie stark der Tankpreis sinkt, hängt von der Weitergabe durch die Anbieter ab.",
