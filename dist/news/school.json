@@ -1,8 +1,26 @@
 {
   "version": 1,
   "audience": "school",
-  "checkedAt": "2026-12-21T07:14:33Z",
+  "checkedAt": "2026-12-22T06:58:35Z",
   "items": [
+    {
+      "id": "a43-witten-heven-20261222",
+      "category": "Ruhrgebiet & Verkehr",
+      "status": "report",
+      "title": "A43 bei Witten-Heven: Abendfahrten am 22. Dezember planen",
+      "summary": "Wegen Fahrbahnarbeiten ist die Ausfahrt Witten-Heven auf der A43 Richtung Wuppertal vom 22. Dezember um 20 Uhr bis zum 23. Dezember um 5 Uhr gesperrt. Die Umleitung führt über die benachbarte Anschlussstelle.",
+      "impact": "Bei Nachtfahrten nach Heven kann der Umweg den nächsten Abholtermin verschieben.",
+      "action": "Prüfen Sie vor der Fahrt die Route und besprechen Sie mit Ihren Fahrschülerinnen und Fahrschülern, wie der rote Punkt die Umleitung kennzeichnet.",
+      "publishedAt": "2026-12-21T00:00:00+01:00",
+      "checkedAt": "2026-12-22T06:58:35Z",
+      "expiresAt": "2026-12-23T05:00:00+01:00",
+      "sources": [
+        {
+          "name": "Autobahn GmbH des Bundes · 21.12.2026",
+          "url": "https://www.autobahn.de/betrieb-verkehr/verkehrsmeldung/a43-naechtliche-sperrung-der-ausfahrt-witten-heven-in-richtung-wuppertal"
+        }
+      ]
+    },
     {
       "id": "emog-bewohnerparken-20261218",
       "category": "Parken & E-Mobilität",
@@ -12,7 +30,7 @@
       "impact": "Der Beschluss eignet sich für eine Übung zum Unterschied zwischen der Parkberechtigung und den Kosten für den Ausweis.",
       "action": "Zeigen Sie an einem Bewohnerparkplatz, wer dort laut Beschilderung parken darf. Prüfen Sie mit der Gruppe, welche Gebühren Ihre Stadt für den Ausweis verlangt.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-21T07:14:33Z",
+      "checkedAt": "2026-12-22T06:58:35Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -29,14 +47,18 @@
       "id": "fahrschulreform-bundesrat-20261218",
       "category": "Ausbildung & Prüfung",
       "status": "decided",
-      "title": "Fahrschulreform beschlossen: Theorieangebot planen",
-      "summary": "Der Bundesrat hat am 18. Dezember der Verordnung zur Modernisierung der Fahrausbildung zugestimmt. Künftig soll die Vorbereitung auf die Theorieprüfung auch vollständig digital möglich sein.",
-      "impact": "Fahrschulen sollen künftig selbst entscheiden können, ob und in welcher Form sie Theorieunterricht anbieten.",
-      "action": "Prüfen Sie vor einer Umstellung, wann die Verordnung in Kraft tritt und welche Übergangsregeln für laufende Kurse gelten.",
+      "title": "Fahrschulreform: Was der Bundesrat zu Simulatoren vorgibt",
+      "summary": "Der Bundesrat hat der Verordnung am 18. Dezember mit Änderungen zugestimmt. Für den 1. Juli 2027 sieht er vor, dass die Theorie komplett digital möglich wird. Simulatoren sollen die praktische Ausbildung ergänzen, aber keine Sonderfahrten ersetzen.",
+      "impact": "Für die Planung bleiben Fahrten im Straßenverkehr nötig, auch wenn Sie einen Simulator einsetzen.",
+      "action": "Weisen Sie Simulatorübungen getrennt von Pflichtfahrten aus. Prüfen Sie vor der Umstellung die endgültigen Übergangsregeln.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-21T07:14:33Z",
+      "checkedAt": "2026-12-22T06:58:35Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
+        {
+          "name": "Bundesrat · Beschluss 365/26, Ziffern 1, 5 und 53",
+          "url": "https://dserver.bundestag.de/brd/2026/0365-26B.pdf"
+        },
         {
           "name": "Bundesregierung · 18.12.2026",
           "url": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-startet-reform-fahrschulausbildung-2431088"
@@ -56,7 +78,7 @@
       "impact": "Die Steuersenkung endet am 31. Dezember. Die geplanten Höchstpreise garantieren dem Fuhrpark keine feste Ersparnis pro Liter.",
       "action": "Aktualisieren Sie die Kosten pro Fahrstunde im Januar anhand Ihrer Tankbelege.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-21T07:14:33Z",
+      "checkedAt": "2026-12-22T06:58:35Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -78,7 +100,7 @@
       "impact": "Für die letzte Theoriestunde bietet sich ein kurzer Hinweis zur Kontrolle nach bestandener Prüfung an.",
       "action": "Zeigen Sie in der Abschlussbesprechung, welche Dokumente für die digitale Variante nötig sind. Nutzen Sie dafür ein Beispiel ohne persönliche Daten.",
       "publishedAt": "2026-12-16T00:00:00+01:00",
-      "checkedAt": "2026-12-21T07:14:33Z",
+      "checkedAt": "2026-12-22T06:58:35Z",
       "expiresAt": "2026-12-30T00:00:00+01:00",
       "sources": [
         {
@@ -96,7 +118,7 @@
       "impact": "Für 100 Liter Diesel ergeben sich zu diesem Durchschnittspreis 205,60 Euro. Lokale Preise können abweichen.",
       "action": "Vergleichen Sie die tatsächlichen Literpreise aus den Tankbelegen mit Ihrer Kalkulation.",
       "publishedAt": "2026-12-16T00:00:00+01:00",
-      "checkedAt": "2026-12-21T07:14:33Z",
+      "checkedAt": "2026-12-22T06:58:35Z",
       "expiresAt": "2026-12-23T00:00:00+01:00",
       "sources": [
         {
@@ -114,7 +136,7 @@
       "impact": "Die Grenze bezieht sich auf die Bauart. Sie schreibt kein Mindesttempo für die Fahrt vor.",
       "action": "Zeigen Sie das Zeichen 331.1 und lassen Sie die Gruppe entscheiden, ob ein Roller mit einer bauartbedingten Höchstgeschwindigkeit von genau 60 km/h dort fahren darf.",
       "publishedAt": "2026-12-16T00:00:00+01:00",
-      "checkedAt": "2026-12-21T07:14:33Z",
+      "checkedAt": "2026-12-22T06:58:35Z",
       "expiresAt": "2026-12-30T00:00:00+01:00",
       "sources": [
         {
@@ -136,7 +158,7 @@
       "impact": "Bei dicht aufeinanderfolgenden Fahrstunden können sich Abholzeiten verschieben.",
       "action": "Planen Sie zwischen Autobahnfahrten und dem nächsten Abholtermin etwas Reserve ein.",
       "publishedAt": "2026-12-14T00:00:00+01:00",
-      "checkedAt": "2026-12-21T07:14:33Z",
+      "checkedAt": "2026-12-22T06:58:35Z",
       "expiresAt": "2026-12-24T00:00:00+01:00",
       "sources": [
         {
@@ -154,7 +176,7 @@
       "impact": "Die Zulassungsstelle in Marl bearbeitet in der Pause dringende Online-Anträge über i-Kfz. Das betrifft die Fahrzeugzulassung, keine Fahrerlaubnisanträge.",
       "action": "Prüfen Sie vor der Pause, bei welchen Fahrschülerinnen und Fahrschülern noch Unterlagen fehlen. Stimmen Sie die Abgabe mit der zuständigen Stelle ab.",
       "publishedAt": "2026-12-14T00:00:00+01:00",
-      "checkedAt": "2026-12-21T07:14:33Z",
+      "checkedAt": "2026-12-22T06:58:35Z",
       "expiresAt": "2027-01-04T00:00:00+01:00",
       "sources": [
         {
@@ -172,7 +194,7 @@
       "category": "Tanken & Kosten",
       "status": "in_force",
       "publishedAt": "2026-10-01T00:00:00+02:00",
-      "checkedAt": "2026-12-21T07:14:33Z",
+      "checkedAt": "2026-12-22T06:58:35Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "title": "Tankrabatt: Entlastung für den Fuhrpark einordnen.",
       "summary": "Vom 1. Oktober bis 31. Dezember 2026 ist die Energiesteuer auf Benzin und Diesel reduziert. Mit Umsatzsteuer entspricht das rund 17 Cent je Liter. Wie stark der Tankpreis sinkt, hängt von der Weitergabe durch die Anbieter ab.",
