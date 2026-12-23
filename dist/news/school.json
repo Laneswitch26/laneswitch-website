@@ -1,23 +1,49 @@
 {
   "version": 1,
   "audience": "school",
-  "checkedAt": "2026-12-22T06:58:35Z",
+  "checkedAt": "2026-12-23T06:59:07Z",
   "items": [
     {
-      "id": "a43-witten-heven-20261222",
-      "category": "Ruhrgebiet & Verkehr",
-      "status": "report",
-      "title": "A43 bei Witten-Heven: Abendfahrten am 22. Dezember planen",
-      "summary": "Wegen Fahrbahnarbeiten ist die Ausfahrt Witten-Heven auf der A43 Richtung Wuppertal vom 22. Dezember um 20 Uhr bis zum 23. Dezember um 5 Uhr gesperrt. Die Umleitung führt über die benachbarte Anschlussstelle.",
-      "impact": "Bei Nachtfahrten nach Heven kann der Umweg den nächsten Abholtermin verschieben.",
-      "action": "Prüfen Sie vor der Fahrt die Route und besprechen Sie mit Ihren Fahrschülerinnen und Fahrschülern, wie der rote Punkt die Umleitung kennzeichnet.",
-      "publishedAt": "2026-12-21T00:00:00+01:00",
-      "checkedAt": "2026-12-22T06:58:35Z",
-      "expiresAt": "2026-12-23T05:00:00+01:00",
+      "id": "kraftstoffhoechstpreise-20261218",
+      "category": "Tanken & Kosten",
+      "status": "in_force",
+      "title": "Spritpreisdeckel: Was das Gesetz für den Fuhrpark bedeutet",
+      "summary": "Seit dem 23. Dezember 2026 gilt das Kraftstoffhöchstpreisgesetz. Es erlaubt der Bundesregierung, Preisgrenzen per Verordnung festzulegen. Für Benzin und Diesel sollen sie laut Bundesregierung erstmals am 6. Januar 2027 greifen.",
+      "impact": "Das Gesetz allein legt keinen Literpreis fest. Eine feste Ersparnis für Ihren Fuhrpark lässt sich daraus nicht ableiten.",
+      "action": "Nutzen Sie für die Kosten je Fahrstunde die tatsächlichen Literpreise Ihrer Tankbelege.",
+      "publishedAt": "2026-12-22T00:00:00+01:00",
+      "checkedAt": "2026-12-23T06:59:07Z",
+      "expiresAt": "2027-01-06T00:00:00+01:00",
       "sources": [
         {
-          "name": "Autobahn GmbH des Bundes · 21.12.2026",
-          "url": "https://www.autobahn.de/betrieb-verkehr/verkehrsmeldung/a43-naechtliche-sperrung-der-ausfahrt-witten-heven-in-richtung-wuppertal"
+          "name": "Bundesgesetzblatt 2026 I Nr. 412 · Art. 10 und Art. 13 Abs. 2 · 22.12.2026",
+          "url": "https://www.recht.bund.de/bgbl/1/2026/412/regelungstext.pdf?__blob=publicationFile"
+        },
+        {
+          "name": "Bundesregierung · Fragen zum Spritpreisdeckel",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/spritpreisdeckel-beschlossen-2463468"
+        }
+      ]
+    },
+    {
+      "id": "nrw-weihnachtsverkehr-20261214",
+      "category": "Ruhrgebiet & Verkehr",
+      "status": "forecast",
+      "title": "Weihnachtsverkehr auf der A40 bei der Fahrplanung berücksichtigen",
+      "summary": "Der ADAC erwartet am 23. Dezember ab dem späten Vormittag viel Reiseverkehr. Die A40 zwischen Dortmund und Duisburg zählt zu den staugefährdeten Strecken. Am 24. und 25. Dezember dürfte es ruhiger werden, am 26. und 27. wieder voller.",
+      "impact": "Verzögerungen auf der A40 können sich auf die nächste Abholung auswirken.",
+      "action": "Prüfen Sie vor der Autobahnfahrt die Verkehrslage und planen Sie für den nächsten Termin etwas Reserve ein.",
+      "publishedAt": "2026-12-21T00:00:00+01:00",
+      "checkedAt": "2026-12-23T06:59:07Z",
+      "expiresAt": "2026-12-28T00:00:00+01:00",
+      "sources": [
+        {
+          "name": "ADAC · Stauprognose vom 21.12.2026",
+          "url": "https://presse.adac.de/meldungen/adac-ev/verkehr/adac-stauprognose-23-bis-27-dezember-2026.html"
+        },
+        {
+          "name": "ADAC Nordrhein-Westfalen · 14.12.2026",
+          "url": "https://presse.adac.de/regionalclubs/nordrhein-westfalen/weihnachten-silvester-stau-nrw.html"
         }
       ]
     },
@@ -30,7 +56,7 @@
       "impact": "Der Beschluss eignet sich für eine Übung zum Unterschied zwischen der Parkberechtigung und den Kosten für den Ausweis.",
       "action": "Zeigen Sie an einem Bewohnerparkplatz, wer dort laut Beschilderung parken darf. Prüfen Sie mit der Gruppe, welche Gebühren Ihre Stadt für den Ausweis verlangt.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-22T06:58:35Z",
+      "checkedAt": "2026-12-23T06:59:07Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -52,7 +78,7 @@
       "impact": "Für die Planung bleiben Fahrten im Straßenverkehr nötig, auch wenn Sie einen Simulator einsetzen.",
       "action": "Weisen Sie Simulatorübungen getrennt von Pflichtfahrten aus. Prüfen Sie vor der Umstellung die endgültigen Übergangsregeln.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-22T06:58:35Z",
+      "checkedAt": "2026-12-23T06:59:07Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -70,28 +96,6 @@
       ]
     },
     {
-      "id": "kraftstoffhoechstpreise-20261218",
-      "category": "Tanken & Kosten",
-      "status": "decided",
-      "title": "Kraftstoffkosten im Januar ohne festen Rabatt kalkulieren",
-      "summary": "Der Bundesrat hat am 18. Dezember dem Kraftstoffhöchstpreisgesetz zugestimmt. Laut Bundesregierung sollen für Benzin und Diesel erstmals am 6. Januar 2027 Preisobergrenzen gelten.",
-      "impact": "Die Steuersenkung endet am 31. Dezember. Die geplanten Höchstpreise garantieren dem Fuhrpark keine feste Ersparnis pro Liter.",
-      "action": "Aktualisieren Sie die Kosten pro Fahrstunde im Januar anhand Ihrer Tankbelege.",
-      "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-22T06:58:35Z",
-      "expiresAt": "2027-01-01T00:00:00+01:00",
-      "sources": [
-        {
-          "name": "Bundesregierung · Bundesratsbeschluss vom 18.12.2026",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514"
-        },
-        {
-          "name": "Bundesregierung · Fragen zum Spritpreisdeckel",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/spritpreisdeckel-beschlossen-2463468"
-        }
-      ]
-    },
-    {
       "id": "ikfz-fuehrerschein-20261216",
       "category": "Führerschein & Alltag",
       "status": "report",
@@ -100,30 +104,12 @@
       "impact": "Für die letzte Theoriestunde bietet sich ein kurzer Hinweis zur Kontrolle nach bestandener Prüfung an.",
       "action": "Zeigen Sie in der Abschlussbesprechung, welche Dokumente für die digitale Variante nötig sind. Nutzen Sie dafür ein Beispiel ohne persönliche Daten.",
       "publishedAt": "2026-12-16T00:00:00+01:00",
-      "checkedAt": "2026-12-22T06:58:35Z",
+      "checkedAt": "2026-12-23T06:59:07Z",
       "expiresAt": "2026-12-30T00:00:00+01:00",
       "sources": [
         {
           "name": "Bundesministerium für Verkehr · 16.12.2026",
           "url": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/119-i-kfz-app-bundesregierung-startet-digitalen-fuehrerschein.html"
-        }
-      ]
-    },
-    {
-      "id": "adac-kraftstoffpreise-2026-12-16",
-      "category": "Tanken & Kosten",
-      "status": "report",
-      "title": "Fuhrparkplanung mit aktuellen Kraftstoffpreisen",
-      "summary": "Der ADAC ermittelte am 16. Dezember im Bundesmittel 1,842 Euro je Liter Super E10 und 2,056 Euro je Liter Diesel. Gegenüber der Vorwoche blieb E10 gleich. Diesel sank um 0,6 Cent pro Liter.",
-      "impact": "Für 100 Liter Diesel ergeben sich zu diesem Durchschnittspreis 205,60 Euro. Lokale Preise können abweichen.",
-      "action": "Vergleichen Sie die tatsächlichen Literpreise aus den Tankbelegen mit Ihrer Kalkulation.",
-      "publishedAt": "2026-12-16T00:00:00+01:00",
-      "checkedAt": "2026-12-22T06:58:35Z",
-      "expiresAt": "2026-12-23T00:00:00+01:00",
-      "sources": [
-        {
-          "name": "ADAC · Kraftstoffpreise vom 16.12.2026",
-          "url": "https://presse.adac.de/meldungen/adac-ev/verkehr/diesel-weiterhin-zu-teuer.html"
         }
       ]
     },
@@ -136,7 +122,7 @@
       "impact": "Die Grenze bezieht sich auf die Bauart. Sie schreibt kein Mindesttempo für die Fahrt vor.",
       "action": "Zeigen Sie das Zeichen 331.1 und lassen Sie die Gruppe entscheiden, ob ein Roller mit einer bauartbedingten Höchstgeschwindigkeit von genau 60 km/h dort fahren darf.",
       "publishedAt": "2026-12-16T00:00:00+01:00",
-      "checkedAt": "2026-12-22T06:58:35Z",
+      "checkedAt": "2026-12-23T06:59:07Z",
       "expiresAt": "2026-12-30T00:00:00+01:00",
       "sources": [
         {
@@ -150,24 +136,6 @@
       ]
     },
     {
-      "id": "nrw-weihnachtsverkehr-20261214",
-      "category": "Ruhrgebiet & Verkehr",
-      "status": "forecast",
-      "title": "Fahrstunden vor Weihnachten im Ruhrgebiet planen",
-      "summary": "Vom 21. bis 23. Dezember erwartet der ADAC in NRW viel Verkehr, aber keine außergewöhnlichen Staus. Rund um Bochum, Herne und Recklinghausen können sich Fahrten auf der A40 und A43 verzögern.",
-      "impact": "Bei dicht aufeinanderfolgenden Fahrstunden können sich Abholzeiten verschieben.",
-      "action": "Planen Sie zwischen Autobahnfahrten und dem nächsten Abholtermin etwas Reserve ein.",
-      "publishedAt": "2026-12-14T00:00:00+01:00",
-      "checkedAt": "2026-12-22T06:58:35Z",
-      "expiresAt": "2026-12-24T00:00:00+01:00",
-      "sources": [
-        {
-          "name": "ADAC Nordrhein-Westfalen · 14.12.2026",
-          "url": "https://presse.adac.de/regionalclubs/nordrhein-westfalen/weihnachten-silvester-stau-nrw.html"
-        }
-      ]
-    },
-    {
       "id": "herne-kreis-re-jahreswechsel-20261214",
       "category": "Termine im Ruhrgebiet",
       "status": "report",
@@ -176,7 +144,7 @@
       "impact": "Die Zulassungsstelle in Marl bearbeitet in der Pause dringende Online-Anträge über i-Kfz. Das betrifft die Fahrzeugzulassung, keine Fahrerlaubnisanträge.",
       "action": "Prüfen Sie vor der Pause, bei welchen Fahrschülerinnen und Fahrschülern noch Unterlagen fehlen. Stimmen Sie die Abgabe mit der zuständigen Stelle ab.",
       "publishedAt": "2026-12-14T00:00:00+01:00",
-      "checkedAt": "2026-12-22T06:58:35Z",
+      "checkedAt": "2026-12-23T06:59:07Z",
       "expiresAt": "2027-01-04T00:00:00+01:00",
       "sources": [
         {
@@ -194,7 +162,7 @@
       "category": "Tanken & Kosten",
       "status": "in_force",
       "publishedAt": "2026-10-01T00:00:00+02:00",
-      "checkedAt": "2026-12-22T06:58:35Z",
+      "checkedAt": "2026-12-23T06:59:07Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "title": "Tankrabatt: Entlastung für den Fuhrpark einordnen.",
       "summary": "Vom 1. Oktober bis 31. Dezember 2026 ist die Energiesteuer auf Benzin und Diesel reduziert. Mit Umsatzsteuer entspricht das rund 17 Cent je Liter. Wie stark der Tankpreis sinkt, hängt von der Weitergabe durch die Anbieter ab.",
