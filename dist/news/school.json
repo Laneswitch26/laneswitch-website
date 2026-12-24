@@ -1,8 +1,48 @@
 {
   "version": 1,
   "audience": "school",
-  "checkedAt": "2026-12-23T06:59:07Z",
+  "checkedAt": "2026-12-24T06:58:53Z",
   "items": [
+    {
+      "id": "roadpol-alkohol-20261223",
+      "category": "Verkehrssicherheit",
+      "status": "report",
+      "publishedAt": "2026-12-23T00:00:00+01:00",
+      "checkedAt": "2026-12-24T06:58:53Z",
+      "title": "Alkohol am Steuer: Zwei Fälle für den Theorieunterricht",
+      "summary": "Bei der ROADPOL-Kontrollwoche vom 14. bis 20. Dezember stellte die Polizeidirektion Osnabrück in ihrem Gebiet 30 Alkoholverstöße fest. Sie kontrollierte knapp 1.500 Fahrzeuge.",
+      "impact": "Das Alkoholverbot nach § 24c StVG gilt für Kraftfahrzeugführende in der Probezeit und unabhängig davon für alle unter 21 Jahren.",
+      "action": "Lassen Sie die Gruppe zwei Fälle vergleichen. Eine 20-Jährige hat die Probezeit hinter sich, ein 24-Jähriger ist noch darin. Warum gilt das Verbot für beide?",
+      "expiresAt": "2027-01-06T00:00:00+01:00",
+      "sources": [
+        {
+          "name": "Polizeidirektion Osnabrück · 23.12.2026",
+          "url": "https://www.presseportal.de/blaulicht/pm/104232/6415797"
+        },
+        {
+          "name": "Gesetze im Internet · § 24c StVG",
+          "url": "https://www.gesetze-im-internet.de/stvg/__24c.html"
+        }
+      ]
+    },
+    {
+      "id": "adac-kraftstoffpreise-2026-12-23",
+      "category": "Tanken & Kosten",
+      "status": "report",
+      "publishedAt": "2026-12-23T00:00:00+01:00",
+      "checkedAt": "2026-12-24T06:58:53Z",
+      "title": "E10 und Diesel entwickeln sich unterschiedlich",
+      "summary": "Laut ADAC kostete ein Liter Super E10 am 23. Dezember im Bundesmittel 1,822 Euro, zwei Cent weniger als in der Vorwoche. Diesel stieg um 0,5 Cent auf 2,061 Euro je Liter.",
+      "impact": "Bei 100 Litern sind das gegenüber der Vorwoche 2 Euro weniger für E10 beziehungsweise 50 Cent mehr für Diesel.",
+      "action": "Vergleichen Sie die Tankbelege Ihrer Benzin- und Dieselfahrzeuge getrennt mit der Vorwoche.",
+      "expiresAt": "2026-12-30T00:00:00+01:00",
+      "sources": [
+        {
+          "name": "ADAC · Kraftstoffpreise vom 23.12.2026",
+          "url": "https://presse.adac.de/meldungen/adac-ev/verkehr/trotz-gestiegenem-rohoelpreis-kraftstoffpreise-weitgehend-stabil.html"
+        }
+      ]
+    },
     {
       "id": "kraftstoffhoechstpreise-20261218",
       "category": "Tanken & Kosten",
@@ -12,7 +52,7 @@
       "impact": "Das Gesetz allein legt keinen Literpreis fest. Eine feste Ersparnis für Ihren Fuhrpark lässt sich daraus nicht ableiten.",
       "action": "Nutzen Sie für die Kosten je Fahrstunde die tatsächlichen Literpreise Ihrer Tankbelege.",
       "publishedAt": "2026-12-22T00:00:00+01:00",
-      "checkedAt": "2026-12-23T06:59:07Z",
+      "checkedAt": "2026-12-24T06:58:53Z",
       "expiresAt": "2027-01-06T00:00:00+01:00",
       "sources": [
         {
@@ -30,11 +70,11 @@
       "category": "Ruhrgebiet & Verkehr",
       "status": "forecast",
       "title": "Weihnachtsverkehr auf der A40 bei der Fahrplanung berücksichtigen",
-      "summary": "Der ADAC erwartet am 23. Dezember ab dem späten Vormittag viel Reiseverkehr. Die A40 zwischen Dortmund und Duisburg zählt zu den staugefährdeten Strecken. Am 24. und 25. Dezember dürfte es ruhiger werden, am 26. und 27. wieder voller.",
+      "summary": "Für den 24. und 25. Dezember rechnet der ADAC mit wenig Verkehr. Am 26. und 27. Dezember treffen Rückreisende auf Urlauber. Auf der A40 zwischen Dortmund und Duisburg sind dann Staus möglich.",
       "impact": "Verzögerungen auf der A40 können sich auf die nächste Abholung auswirken.",
       "action": "Prüfen Sie vor der Autobahnfahrt die Verkehrslage und planen Sie für den nächsten Termin etwas Reserve ein.",
       "publishedAt": "2026-12-21T00:00:00+01:00",
-      "checkedAt": "2026-12-23T06:59:07Z",
+      "checkedAt": "2026-12-24T06:58:53Z",
       "expiresAt": "2026-12-28T00:00:00+01:00",
       "sources": [
         {
@@ -56,7 +96,7 @@
       "impact": "Der Beschluss eignet sich für eine Übung zum Unterschied zwischen der Parkberechtigung und den Kosten für den Ausweis.",
       "action": "Zeigen Sie an einem Bewohnerparkplatz, wer dort laut Beschilderung parken darf. Prüfen Sie mit der Gruppe, welche Gebühren Ihre Stadt für den Ausweis verlangt.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-23T06:59:07Z",
+      "checkedAt": "2026-12-24T06:58:53Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -78,7 +118,7 @@
       "impact": "Für die Planung bleiben Fahrten im Straßenverkehr nötig, auch wenn Sie einen Simulator einsetzen.",
       "action": "Weisen Sie Simulatorübungen getrennt von Pflichtfahrten aus. Prüfen Sie vor der Umstellung die endgültigen Übergangsregeln.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-23T06:59:07Z",
+      "checkedAt": "2026-12-24T06:58:53Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -88,10 +128,6 @@
         {
           "name": "Bundesregierung · 18.12.2026",
           "url": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-startet-reform-fahrschulausbildung-2431088"
-        },
-        {
-          "name": "Hamburger Verkehrsbehörde · 18.12.2026",
-          "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bvm/aktuelles/pressemeldungen/bundesrat-stimmt-fahrschulmodernisierung-zu-1262130"
         }
       ]
     },
@@ -104,7 +140,7 @@
       "impact": "Für die letzte Theoriestunde bietet sich ein kurzer Hinweis zur Kontrolle nach bestandener Prüfung an.",
       "action": "Zeigen Sie in der Abschlussbesprechung, welche Dokumente für die digitale Variante nötig sind. Nutzen Sie dafür ein Beispiel ohne persönliche Daten.",
       "publishedAt": "2026-12-16T00:00:00+01:00",
-      "checkedAt": "2026-12-23T06:59:07Z",
+      "checkedAt": "2026-12-24T06:58:53Z",
       "expiresAt": "2026-12-30T00:00:00+01:00",
       "sources": [
         {
@@ -122,7 +158,7 @@
       "impact": "Die Grenze bezieht sich auf die Bauart. Sie schreibt kein Mindesttempo für die Fahrt vor.",
       "action": "Zeigen Sie das Zeichen 331.1 und lassen Sie die Gruppe entscheiden, ob ein Roller mit einer bauartbedingten Höchstgeschwindigkeit von genau 60 km/h dort fahren darf.",
       "publishedAt": "2026-12-16T00:00:00+01:00",
-      "checkedAt": "2026-12-23T06:59:07Z",
+      "checkedAt": "2026-12-24T06:58:53Z",
       "expiresAt": "2026-12-30T00:00:00+01:00",
       "sources": [
         {
@@ -140,11 +176,11 @@
       "category": "Termine im Ruhrgebiet",
       "status": "report",
       "title": "Herne und Kreis Recklinghausen: Behördenpause einplanen",
-      "summary": "Zwischen Weihnachten und Neujahr ist die Stadtverwaltung Herne geschlossen. Das Straßenverkehrsamt des Kreises Recklinghausen hat am 23. Dezember zum letzten Mal in diesem Jahr geöffnet. Ab 4. Januar 2027 gelten dort wieder die üblichen Zeiten.",
-      "impact": "Die Zulassungsstelle in Marl bearbeitet in der Pause dringende Online-Anträge über i-Kfz. Das betrifft die Fahrzeugzulassung, keine Fahrerlaubnisanträge.",
-      "action": "Prüfen Sie vor der Pause, bei welchen Fahrschülerinnen und Fahrschülern noch Unterlagen fehlen. Stimmen Sie die Abgabe mit der zuständigen Stelle ab.",
+      "summary": "Zwischen Weihnachten und Neujahr ist die Stadtverwaltung Herne geschlossen. Das Straßenverkehrsamt des Kreises Recklinghausen öffnet nach der Pause am 4. Januar 2027 wieder zu den üblichen Zeiten.",
+      "impact": "Die Zulassungsstelle in Marl bearbeitet in der Pause dringende Anträge über i-Kfz. Diese Ausnahme betrifft die Fahrzeugzulassung.",
+      "action": "Klären Sie bei offenen Fahrerlaubnisanträgen, welche Unterlagen noch fehlen. Planen Sie persönliche Termine beim Kreis ab dem 4. Januar ein.",
       "publishedAt": "2026-12-14T00:00:00+01:00",
-      "checkedAt": "2026-12-23T06:59:07Z",
+      "checkedAt": "2026-12-24T06:58:53Z",
       "expiresAt": "2027-01-04T00:00:00+01:00",
       "sources": [
         {
@@ -162,7 +198,7 @@
       "category": "Tanken & Kosten",
       "status": "in_force",
       "publishedAt": "2026-10-01T00:00:00+02:00",
-      "checkedAt": "2026-12-23T06:59:07Z",
+      "checkedAt": "2026-12-24T06:58:53Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "title": "Tankrabatt: Entlastung für den Fuhrpark einordnen.",
       "summary": "Vom 1. Oktober bis 31. Dezember 2026 ist die Energiesteuer auf Benzin und Diesel reduziert. Mit Umsatzsteuer entspricht das rund 17 Cent je Liter. Wie stark der Tankpreis sinkt, hängt von der Weitergabe durch die Anbieter ab.",
