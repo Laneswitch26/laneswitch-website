@@ -1,14 +1,14 @@
 {
   "version": 1,
   "audience": "school",
-  "checkedAt": "2026-12-27T06:57:44Z",
+  "checkedAt": "2026-12-28T07:05:16Z",
   "items": [
     {
       "id": "roadpol-alkohol-20261223",
       "category": "Verkehrssicherheit",
       "status": "report",
       "publishedAt": "2026-12-23T00:00:00+01:00",
-      "checkedAt": "2026-12-27T06:57:44Z",
+      "checkedAt": "2026-12-28T07:05:16Z",
       "title": "Alkohol am Steuer: Zwei Fälle für den Theorieunterricht",
       "summary": "Bei der ROADPOL-Kontrollwoche vom 14. bis 20. Dezember stellte die Polizeidirektion Osnabrück in ihrem Gebiet 30 Alkoholverstöße fest. Sie kontrollierte knapp 1.500 Fahrzeuge.",
       "impact": "Das Alkoholverbot nach § 24c StVG gilt für Kraftfahrzeugführende in der Probezeit und unabhängig davon für alle unter 21 Jahren.",
@@ -30,7 +30,7 @@
       "category": "Tanken & Kosten",
       "status": "report",
       "publishedAt": "2026-12-23T00:00:00+01:00",
-      "checkedAt": "2026-12-27T06:57:44Z",
+      "checkedAt": "2026-12-28T07:05:16Z",
       "title": "E10 und Diesel entwickeln sich unterschiedlich",
       "summary": "Laut ADAC kostete ein Liter Super E10 am 23. Dezember im Bundesmittel 1,822 Euro, zwei Cent weniger als in der Vorwoche. Diesel stieg um 0,5 Cent auf 2,061 Euro je Liter.",
       "impact": "Bei 100 Litern sind das gegenüber der Vorwoche 2 Euro weniger für E10 beziehungsweise 50 Cent mehr für Diesel.",
@@ -52,7 +52,7 @@
       "impact": "Das Gesetz allein legt keinen Literpreis fest. Eine feste Ersparnis für Ihren Fuhrpark lässt sich daraus nicht ableiten.",
       "action": "Nutzen Sie für die Kosten je Fahrstunde die tatsächlichen Literpreise Ihrer Tankbelege.",
       "publishedAt": "2026-12-22T00:00:00+01:00",
-      "checkedAt": "2026-12-27T06:57:44Z",
+      "checkedAt": "2026-12-28T07:05:16Z",
       "expiresAt": "2027-01-06T00:00:00+01:00",
       "sources": [
         {
@@ -66,24 +66,36 @@
       ]
     },
     {
-      "id": "nrw-weihnachtsverkehr-20261214",
-      "category": "Ruhrgebiet & Verkehr",
-      "status": "forecast",
-      "title": "A40 am 27. Dezember: Mögliche Staus bei der Routenplanung beachten",
-      "summary": "Der ADAC hält am Sonntag, 27. Dezember, Staus auf der A40 zwischen Dortmund und Duisburg für möglich. Viele fahren nach Familienbesuchen nach Hause, andere starten in den Winterurlaub.",
-      "impact": "Wenn eine Autobahnfahrt länger dauert, bleibt Ihnen weniger Zeit bis zur nächsten Abholung.",
-      "action": "Prüfen Sie vor der Abfahrt die Verkehrslage und legen Sie bei Bedarf eine alternative Übungsstrecke fest.",
-      "publishedAt": "2026-12-21T00:00:00+01:00",
-      "checkedAt": "2026-12-27T06:57:44Z",
-      "expiresAt": "2026-12-28T00:00:00+01:00",
+      "id": "bf17-fuehrerscheinumtausch-20270119",
+      "category": "Begleitetes Fahren",
+      "status": "in_force",
+      "publishedAt": "2026-12-22T10:06:50Z",
+      "checkedAt": "2026-12-28T07:05:16Z",
+      "title": "BF17: Umtauschfrist für Begleitpersonen im Blick behalten",
+      "summary": "Deutsche Kartenführerscheine aus den Jahren 2002 bis 2004 müssen bis zum 19. Januar 2027 umgetauscht werden. Wer vor 1953 geboren ist, hat bis zum 19. Januar 2033 Zeit.",
+      "impact": "Begleitpersonen müssen einen gültigen Führerschein mitführen. Die Frist betrifft das Dokument. Die Fahrerlaubnis bleibt bestehen.",
+      "action": "Zeigen Sie bei der BF17-Beratung, wo das Ausstellungsdatum steht. Entscheidend ist Feld 4a auf der Vorderseite der Karte.",
+      "expiresAt": "2027-01-20T00:00:00+01:00",
       "sources": [
         {
-          "name": "ADAC · Stauprognose vom 21.12.2026",
-          "url": "https://presse.adac.de/meldungen/adac-ev/verkehr/adac-stauprognose-23-bis-27-dezember-2026.html"
+          "name": "Bundesregierung · Änderungen im Januar 2027 · 22.12.2026",
+          "url": "https://www.bundesregierung.de/breg-de/suche/gesetzliche-neuregelungen-2027-2467604"
         },
         {
-          "name": "ADAC Nordrhein-Westfalen · 14.12.2026",
-          "url": "https://presse.adac.de/regionalclubs/nordrhein-westfalen/weihnachten-silvester-stau-nrw.html"
+          "name": "Fahrerlaubnis-Verordnung · Anlage 8e",
+          "url": "https://www.gesetze-im-internet.de/fev_2010/anlage_8e.html"
+        },
+        {
+          "name": "Fahrerlaubnis-Verordnung · § 48a Abs. 5",
+          "url": "https://www.gesetze-im-internet.de/fev_2010/__48a.html"
+        },
+        {
+          "name": "Kreis Warendorf · Ausstellungsdatum in Feld 4a",
+          "url": "https://serviceportal.kreis-warendorf.de/detail/-/vr-bis-detail/dienstleistung/803/show"
+        },
+        {
+          "name": "Bundesregierung · Fragen zum Führerscheinumtausch",
+          "url": "https://www.bundesregierung.de/breg-de/suche/faq-fuehrerschein-umtausch-1842574"
         }
       ]
     },
@@ -96,7 +108,7 @@
       "impact": "Der Beschluss eignet sich für eine Übung zum Unterschied zwischen der Parkberechtigung und den Kosten für den Ausweis.",
       "action": "Zeigen Sie an einem Bewohnerparkplatz, wer dort laut Beschilderung parken darf. Prüfen Sie mit der Gruppe, welche Gebühren Ihre Stadt für den Ausweis verlangt.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-27T06:57:44Z",
+      "checkedAt": "2026-12-28T07:05:16Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -118,7 +130,7 @@
       "impact": "Für die Planung bleiben Fahrten im Straßenverkehr nötig, auch wenn Sie einen Simulator einsetzen.",
       "action": "Weisen Sie Simulatorübungen getrennt von Pflichtfahrten aus. Prüfen Sie vor der Umstellung die endgültigen Übergangsregeln.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-27T06:57:44Z",
+      "checkedAt": "2026-12-28T07:05:16Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -140,7 +152,7 @@
       "impact": "Für die letzte Theoriestunde bietet sich ein kurzer Hinweis zur Kontrolle nach bestandener Prüfung an.",
       "action": "Zeigen Sie in der Abschlussbesprechung, welche Dokumente für die digitale Variante nötig sind. Nutzen Sie dafür ein Beispiel ohne persönliche Daten.",
       "publishedAt": "2026-12-16T00:00:00+01:00",
-      "checkedAt": "2026-12-27T06:57:44Z",
+      "checkedAt": "2026-12-28T07:05:16Z",
       "expiresAt": "2026-12-30T00:00:00+01:00",
       "sources": [
         {
@@ -158,7 +170,7 @@
       "impact": "Die Grenze bezieht sich auf die Bauart. Sie schreibt kein Mindesttempo für die Fahrt vor.",
       "action": "Zeigen Sie das Zeichen 331.1 und lassen Sie die Gruppe entscheiden, ob ein Roller mit einer bauartbedingten Höchstgeschwindigkeit von genau 60 km/h dort fahren darf.",
       "publishedAt": "2026-12-16T00:00:00+01:00",
-      "checkedAt": "2026-12-27T06:57:44Z",
+      "checkedAt": "2026-12-28T07:05:16Z",
       "expiresAt": "2026-12-30T00:00:00+01:00",
       "sources": [
         {
@@ -180,7 +192,7 @@
       "impact": "Die Zulassungsstelle in Marl bearbeitet in der Pause dringende Anträge über i-Kfz. Diese Ausnahme betrifft die Fahrzeugzulassung.",
       "action": "Klären Sie bei offenen Fahrerlaubnisanträgen, welche Unterlagen noch fehlen. Planen Sie persönliche Termine beim Kreis ab dem 4. Januar ein.",
       "publishedAt": "2026-12-14T00:00:00+01:00",
-      "checkedAt": "2026-12-27T06:57:44Z",
+      "checkedAt": "2026-12-28T07:05:16Z",
       "expiresAt": "2027-01-04T00:00:00+01:00",
       "sources": [
         {
@@ -198,7 +210,7 @@
       "category": "Tanken & Kosten",
       "status": "in_force",
       "publishedAt": "2026-10-01T00:00:00+02:00",
-      "checkedAt": "2026-12-27T06:57:44Z",
+      "checkedAt": "2026-12-28T07:05:16Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "title": "Tankrabatt: Entlastung für den Fuhrpark einordnen.",
       "summary": "Vom 1. Oktober bis 31. Dezember 2026 ist die Energiesteuer auf Benzin und Diesel reduziert. Mit Umsatzsteuer entspricht das rund 17 Cent je Liter. Wie stark der Tankpreis sinkt, hängt von der Weitergabe durch die Anbieter ab.",
