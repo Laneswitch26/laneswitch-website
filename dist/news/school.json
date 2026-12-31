@@ -1,14 +1,40 @@
 {
   "version": 1,
   "audience": "school",
-  "checkedAt": "2026-12-30T07:07:23Z",
+  "checkedAt": "2026-12-31T07:01:55Z",
   "items": [
+    {
+      "id": "adac-kraftstoffpreise-2026-12-30",
+      "category": "Tanken & Kosten",
+      "status": "report",
+      "publishedAt": "2026-12-30T00:00:00+01:00",
+      "checkedAt": "2026-12-31T07:01:55Z",
+      "title": "Tanken im Fahrschulbetrieb ohne 12-Uhr-Regel",
+      "summary": "Am 30. Dezember meldete der ADAC im Bundesschnitt 1,854 Euro je Liter Super E10 und 2,075 Euro für Diesel. Gegenüber der Vorwoche stieg der Literpreis bei E10 um 3,2 Cent und bei Diesel um 1,4 Cent.",
+      "impact": "Bei 100 Litern sind das 3,20 Euro mehr für E10 oder 1,40 Euro mehr für Diesel. Ab 1. Januar 2027 sind Preiserhöhungen wieder mehrmals täglich möglich.",
+      "action": "Vergleichen Sie die Preise vor dem Tankstopp, auch wenn Sie bisher gezielt vor 12 Uhr getankt haben.",
+      "expiresAt": "2027-01-06T00:00:00+01:00",
+      "sources": [
+        {
+          "name": "ADAC · Kraftstoffpreise vom 30.12.2026",
+          "url": "https://presse.adac.de/meldungen/adac-ev/verkehr/kraftstoffpreise-zum-jahresende-gestiegen.html"
+        },
+        {
+          "name": "Bundesgesetzblatt 2026 I Nr. 412 · Artikel 11 und 13",
+          "url": "https://www.recht.bund.de/bgbl/1/2026/412/regelungstext.pdf?__blob=publicationFile"
+        },
+        {
+          "name": "Bundeskartellamt · Wegfall der 12-Uhr-Regel",
+          "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_28_2026_Spritpreisdeckel.html"
+        }
+      ]
+    },
     {
       "id": "silvester-re-e-scooter-20261229",
       "category": "Verkehrssicherheit",
       "status": "report",
       "publishedAt": "2026-12-29T11:35:00+01:00",
-      "checkedAt": "2026-12-30T07:07:23Z",
+      "checkedAt": "2026-12-31T07:01:55Z",
       "title": "Silvester im Unterricht: Zwei Personen, ein E-Scooter",
       "summary": "Die Polizei Recklinghausen kündigt für die Silvesternacht Verkehrskontrollen im Kreis Recklinghausen und in Bottrop an. Wer Alkohol getrunken hat, sollte laut Polizei auch den E-Scooter stehen lassen.",
       "impact": "Auch wer nüchtern fährt, darf auf einem E-Scooter keine zweite Person mitnehmen.",
@@ -30,7 +56,7 @@
       "category": "Ruhrgebiet & Verkehr",
       "status": "forecast",
       "publishedAt": "2026-12-28T00:00:00+01:00",
-      "checkedAt": "2026-12-30T07:07:23Z",
+      "checkedAt": "2026-12-31T07:01:55Z",
       "title": "Autobahnfahrten ab Dortmund am ersten Januarwochenende",
       "summary": "Der ADAC rechnet am 2. und 3. Januar 2027 mit erhöhter Staugefahr auf der A2 zwischen Dortmund und Hannover und der A45 zwischen Dortmund und Gießen. Besonders betroffen sind die Nachmittage bis zum frühen Abend.",
       "impact": "Bei Autobahnfahrten am Samstag könnte die Zeit bis zur nächsten Abholung knapp werden.",
@@ -52,7 +78,7 @@
       "impact": "Die bundesweite Preisgrenze für Autobahntankstellen liegt 35 Cent je Liter höher. Bei 40 Litern unterscheiden sich die Obergrenzen also um 14 Euro.",
       "action": "Prüfen Sie ab dem 5. Januar die veröffentlichten Höchstpreise und vergleichen Sie für Ihre Route die tatsächlichen Tankstellenpreise.",
       "publishedAt": "2026-12-28T00:00:00+01:00",
-      "checkedAt": "2026-12-30T07:07:23Z",
+      "checkedAt": "2026-12-31T07:01:55Z",
       "expiresAt": "2027-01-06T12:00:00+01:00",
       "sources": [
         {
@@ -74,7 +100,7 @@
       "impact": "Auch bei einem gebührenfreien Ausweis gelten die Voraussetzungen für die Parkberechtigung. Das E-Kennzeichen allein reicht dafür nicht.",
       "action": "Lassen Sie die Gruppe an einem Beispiel klären, wer laut Beschilderung parken darf und was der Ausweis vor Ort kostet.",
       "publishedAt": "2026-12-28T00:00:00+01:00",
-      "checkedAt": "2026-12-30T07:07:23Z",
+      "checkedAt": "2026-12-31T07:01:55Z",
       "expiresAt": "2027-01-11T00:00:00+01:00",
       "sources": [
         {
@@ -92,7 +118,7 @@
       "category": "Verkehrssicherheit",
       "status": "report",
       "publishedAt": "2026-12-23T00:00:00+01:00",
-      "checkedAt": "2026-12-30T07:07:23Z",
+      "checkedAt": "2026-12-31T07:01:55Z",
       "title": "Alkohol am Steuer: Zwei Fälle für den Theorieunterricht",
       "summary": "Bei der ROADPOL-Kontrollwoche vom 14. bis 20. Dezember stellte die Polizeidirektion Osnabrück in ihrem Gebiet 30 Alkoholverstöße fest. Sie kontrollierte knapp 1.500 Fahrzeuge.",
       "impact": "Das Alkoholverbot nach § 24c StVG gilt für Kraftfahrzeugführende in der Probezeit und unabhängig davon für alle unter 21 Jahren.",
@@ -114,7 +140,7 @@
       "category": "Begleitetes Fahren",
       "status": "in_force",
       "publishedAt": "2026-12-22T10:06:50Z",
-      "checkedAt": "2026-12-30T07:07:23Z",
+      "checkedAt": "2026-12-31T07:01:55Z",
       "title": "BF17: Umtauschfrist für Begleitpersonen im Blick behalten",
       "summary": "Deutsche Kartenführerscheine aus den Jahren 2002 bis 2004 müssen bis zum 19. Januar 2027 umgetauscht werden. Wer vor 1953 geboren ist, hat bis zum 19. Januar 2033 Zeit.",
       "impact": "Begleitpersonen müssen einen gültigen Führerschein mitführen. Die Frist betrifft das Dokument. Die Fahrerlaubnis bleibt bestehen.",
@@ -152,7 +178,7 @@
       "impact": "Für die Planung bleiben Fahrten im Straßenverkehr nötig, auch wenn Sie einen Simulator einsetzen.",
       "action": "Weisen Sie Simulatorübungen getrennt von Pflichtfahrten aus. Prüfen Sie vor der Umstellung die endgültigen Übergangsregeln.",
       "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-30T07:07:23Z",
+      "checkedAt": "2026-12-31T07:01:55Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "sources": [
         {
@@ -174,7 +200,7 @@
       "impact": "Die Zulassungsstelle in Marl bearbeitet in der Pause dringende Anträge über i-Kfz. Diese Ausnahme betrifft die Fahrzeugzulassung.",
       "action": "Klären Sie bei offenen Fahrerlaubnisanträgen, welche Unterlagen noch fehlen. Planen Sie persönliche Termine beim Kreis ab dem 4. Januar ein.",
       "publishedAt": "2026-12-14T00:00:00+01:00",
-      "checkedAt": "2026-12-30T07:07:23Z",
+      "checkedAt": "2026-12-31T07:01:55Z",
       "expiresAt": "2027-01-04T00:00:00+01:00",
       "sources": [
         {
@@ -192,7 +218,7 @@
       "category": "Tanken & Kosten",
       "status": "in_force",
       "publishedAt": "2026-10-01T00:00:00+02:00",
-      "checkedAt": "2026-12-30T07:07:23Z",
+      "checkedAt": "2026-12-31T07:01:55Z",
       "expiresAt": "2027-01-01T00:00:00+01:00",
       "title": "Tankrabatt: Entlastung für den Fuhrpark einordnen.",
       "summary": "Vom 1. Oktober bis 31. Dezember 2026 ist die Energiesteuer auf Benzin und Diesel reduziert. Mit Umsatzsteuer entspricht das rund 17 Cent je Liter. Wie stark der Tankpreis sinkt, hängt von der Weitergabe durch die Anbieter ab.",
