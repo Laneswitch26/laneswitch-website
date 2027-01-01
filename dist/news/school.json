@@ -1,17 +1,35 @@
 {
   "version": 1,
   "audience": "school",
-  "checkedAt": "2026-12-31T07:01:55Z",
+  "checkedAt": "2027-01-01T06:58:07Z",
   "items": [
+    {
+      "id": "nrw-schnee-wind-20270101",
+      "category": "Verkehrssicherheit",
+      "status": "forecast",
+      "publishedAt": "2027-01-01T07:00:00+01:00",
+      "checkedAt": "2027-01-01T06:58:07Z",
+      "title": "Schnee und Wind in NRW bei der Routenplanung berücksichtigen",
+      "summary": "Der Deutsche Wetterdienst erwartet am 1. Januar im Bergland von NRW zeitweise starken Schneefall. Nachmittags sind auch im Flachland Böen von 55 bis 70 km/h möglich. Im Norden kann Regen abends in Schnee übergehen.",
+      "impact": "Am Samstagmorgen kann auf höher gelegenen Strecken Schnee liegen. Im Hochsauerland sind bis dahin örtlich 20 bis 25 Zentimeter Neuschnee möglich.",
+      "action": "Prüfen Sie vor der ersten Fahrstunde am 2. Januar die Straßenlage und legen Sie bei Bedarf eine Ausweichroute fest.",
+      "expiresAt": "2027-01-02T10:00:00+01:00",
+      "sources": [
+        {
+          "name": "Deutscher Wetterdienst · NRW · 01.01.2027, 7 Uhr",
+          "url": "https://opendata.dwd.de/weather/text_forecasts/html/VHDL54_DWEH_010600_html"
+        }
+      ]
+    },
     {
       "id": "adac-kraftstoffpreise-2026-12-30",
       "category": "Tanken & Kosten",
       "status": "report",
       "publishedAt": "2026-12-30T00:00:00+01:00",
-      "checkedAt": "2026-12-31T07:01:55Z",
+      "checkedAt": "2027-01-01T06:58:07Z",
       "title": "Tanken im Fahrschulbetrieb ohne 12-Uhr-Regel",
       "summary": "Am 30. Dezember meldete der ADAC im Bundesschnitt 1,854 Euro je Liter Super E10 und 2,075 Euro für Diesel. Gegenüber der Vorwoche stieg der Literpreis bei E10 um 3,2 Cent und bei Diesel um 1,4 Cent.",
-      "impact": "Bei 100 Litern sind das 3,20 Euro mehr für E10 oder 1,40 Euro mehr für Diesel. Ab 1. Januar 2027 sind Preiserhöhungen wieder mehrmals täglich möglich.",
+      "impact": "Bei 100 Litern sind das 3,20 Euro mehr für E10 oder 1,40 Euro mehr für Diesel. Seit dem 1. Januar 2027 sind Preiserhöhungen wieder mehrmals täglich möglich.",
       "action": "Vergleichen Sie die Preise vor dem Tankstopp, auch wenn Sie bisher gezielt vor 12 Uhr getankt haben.",
       "expiresAt": "2027-01-06T00:00:00+01:00",
       "sources": [
@@ -30,24 +48,28 @@
       ]
     },
     {
-      "id": "silvester-re-e-scooter-20261229",
-      "category": "Verkehrssicherheit",
-      "status": "report",
-      "publishedAt": "2026-12-29T11:35:00+01:00",
-      "checkedAt": "2026-12-31T07:01:55Z",
-      "title": "Silvester im Unterricht: Zwei Personen, ein E-Scooter",
-      "summary": "Die Polizei Recklinghausen kündigt für die Silvesternacht Verkehrskontrollen im Kreis Recklinghausen und in Bottrop an. Wer Alkohol getrunken hat, sollte laut Polizei auch den E-Scooter stehen lassen.",
-      "impact": "Auch wer nüchtern fährt, darf auf einem E-Scooter keine zweite Person mitnehmen.",
-      "action": "Lassen Sie die Gruppe für zwei Gäste einer Feier einen sicheren Heimweg finden, wenn der letzte Bus schon weg ist.",
-      "expiresAt": "2027-01-01T12:00:00+01:00",
+      "id": "minijob-fahrschule-20270101",
+      "category": "Personal & Betrieb",
+      "status": "in_force",
+      "publishedAt": "2026-12-29T00:00:00+01:00",
+      "checkedAt": "2027-01-01T06:58:07Z",
+      "title": "Minijobs im Fahrschulbüro mit neuem Mindestlohn planen",
+      "summary": "Seit dem 1. Januar 2027 beträgt der gesetzliche Mindestlohn 14,60 Euro brutto pro Stunde. Die monatliche Verdienstgrenze für Minijobs ist von 603 auf 633 Euro gestiegen.",
+      "impact": "Bei 43 Stunden im Monat zu je 14,60 Euro erhält eine Büroaushilfe 627,80 Euro brutto. Bis zur Grenze bleiben rechnerisch 5,20 Euro.",
+      "action": "Prüfen Sie für die Januarabrechnung den Stundenlohn und das regelmäßige Entgelt Ihrer Aushilfen. Berücksichtigen Sie auch geplante Zusatzschichten.",
+      "expiresAt": "2027-01-12T00:00:00+01:00",
       "sources": [
         {
-          "name": "Polizeipräsidium Recklinghausen · 29.12.2026",
-          "url": "https://www.presseportal.de/blaulicht/pm/42900/6417787"
+          "name": "Bundesministerium für Arbeit und Soziales · 29.12.2026",
+          "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/mindestlohn-steigt-zum-ersten-januar-2027.html"
         },
         {
-          "name": "Elektrokleinstfahrzeuge-Verordnung · § 8",
-          "url": "https://www.gesetze-im-internet.de/ekfv/__8.html"
+          "name": "Fünfte Mindestlohnanpassungsverordnung · § 1",
+          "url": "https://www.gesetze-im-internet.de/milov5/__1.html"
+        },
+        {
+          "name": "SGB IV · § 8",
+          "url": "https://www.gesetze-im-internet.de/sgb_4/__8.html"
         }
       ]
     },
@@ -56,7 +78,7 @@
       "category": "Ruhrgebiet & Verkehr",
       "status": "forecast",
       "publishedAt": "2026-12-28T00:00:00+01:00",
-      "checkedAt": "2026-12-31T07:01:55Z",
+      "checkedAt": "2027-01-01T06:58:07Z",
       "title": "Autobahnfahrten ab Dortmund am ersten Januarwochenende",
       "summary": "Der ADAC rechnet am 2. und 3. Januar 2027 mit erhöhter Staugefahr auf der A2 zwischen Dortmund und Hannover und der A45 zwischen Dortmund und Gießen. Besonders betroffen sind die Nachmittage bis zum frühen Abend.",
       "impact": "Bei Autobahnfahrten am Samstag könnte die Zeit bis zur nächsten Abholung knapp werden.",
@@ -72,13 +94,13 @@
     {
       "id": "kraftstoffhoechstpreise-20261218",
       "category": "Tanken & Kosten",
-      "status": "decided",
-      "title": "Spritpreisdeckel ab 6. Januar bei Tankstopps einplanen",
-      "summary": "Die Kraftstoffhöchstpreisverordnung tritt am 1. Januar 2027 in Kraft. Laut Bundeskartellamt gelten die ersten Preisgrenzen für Super E5, Super E10 und Diesel B7 ab dem 6. Januar um 12 Uhr.",
+      "status": "in_force",
+      "title": "Spritpreisverordnung in Kraft – Preisgrenzen ab 6. Januar",
+      "summary": "Die Kraftstoffhöchstpreisverordnung ist seit dem 1. Januar 2027 in Kraft. Laut Bundeskartellamt gelten die ersten Preisgrenzen für Super E5, Super E10 und Diesel B7 ab dem 6. Januar um 12 Uhr.",
       "impact": "Die bundesweite Preisgrenze für Autobahntankstellen liegt 35 Cent je Liter höher. Bei 40 Litern unterscheiden sich die Obergrenzen also um 14 Euro.",
       "action": "Prüfen Sie ab dem 5. Januar die veröffentlichten Höchstpreise und vergleichen Sie für Ihre Route die tatsächlichen Tankstellenpreise.",
       "publishedAt": "2026-12-28T00:00:00+01:00",
-      "checkedAt": "2026-12-31T07:01:55Z",
+      "checkedAt": "2027-01-01T06:58:07Z",
       "expiresAt": "2027-01-06T12:00:00+01:00",
       "sources": [
         {
@@ -100,7 +122,7 @@
       "impact": "Auch bei einem gebührenfreien Ausweis gelten die Voraussetzungen für die Parkberechtigung. Das E-Kennzeichen allein reicht dafür nicht.",
       "action": "Lassen Sie die Gruppe an einem Beispiel klären, wer laut Beschilderung parken darf und was der Ausweis vor Ort kostet.",
       "publishedAt": "2026-12-28T00:00:00+01:00",
-      "checkedAt": "2026-12-31T07:01:55Z",
+      "checkedAt": "2027-01-01T06:58:07Z",
       "expiresAt": "2027-01-11T00:00:00+01:00",
       "sources": [
         {
@@ -118,7 +140,7 @@
       "category": "Verkehrssicherheit",
       "status": "report",
       "publishedAt": "2026-12-23T00:00:00+01:00",
-      "checkedAt": "2026-12-31T07:01:55Z",
+      "checkedAt": "2027-01-01T06:58:07Z",
       "title": "Alkohol am Steuer: Zwei Fälle für den Theorieunterricht",
       "summary": "Bei der ROADPOL-Kontrollwoche vom 14. bis 20. Dezember stellte die Polizeidirektion Osnabrück in ihrem Gebiet 30 Alkoholverstöße fest. Sie kontrollierte knapp 1.500 Fahrzeuge.",
       "impact": "Das Alkoholverbot nach § 24c StVG gilt für Kraftfahrzeugführende in der Probezeit und unabhängig davon für alle unter 21 Jahren.",
@@ -140,7 +162,7 @@
       "category": "Begleitetes Fahren",
       "status": "in_force",
       "publishedAt": "2026-12-22T10:06:50Z",
-      "checkedAt": "2026-12-31T07:01:55Z",
+      "checkedAt": "2027-01-01T06:58:07Z",
       "title": "BF17: Umtauschfrist für Begleitpersonen im Blick behalten",
       "summary": "Deutsche Kartenführerscheine aus den Jahren 2002 bis 2004 müssen bis zum 19. Januar 2027 umgetauscht werden. Wer vor 1953 geboren ist, hat bis zum 19. Januar 2033 Zeit.",
       "impact": "Begleitpersonen müssen einen gültigen Führerschein mitführen. Die Frist betrifft das Dokument. Die Fahrerlaubnis bleibt bestehen.",
@@ -170,37 +192,15 @@
       ]
     },
     {
-      "id": "fahrschulreform-bundesrat-20261218",
-      "category": "Ausbildung & Prüfung",
-      "status": "decided",
-      "title": "Fahrschulreform: Was der Bundesrat zu Simulatoren vorgibt",
-      "summary": "Der Bundesrat hat der Verordnung am 18. Dezember mit Änderungen zugestimmt. Für den 1. Juli 2027 sieht er vor, dass die Theorie komplett digital möglich wird. Simulatoren sollen die praktische Ausbildung ergänzen, aber keine Sonderfahrten ersetzen.",
-      "impact": "Für die Planung bleiben Fahrten im Straßenverkehr nötig, auch wenn Sie einen Simulator einsetzen.",
-      "action": "Weisen Sie Simulatorübungen getrennt von Pflichtfahrten aus. Prüfen Sie vor der Umstellung die endgültigen Übergangsregeln.",
-      "publishedAt": "2026-12-18T00:00:00+01:00",
-      "checkedAt": "2026-12-31T07:01:55Z",
-      "expiresAt": "2027-01-01T00:00:00+01:00",
-      "sources": [
-        {
-          "name": "Bundesrat · Beschluss 365/26, Ziffern 1, 5 und 53",
-          "url": "https://dserver.bundestag.de/brd/2026/0365-26B.pdf"
-        },
-        {
-          "name": "Bundesregierung · 18.12.2026",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-startet-reform-fahrschulausbildung-2431088"
-        }
-      ]
-    },
-    {
       "id": "herne-kreis-re-jahreswechsel-20261214",
       "category": "Termine im Ruhrgebiet",
       "status": "report",
-      "title": "Herne und Kreis Recklinghausen: Behördenpause einplanen",
-      "summary": "Zwischen Weihnachten und Neujahr ist die Stadtverwaltung Herne geschlossen. Das Straßenverkehrsamt des Kreises Recklinghausen öffnet nach der Pause am 4. Januar 2027 wieder zu den üblichen Zeiten.",
-      "impact": "Die Zulassungsstelle in Marl bearbeitet in der Pause dringende Anträge über i-Kfz. Diese Ausnahme betrifft die Fahrzeugzulassung.",
+      "title": "Kreis Recklinghausen öffnet das Straßenverkehrsamt am 4. Januar",
+      "summary": "Das Straßenverkehrsamt des Kreises Recklinghausen öffnet am 4. Januar 2027 wieder zu den üblichen Zeiten. Die Stadtverwaltung Herne war zwischen Weihnachten und Neujahr geschlossen.",
+      "impact": "Die Ausnahme für dringende Online-Anträge in Marl betrifft die Fahrzeugzulassung. Für Führerscheinanträge gilt sie nicht.",
       "action": "Klären Sie bei offenen Fahrerlaubnisanträgen, welche Unterlagen noch fehlen. Planen Sie persönliche Termine beim Kreis ab dem 4. Januar ein.",
       "publishedAt": "2026-12-14T00:00:00+01:00",
-      "checkedAt": "2026-12-31T07:01:55Z",
+      "checkedAt": "2027-01-01T06:58:07Z",
       "expiresAt": "2027-01-04T00:00:00+01:00",
       "sources": [
         {
@@ -210,28 +210,6 @@
         {
           "name": "Kreis Recklinghausen · 01.12.2026",
           "url": "https://www.presse-service.de/data.aspx/static/1233666.html"
-        }
-      ]
-    },
-    {
-      "id": "tankrabatt-2026-q4",
-      "category": "Tanken & Kosten",
-      "status": "in_force",
-      "publishedAt": "2026-10-01T00:00:00+02:00",
-      "checkedAt": "2026-12-31T07:01:55Z",
-      "expiresAt": "2027-01-01T00:00:00+01:00",
-      "title": "Tankrabatt: Entlastung für den Fuhrpark einordnen.",
-      "summary": "Vom 1. Oktober bis 31. Dezember 2026 ist die Energiesteuer auf Benzin und Diesel reduziert. Mit Umsatzsteuer entspricht das rund 17 Cent je Liter. Wie stark der Tankpreis sinkt, hängt von der Weitergabe durch die Anbieter ab.",
-      "impact": "Auch Fahrschulfahrzeuge können über niedrigere Tankpreise profitieren. Die tatsächliche Entlastung lässt sich erst an den bezahlten Kraftstoffpreisen erkennen.",
-      "action": "Vergleichen Sie Tankstellenpreise und dokumentieren Sie die tatsächlichen Fuhrparkkosten. Kalkulieren Sie keine garantierte Preissenkung ein.",
-      "sources": [
-        {
-          "name": "Bundesregierung · aktualisiert am 18.11.2026",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/entlastung-spritpreise-2453192"
-        },
-        {
-          "name": "Gesetze im Internet · § 68 Energiesteuergesetz",
-          "url": "https://www.gesetze-im-internet.de/energiestg/__68.html"
         }
       ]
     }
