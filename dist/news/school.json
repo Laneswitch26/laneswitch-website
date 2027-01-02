@@ -1,23 +1,31 @@
 {
   "version": 1,
   "audience": "school",
-  "checkedAt": "2027-01-01T06:58:07Z",
+  "checkedAt": "2027-01-02T07:02:20Z",
   "items": [
     {
       "id": "nrw-schnee-wind-20270101",
       "category": "Verkehrssicherheit",
       "status": "forecast",
-      "publishedAt": "2027-01-01T07:00:00+01:00",
-      "checkedAt": "2027-01-01T06:58:07Z",
-      "title": "Schnee und Wind in NRW bei der Routenplanung berücksichtigen",
-      "summary": "Der Deutsche Wetterdienst erwartet am 1. Januar im Bergland von NRW zeitweise starken Schneefall. Nachmittags sind auch im Flachland Böen von 55 bis 70 km/h möglich. Im Norden kann Regen abends in Schnee übergehen.",
-      "impact": "Am Samstagmorgen kann auf höher gelegenen Strecken Schnee liegen. Im Hochsauerland sind bis dahin örtlich 20 bis 25 Zentimeter Neuschnee möglich.",
-      "action": "Prüfen Sie vor der ersten Fahrstunde am 2. Januar die Straßenlage und legen Sie bei Bedarf eine Ausweichroute fest.",
-      "expiresAt": "2027-01-02T10:00:00+01:00",
+      "publishedAt": "2027-01-02T07:00:00+01:00",
+      "checkedAt": "2027-01-02T07:02:20Z",
+      "title": "Glättegefahr in NRW – Reifen der Schulungsautos prüfen",
+      "summary": "Der Deutsche Wetterdienst erwartet in der Nacht zum 3. Januar im Bergland verbreitet Glätte durch überfrierende Nässe oder Schnee. Auch im Flachland kann es glatt werden, wenn der Himmel aufklart.",
+      "impact": "Bei Glatteis, Schneeglätte, Schneematsch, Eisglätte oder Reifglätte müssen alle Räder eines Schulungs-Pkw für winterliche Bedingungen bereift sein.",
+      "action": "Zeigen Sie vor der Fahrstunde am Fahrzeug, wie sich das Alpine-Symbol mit Berg und Schneeflocke von einer reinen M+S-Kennzeichnung unterscheidet.",
+      "expiresAt": "2027-01-03T10:00:00+01:00",
       "sources": [
         {
-          "name": "Deutscher Wetterdienst · NRW · 01.01.2027, 7 Uhr",
-          "url": "https://opendata.dwd.de/weather/text_forecasts/html/VHDL54_DWEH_010600_html"
+          "name": "Deutscher Wetterdienst · NRW · 02.01.2027, 7 Uhr",
+          "url": "https://opendata.dwd.de/weather/text_forecasts/html/VHDL54_DWEH_020600_html"
+        },
+        {
+          "name": "Straßenverkehrs-Ordnung · § 2 Abs. 3a",
+          "url": "https://www.gesetze-im-internet.de/stvo_2013/__2.html"
+        },
+        {
+          "name": "Straßenverkehrs-Zulassungs-Ordnung · § 36 Abs. 4",
+          "url": "https://www.gesetze-im-internet.de/stvzo_2012/__36.html"
         }
       ]
     },
@@ -25,17 +33,17 @@
       "id": "adac-kraftstoffpreise-2026-12-30",
       "category": "Tanken & Kosten",
       "status": "report",
-      "publishedAt": "2026-12-30T00:00:00+01:00",
-      "checkedAt": "2027-01-01T06:58:07Z",
-      "title": "Tanken im Fahrschulbetrieb ohne 12-Uhr-Regel",
-      "summary": "Am 30. Dezember meldete der ADAC im Bundesschnitt 1,854 Euro je Liter Super E10 und 2,075 Euro für Diesel. Gegenüber der Vorwoche stieg der Literpreis bei E10 um 3,2 Cent und bei Diesel um 1,4 Cent.",
-      "impact": "Bei 100 Litern sind das 3,20 Euro mehr für E10 oder 1,40 Euro mehr für Diesel. Seit dem 1. Januar 2027 sind Preiserhöhungen wieder mehrmals täglich möglich.",
-      "action": "Vergleichen Sie die Preise vor dem Tankstopp, auch wenn Sie bisher gezielt vor 12 Uhr getankt haben.",
+      "publishedAt": "2027-01-01T10:20:00+01:00",
+      "checkedAt": "2027-01-02T07:02:20Z",
+      "title": "Kraftstoffkosten nach dem Preisanstieg an Neujahr",
+      "summary": "Am 1. Januar um 8.15 Uhr kostete ein Liter Super E10 laut ADAC bundesweit im Schnitt 2,053 Euro, Diesel 2,256 Euro. Beide Sorten waren damit knapp 17 Cent je Liter teurer als am Silvesterabend.",
+      "impact": "Für 100 Liter ergibt das im Vergleich zum Vorabend knapp 17 Euro Mehrkosten. Die Momentaufnahme ist kein Monatsdurchschnitt.",
+      "action": "Nutzen Sie für die Kosten je Fahrstunde den Verbrauch Ihrer Fahrzeuge und die tatsächlich gezahlten Literpreise.",
       "expiresAt": "2027-01-06T00:00:00+01:00",
       "sources": [
         {
-          "name": "ADAC · Kraftstoffpreise vom 30.12.2026",
-          "url": "https://presse.adac.de/meldungen/adac-ev/verkehr/kraftstoffpreise-zum-jahresende-gestiegen.html"
+          "name": "ADAC · Preise am Neujahrsmorgen · 01.01.2027",
+          "url": "https://www.adac.de/news/aktueller-spritpreis/"
         },
         {
           "name": "Bundesgesetzblatt 2026 I Nr. 412 · Artikel 11 und 13",
@@ -48,11 +56,33 @@
       ]
     },
     {
+      "id": "bochum-wenden-strassenbahn-20261231",
+      "category": "Verkehrssicherheit",
+      "status": "report",
+      "publishedAt": "2026-12-31T22:10:00+01:00",
+      "checkedAt": "2027-01-02T07:02:20Z",
+      "title": "Wenden an Gleisen am Bochumer Beispiel besprechen",
+      "summary": "Auf dem Castroper Hellweg in Bochum stieß am 31. Dezember ein Auto beim Wenden mit einer Straßenbahn zusammen. Beide waren zuvor in dieselbe Richtung unterwegs. Die Ursache war laut Polizei noch unklar.",
+      "impact": "Beim Wenden muss eine Gefährdung anderer ausgeschlossen sein. Falls nötig, muss sich die fahrende Person einweisen lassen.",
+      "action": "Skizzieren Sie die Fahrwege von Auto und Bahn. Lassen Sie die Gruppe erklären, wann sie das Wendemanöver abbrechen oder eine andere Stelle wählen würde.",
+      "expiresAt": "2027-01-14T00:00:00+01:00",
+      "sources": [
+        {
+          "name": "Polizeipräsidium Bochum · 31.12.2026",
+          "url": "https://www.presseportal.de/blaulicht/pm/11530/6418733"
+        },
+        {
+          "name": "Straßenverkehrs-Ordnung · § 9 Abs. 5",
+          "url": "https://www.gesetze-im-internet.de/stvo_2013/__9.html"
+        }
+      ]
+    },
+    {
       "id": "minijob-fahrschule-20270101",
       "category": "Personal & Betrieb",
       "status": "in_force",
       "publishedAt": "2026-12-29T00:00:00+01:00",
-      "checkedAt": "2027-01-01T06:58:07Z",
+      "checkedAt": "2027-01-02T07:02:20Z",
       "title": "Minijobs im Fahrschulbüro mit neuem Mindestlohn planen",
       "summary": "Seit dem 1. Januar 2027 beträgt der gesetzliche Mindestlohn 14,60 Euro brutto pro Stunde. Die monatliche Verdienstgrenze für Minijobs ist von 603 auf 633 Euro gestiegen.",
       "impact": "Bei 43 Stunden im Monat zu je 14,60 Euro erhält eine Büroaushilfe 627,80 Euro brutto. Bis zur Grenze bleiben rechnerisch 5,20 Euro.",
@@ -78,7 +108,7 @@
       "category": "Ruhrgebiet & Verkehr",
       "status": "forecast",
       "publishedAt": "2026-12-28T00:00:00+01:00",
-      "checkedAt": "2027-01-01T06:58:07Z",
+      "checkedAt": "2027-01-02T07:02:20Z",
       "title": "Autobahnfahrten ab Dortmund am ersten Januarwochenende",
       "summary": "Der ADAC rechnet am 2. und 3. Januar 2027 mit erhöhter Staugefahr auf der A2 zwischen Dortmund und Hannover und der A45 zwischen Dortmund und Gießen. Besonders betroffen sind die Nachmittage bis zum frühen Abend.",
       "impact": "Bei Autobahnfahrten am Samstag könnte die Zeit bis zur nächsten Abholung knapp werden.",
@@ -100,7 +130,7 @@
       "impact": "Die bundesweite Preisgrenze für Autobahntankstellen liegt 35 Cent je Liter höher. Bei 40 Litern unterscheiden sich die Obergrenzen also um 14 Euro.",
       "action": "Prüfen Sie ab dem 5. Januar die veröffentlichten Höchstpreise und vergleichen Sie für Ihre Route die tatsächlichen Tankstellenpreise.",
       "publishedAt": "2026-12-28T00:00:00+01:00",
-      "checkedAt": "2027-01-01T06:58:07Z",
+      "checkedAt": "2027-01-02T07:02:20Z",
       "expiresAt": "2027-01-06T12:00:00+01:00",
       "sources": [
         {
@@ -122,7 +152,7 @@
       "impact": "Auch bei einem gebührenfreien Ausweis gelten die Voraussetzungen für die Parkberechtigung. Das E-Kennzeichen allein reicht dafür nicht.",
       "action": "Lassen Sie die Gruppe an einem Beispiel klären, wer laut Beschilderung parken darf und was der Ausweis vor Ort kostet.",
       "publishedAt": "2026-12-28T00:00:00+01:00",
-      "checkedAt": "2027-01-01T06:58:07Z",
+      "checkedAt": "2027-01-02T07:02:20Z",
       "expiresAt": "2027-01-11T00:00:00+01:00",
       "sources": [
         {
@@ -140,7 +170,7 @@
       "category": "Verkehrssicherheit",
       "status": "report",
       "publishedAt": "2026-12-23T00:00:00+01:00",
-      "checkedAt": "2027-01-01T06:58:07Z",
+      "checkedAt": "2027-01-02T07:02:20Z",
       "title": "Alkohol am Steuer: Zwei Fälle für den Theorieunterricht",
       "summary": "Bei der ROADPOL-Kontrollwoche vom 14. bis 20. Dezember stellte die Polizeidirektion Osnabrück in ihrem Gebiet 30 Alkoholverstöße fest. Sie kontrollierte knapp 1.500 Fahrzeuge.",
       "impact": "Das Alkoholverbot nach § 24c StVG gilt für Kraftfahrzeugführende in der Probezeit und unabhängig davon für alle unter 21 Jahren.",
@@ -162,7 +192,7 @@
       "category": "Begleitetes Fahren",
       "status": "in_force",
       "publishedAt": "2026-12-22T10:06:50Z",
-      "checkedAt": "2027-01-01T06:58:07Z",
+      "checkedAt": "2027-01-02T07:02:20Z",
       "title": "BF17: Umtauschfrist für Begleitpersonen im Blick behalten",
       "summary": "Deutsche Kartenführerscheine aus den Jahren 2002 bis 2004 müssen bis zum 19. Januar 2027 umgetauscht werden. Wer vor 1953 geboren ist, hat bis zum 19. Januar 2033 Zeit.",
       "impact": "Begleitpersonen müssen einen gültigen Führerschein mitführen. Die Frist betrifft das Dokument. Die Fahrerlaubnis bleibt bestehen.",
@@ -200,7 +230,7 @@
       "impact": "Die Ausnahme für dringende Online-Anträge in Marl betrifft die Fahrzeugzulassung. Für Führerscheinanträge gilt sie nicht.",
       "action": "Klären Sie bei offenen Fahrerlaubnisanträgen, welche Unterlagen noch fehlen. Planen Sie persönliche Termine beim Kreis ab dem 4. Januar ein.",
       "publishedAt": "2026-12-14T00:00:00+01:00",
-      "checkedAt": "2027-01-01T06:58:07Z",
+      "checkedAt": "2027-01-02T07:02:20Z",
       "expiresAt": "2027-01-04T00:00:00+01:00",
       "sources": [
         {
