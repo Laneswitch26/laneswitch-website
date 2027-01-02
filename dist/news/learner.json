@@ -1,27 +1,79 @@
 {
   "version": 1,
   "audience": "learner",
-  "checkedAt": "2027-01-01T06:58:07Z",
+  "checkedAt": "2027-01-02T07:02:20Z",
   "items": [
     {
       "id": "nrw-schnee-wind-20270101",
       "category": "Verkehrssicherheit",
       "status": "forecast",
-      "publishedAt": "2027-01-01T07:00:00+01:00",
-      "checkedAt": "2027-01-01T06:58:07Z",
-      "title": "Schnee und starke Böen in NRW an Neujahr",
-      "summary": "Der Deutsche Wetterdienst erwartet am 1. Januar im Bergland von NRW zeitweise starken Schneefall. Nachmittags sind auch im Flachland Böen von 55 bis 70 km/h möglich. Im Norden kann Regen abends in Schnee übergehen.",
-      "impact": "Siehst du wegen Schneefalls weniger als 50 Meter weit, darfst du höchstens 50 km/h fahren. Je nach Straßenlage musst du noch langsamer fahren.",
-      "action": "Prüfe vor der Abfahrt die Warnungen für deine Strecke und verschiebe die Fahrt, wenn du dich unsicher fühlst.",
-      "expiresAt": "2027-01-02T10:00:00+01:00",
+      "publishedAt": "2027-01-02T07:00:00+01:00",
+      "checkedAt": "2027-01-02T07:02:20Z",
+      "title": "Glätte in NRW möglich – woran erkennst du Winterreifen?",
+      "summary": "Der Deutsche Wetterdienst erwartet in der Nacht zum 3. Januar im Bergland verbreitet Glätte durch überfrierende Nässe oder Schnee. Auch im Flachland kann es glatt werden, wenn der Himmel aufklart.",
+      "impact": "Bei Glatteis, Schneeglätte, Schneematsch, Eisglätte oder Reifglätte brauchst du am Pkw auf allen Rädern Reifen für winterliche Bedingungen.",
+      "action": "Suche an der Reifenflanke nach dem Alpine-Symbol. Es zeigt einen Berg mit einer Schneeflocke. Die Aufschrift M+S allein reicht nicht.",
+      "expiresAt": "2027-01-03T10:00:00+01:00",
       "sources": [
         {
-          "name": "Deutscher Wetterdienst · NRW · 01.01.2027, 7 Uhr",
-          "url": "https://opendata.dwd.de/weather/text_forecasts/html/VHDL54_DWEH_010600_html"
+          "name": "Deutscher Wetterdienst · NRW · 02.01.2027, 7 Uhr",
+          "url": "https://opendata.dwd.de/weather/text_forecasts/html/VHDL54_DWEH_020600_html"
         },
         {
-          "name": "Straßenverkehrs-Ordnung · § 3 Abs. 1",
-          "url": "https://www.gesetze-im-internet.de/stvo_2013/__3.html"
+          "name": "Straßenverkehrs-Ordnung · § 2 Abs. 3a",
+          "url": "https://www.gesetze-im-internet.de/stvo_2013/__2.html"
+        },
+        {
+          "name": "Straßenverkehrs-Zulassungs-Ordnung · § 36 Abs. 4",
+          "url": "https://www.gesetze-im-internet.de/stvzo_2012/__36.html"
+        }
+      ]
+    },
+    {
+      "id": "adac-kraftstoffpreise-2026-12-30",
+      "category": "Tanken & Kosten",
+      "status": "report",
+      "publishedAt": "2027-01-01T10:20:00+01:00",
+      "checkedAt": "2027-01-02T07:02:20Z",
+      "title": "Tanken an Neujahr rund 17 Cent je Liter teurer",
+      "summary": "Am 1. Januar um 8.15 Uhr kostete ein Liter Super E10 laut ADAC bundesweit im Schnitt 2,053 Euro, Diesel 2,256 Euro. Beide Sorten waren damit knapp 17 Cent je Liter teurer als am Silvesterabend.",
+      "impact": "Bei 40 Litern macht der Anstieg knapp 6,80 Euro aus. Der Preis an deiner Tankstelle kann abweichen.",
+      "action": "Vergleiche vor dem Tanken die Preise vor Ort. Seit Jahresbeginn dürfen Tankstellen die Preise wieder mehrmals täglich erhöhen.",
+      "expiresAt": "2027-01-06T00:00:00+01:00",
+      "sources": [
+        {
+          "name": "ADAC · Preise am Neujahrsmorgen · 01.01.2027",
+          "url": "https://www.adac.de/news/aktueller-spritpreis/"
+        },
+        {
+          "name": "Bundesgesetzblatt 2026 I Nr. 412 · Artikel 11 und 13",
+          "url": "https://www.recht.bund.de/bgbl/1/2026/412/regelungstext.pdf?__blob=publicationFile"
+        },
+        {
+          "name": "Bundeskartellamt · Wegfall der 12-Uhr-Regel",
+          "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_28_2026_Spritpreisdeckel.html"
+        }
+      ]
+    },
+    {
+      "id": "bochum-wenden-strassenbahn-20261231",
+      "category": "Verkehrssicherheit",
+      "status": "report",
+      "publishedAt": "2026-12-31T22:10:00+01:00",
+      "checkedAt": "2027-01-02T07:02:20Z",
+      "title": "Wenden an Straßenbahngleisen – worauf musst du achten?",
+      "summary": "Auf dem Castroper Hellweg in Bochum stieß am 31. Dezember ein Auto beim Wenden mit einer Straßenbahn zusammen. Beide waren zuvor in dieselbe Richtung unterwegs. Die Ursache war laut Polizei noch unklar.",
+      "impact": "Beim Wenden musst du ausschließen, dass du andere gefährdest. Wenn nötig, musst du dich einweisen lassen.",
+      "action": "Achte auch auf Bahnen, die sich von hinten nähern. Kannst du die Gleise nicht sicher überblicken, suche eine andere Stelle zum Wenden.",
+      "expiresAt": "2027-01-14T00:00:00+01:00",
+      "sources": [
+        {
+          "name": "Polizeipräsidium Bochum · 31.12.2026",
+          "url": "https://www.presseportal.de/blaulicht/pm/11530/6418733"
+        },
+        {
+          "name": "Straßenverkehrs-Ordnung · § 9 Abs. 5",
+          "url": "https://www.gesetze-im-internet.de/stvo_2013/__9.html"
         }
       ]
     },
@@ -30,7 +82,7 @@
       "category": "Mobilität & Kosten",
       "status": "in_force",
       "publishedAt": "2026-12-31T10:06:50Z",
-      "checkedAt": "2027-01-01T06:58:07Z",
+      "checkedAt": "2027-01-02T07:02:20Z",
       "title": "Mit Bus und Bahn zur Fahrschule – was kostet das Deutschlandticket?",
       "summary": "Seit dem 1. Januar 2027 kostet das reguläre Deutschlandticket 66,80 Euro im Monat. Bisher waren es 63 Euro.",
       "impact": "Wenn du mit dem regulären Abo zum Theorieunterricht fährst, zahlst du monatlich 3,80 Euro mehr.",
@@ -48,37 +100,11 @@
       ]
     },
     {
-      "id": "adac-kraftstoffpreise-2026-12-30",
-      "category": "Tanken & Kosten",
-      "status": "report",
-      "publishedAt": "2026-12-30T00:00:00+01:00",
-      "checkedAt": "2027-01-01T06:58:07Z",
-      "title": "E10 und Diesel teurer – die 12-Uhr-Regel ist entfallen",
-      "summary": "Am 30. Dezember meldete der ADAC im Bundesschnitt 1,854 Euro je Liter Super E10 und 2,075 Euro für Diesel. Gegenüber der Vorwoche stieg der Literpreis bei E10 um 3,2 Cent und bei Diesel um 1,4 Cent.",
-      "impact": "Bei 40 Litern E10 sind das 1,28 Euro mehr. Seit dem 1. Januar 2027 dürfen Tankstellen die Preise wieder mehrmals am Tag erhöhen.",
-      "action": "Schau direkt vor der Fahrt nach, welche Tankstelle auf deiner Strecke günstig ist.",
-      "expiresAt": "2027-01-06T00:00:00+01:00",
-      "sources": [
-        {
-          "name": "ADAC · Kraftstoffpreise vom 30.12.2026",
-          "url": "https://presse.adac.de/meldungen/adac-ev/verkehr/kraftstoffpreise-zum-jahresende-gestiegen.html"
-        },
-        {
-          "name": "Bundesgesetzblatt 2026 I Nr. 412 · Artikel 11 und 13",
-          "url": "https://www.recht.bund.de/bgbl/1/2026/412/regelungstext.pdf?__blob=publicationFile"
-        },
-        {
-          "name": "Bundeskartellamt · Wegfall der 12-Uhr-Regel",
-          "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_28_2026_Spritpreisdeckel.html"
-        }
-      ]
-    },
-    {
       "id": "adac-jahreswechsel-20261228",
       "category": "Ruhrgebiet & Verkehr",
       "status": "forecast",
       "publishedAt": "2026-12-28T00:00:00+01:00",
-      "checkedAt": "2027-01-01T06:58:07Z",
+      "checkedAt": "2027-01-02T07:02:20Z",
       "title": "Am 2. und 3. Januar mehr Zeit auf der A2 und A45 einplanen",
       "summary": "Der ADAC rechnet am 2. und 3. Januar 2027 mit erhöhter Staugefahr auf der A2 zwischen Dortmund und Hannover und der A45 zwischen Dortmund und Gießen. Besonders betroffen sind die Nachmittage bis zum frühen Abend.",
       "impact": "Wenn du am Wochenende ins Ruhrgebiet zurückfährst, kann die Fahrt länger dauern als an Neujahr.",
@@ -100,7 +126,7 @@
       "impact": "An Autobahntankstellen liegt die bundesweite Obergrenze 35 Cent je Liter höher. Der Preis an der Zapfsäule kann niedriger sein.",
       "action": "Vergleiche vor deiner Fahrt die tatsächlichen Literpreise entlang der Strecke.",
       "publishedAt": "2026-12-28T00:00:00+01:00",
-      "checkedAt": "2027-01-01T06:58:07Z",
+      "checkedAt": "2027-01-02T07:02:20Z",
       "expiresAt": "2027-01-06T12:00:00+01:00",
       "sources": [
         {
@@ -122,7 +148,7 @@
       "impact": "Ein E-Kennzeichen allein erlaubt dir noch kein Bewohnerparken. Ob du weniger zahlst, hängt von der Gebührenordnung deiner Stadt ab.",
       "action": "Prüfe vor dem Antrag bei deiner Stadt, welche Nachweise du brauchst und welche Gebühr anfällt.",
       "publishedAt": "2026-12-28T00:00:00+01:00",
-      "checkedAt": "2027-01-01T06:58:07Z",
+      "checkedAt": "2027-01-02T07:02:20Z",
       "expiresAt": "2027-01-11T00:00:00+01:00",
       "sources": [
         {
@@ -140,7 +166,7 @@
       "category": "Verkehrssicherheit",
       "status": "report",
       "publishedAt": "2026-12-23T00:00:00+01:00",
-      "checkedAt": "2027-01-01T06:58:07Z",
+      "checkedAt": "2027-01-02T07:02:20Z",
       "title": "Alkohol am Steuer: Was gilt nach der Probezeit?",
       "summary": "Bei der ROADPOL-Kontrollwoche vom 14. bis 20. Dezember stellte die Polizeidirektion Osnabrück in ihrem Gebiet 30 Alkoholverstöße fest. Sie kontrollierte knapp 1.500 Fahrzeuge.",
       "impact": "Am Steuer gilt für dich auch nach der Probezeit ein Alkoholverbot, solange du unter 21 bist. Umgekehrt gilt es auch mit 21 oder älter, wenn du noch in der Probezeit bist.",
@@ -162,7 +188,7 @@
       "category": "Begleitetes Fahren",
       "status": "in_force",
       "publishedAt": "2026-12-22T10:06:50Z",
-      "checkedAt": "2027-01-01T06:58:07Z",
+      "checkedAt": "2027-01-02T07:02:20Z",
       "title": "Fahren ab 17: Muss deine Begleitperson den Führerschein tauschen?",
       "summary": "Deutsche Kartenführerscheine aus den Jahren 2002 bis 2004 müssen bis zum 19. Januar 2027 umgetauscht werden. Wer vor 1953 geboren ist, hat bis zum 19. Januar 2033 Zeit.",
       "impact": "Wenn du mit 17 fährst, muss deine Begleitperson einen gültigen Führerschein dabeihaben.",
@@ -196,7 +222,7 @@
       "impact": "Wenn du noch Unterlagen abgeben musst, plane die Schließzeit bei deiner Frist ein.",
       "action": "Prüfe bei deiner zuständigen Stelle, ob du fehlende Unterlagen online einreichen kannst.",
       "publishedAt": "2026-12-14T00:00:00+01:00",
-      "checkedAt": "2027-01-01T06:58:07Z",
+      "checkedAt": "2027-01-02T07:02:20Z",
       "expiresAt": "2027-01-04T00:00:00+01:00",
       "sources": [
         {
